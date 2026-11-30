@@ -1,5 +1,65 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## Spain sets rules for Red.es quantum technology grants
+URL: https://news.ullswaterinvestments.com/2026/11/spain-quantum-technologies-aid-red-es-regulatory-bases/
+Date: 2026-11-28 · Category: Spain · Source: Boletín Oficial del Estado (BOE) (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25080)
+
+A new ministerial order lays down the bases for Red.es grants backing quantum use cases, quantum labs and clean rooms, and test beds, co-financed through ERDF 2021-2027.
+
+- Instrument: Orden TDF/1278/2026 (regulatory bases)
+- Managed by: Red.es, certifiable under the ERDF 2021-2027 Multi-regional Programme
+- Eligible: Companies, universities, state technology centres, public research bodies and other public R&D centres
+- Format: Individual applications only, no consortia
+- Timing: Up to 3 months to apply after each call extract in the BOE; projects of up to 36 months
+
+Spain's Ministry for Digital Transformation and the Civil Service has published in the Official State Gazette (BOE) of 28 November 2026 the regulatory bases for grants to develop quantum technologies and the quantum ecosystem in Spain. The order, signed on 19 November, will be implemented by Red.es through competitive calls, and the agency may certify the spending under the ERDF 2021-2027 Multi-regional Programme for Spain. It enters into force the day after publication.
+Three types of project can be supported. The first covers experimental development projects implementing use cases in AI and quantum convergence, more accurate and efficient AI models, quantum and quantum-inspired algorithms, quantum metrology and sensing, post-quantum encryption for databases and key infrastructure, and cybersecurity. The second covers building or upgrading specialised laboratories for quantum sensing, metrology and communications and clean rooms for quantum components, reserved for public universities, public research bodies and other public R&D centres. The third covers test beds for quantum-based solutions.
+Companies, universities, state-level technology centres, public research bodies and other public R&D centres can apply, but only individually: proposals from consortia or other groupings will not be considered. Projects must be carried out in Spain and project data must be hosted in the EU. Aid intensities, minimum and maximum grant amounts and budgets will be set in each call within the limits of the EU General Block Exemption Regulation, and civil works, land and buildings will not be funded. Each call will allow at most three months to apply from the publication of its extract in the BOE, and projects may last up to 36 months.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: these bases do not open a call yet, but they tell quantum and AI companies what the Red.es calls will look like, so applicants can prepare now. Because consortia are excluded, partners who would normally apply together will need separate, self-standing projects. Companies must also show the incentive effect, which means not starting work before applying, and large firms will need a specific justification of it. Firms already involved in Horizon Europe or EuroHPC quantum activities should check how this national aid can be combined without exceeding state aid limits.
+
+---
+
+## Next EU budget: leaders progress on own resources, no deal yet
+URL: https://news.ullswaterinvestments.com/2026/11/special-european-council-mff-progress-no-deal-yet/
+Date: 2026-11-27 · Category: EU Budget & Policy · Source: European Commission – Press Corner (https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2603)
+
+After the special European Council on the next MFF, von der Leyen said the latest negotiating box advances new own resources but much work remains to reach an agreement.
+
+- Meeting: Special European Council, November 2026
+- Topic: Next Multiannual Financial Framework (MFF)
+- Progress: New own resources; broad support for a digital services tax
+- Status: No agreement yet; "still a lot of work ahead"
+- Ukraine: Instrument for Coordinated Support to Ukraine: €45 billion in 2027
+
+EU leaders met at a special European Council in November 2026 to discuss the next Multiannual Financial Framework, the EU's long-term budget. In a statement with European Council President António Costa on 27 November 2026, Commission President Ursula von der Leyen said the discussions had been informative but that there is still a lot of work ahead before an agreement.
+She highlighted progress on new own resources as an achievement of the latest negotiating box, noting broad support for a digital services tax and good prospects for a solid package of new revenues. At the same time, she warned that the two previous negotiating boxes had already brought substantial cuts and called on leaders to stay true to the priorities they had agreed, while recognising the need for compromise.
+Von der Leyen stressed that an agreement is needed so that EU funding can flow from the first day of the next MFF. Leaders also discussed support for Ukraine, where the Commission's proposed Instrument for Coordinated Support to Ukraine would provide €45 billion in 2027 and is now in the Council's hands.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: until leaders agree the MFF, the final envelopes for the next EU research, innovation and competitiveness programmes remain open, and the Commission's warning about cuts suggests pressure on those amounts. A late deal can delay the first work programmes and calls of the new period. Companies and consortia should plan their near-term pipeline on current programmes and treat the size and timing of the first calls under the next MFF as uncertain.
+
+---
+
+## EDF BATTLEVERSE cascade call draws 427 bids, Spain leads
+URL: https://news.ullswaterinvestments.com/2026/11/edf-battleverse-cascade-call-427-proposals-spain-leads/
+Date: 2026-11-27 · Category: EIC, Defence & Equity · Source: European Commission – DG Defence Industry and Space (https://defence-industry-space.ec.europa.eu/battleverses-first-open-cascade-call-attracts-over-400-proposals-across-europe-2026-11-27_en)
+
+The first open call of the EDF-funded BATTLEVERSE project received 427 proposals from 28 countries, with Spain submitting the most; evaluation is now under way.
+
+- Programme: European Defence Fund (EDF), cascade funding (FSTP)
+- Proposals: 427 from 28 countries
+- Closed: 16 November 2026
+- Top countries: Spain 67, Germany 55, Greece 50
+- Ukraine: 19 proposals
+
+The Commission's Directorate-General for Defence Industry and Space reported on 27 November 2026 that the first open cascade call run by BATTLEVERSE, a project funded by the European Defence Fund, closed on 16 November 2026 with 427 proposals from 28 countries. Applicants came from 26 EU Member States, Norway and Ukraine.
+Spain submitted the largest number of proposals (67), ahead of Germany (55) and Greece (50), while Ukrainian entities sent 19. BATTLEVERSE combines real and virtual battle environments for mission planning and execution, using digital twins, AI-driven scenarios and simulation. Its first call looked for solutions in AI-based decision support, multi-physics simulation and autonomous swarm operations.
+The call used financial support to third parties, known as cascade funding, which gives simpler access to EU defence funding while contributing directly to industry-led innovation. Evaluation will take place in the coming days, after which applicants will be told the results.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: cascade calls are one of the easiest entry points into EU defence funding for SMEs and start-ups that are not yet part of large EDF consortia. Spain's lead in applications shows strong national interest, but also means Spanish applicants face tough competition from each other. Companies working on AI, simulation or swarm technologies should watch for further open calls from EDF projects and use them to build a track record before bidding in main EDF calls.
+
+---
+
 ## EU4Health 2026: 11 calls open, with AI and health data topics
 URL: https://news.ullswaterinvestments.com/2026/11/eu4health-2026-calls-11-topics-ai-health-data/
 Date: 2026-11-26 · Category: Health & Health Data · Source: European Health and Digital Executive Agency (HaDEA) (https://hadea.ec.europa.eu/news/eu4health-2026-calls-proposals-2026-11-26_en)
@@ -943,64 +1003,5 @@ At the scale-up end, STEP Scale Up has €290 million for investments of €10 m
 According to the EIC, the 2027 programme completes the funding for three instruments introduced during 2026: the Scaleup Europe Fund (€1 billion), defence investments (€200 million) and the Advanced Innovation Challenges pilot (€25 million). A redesigned Women TechEU programme doubles its grants to €150,000 per start-up. The EIC will present its 2027 funding opportunities at an online information day on 19 November, followed by a session on the EIC Accelerator Challenges on 20 November.
 
 Why it matters (Ullswater Investments analysis): With the 2027 budget now fixed, applicants can plan their calendar against a known envelope rather than estimates. The Accelerator stays the main entry point for start-ups and SMEs, but the growing weight of equity instruments shows the EIC increasingly expects companies to arrive with an investment case, not only a technology case. Dual-use and defence companies now have a recurring, dedicated route. Teams should read the full work programme and call texts before choosing a scheme, as rules and evaluation steps can change from one year to the next.
-
----
-
-## EIC sets 19 November info day on its 2027 funding opportunities
-URL: https://news.ullswaterinvestments.com/2026/11/eic-2027-funding-info-day/
-Date: 2026-11-05 · Category: EIC, Defence & Equity · Source: European Innovation Council (https://eic.ec.europa.eu/events/online-information-day-eic-funding-opportunities-2027-2026-11-19_en)
-
-The online session will present Work Programme 2027 scheme by scheme, from Pathfinder to STEP Defence. Registration closes on 18 November.
-
-- Event: EIC Work Programme 2027 online information day
-- Date: 19 November 2026, 09:30–15:40 CET
-- Registration closes: 18 November 2026, 09:30 CET
-- Format: Online, in English
-- Follow-up sessions: Accelerator Challenges, 20 November 2026; Advanced Innovation Challenges, 3 February 2027
-
-The European Innovation Council will present its 2027 funding opportunities at an online information day on 19 November 2026. The session, organised with its executive agency EISMEA and the Commission's research directorate-general, is held in English and will open with the main changes in Work Programme 2027.
-The agenda then goes through the schemes one at a time: Pathfinder, Transition, Accelerator, STEP and STEP Defence, followed by Business Acceleration Services, Access2EIC and EEN2EIC. Pathfinder and Transition get the longest slots, at 90 minutes each.
-Registration closes on 18 November at 09:30 CET. Two further sessions follow: one on the EIC Accelerator Challenges on 20 November 2026 and another on the EIC Advanced Innovation Challenges on 3 February 2027.
-
-Why it matters (Ullswater Investments analysis): Companies planning an EIC application next year should treat this as the first checkpoint. Rule changes between work programmes can affect eligibility, the shape of a proposal and the choice of scheme, so it is worth attending before drafting starts. Dual-use and defence companies should note that STEP Defence has its own place on the agenda. Applicants should base their plans on the published work programme rather than on the previous year's rules, and use the advance question channel to raise any points specific to their project.
-
----
-
-## CDTI Innovación commits €12.75 million to 19 R&D+I projects
-URL: https://news.ullswaterinvestments.com/2026/11/cdti-council-19-projects-october/
-Date: 2026-11-04 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/consejo-cdti-innovacion-destina-mas-12-millones-euros-19-nuevos-proyectos-idi-empresarial)
-
-All 19 October approvals are loans. Ten companies get CDTI funding for the first time, 15 are SMEs and 13 operations are co-financed by POPE.
-
-- Approved: October 2026, CDTI Innovación governing council
-- Projects: 19, all in the loan modality
-- Total budget: €17.21 million
-- CDTI contribution: €12.75 million, including a €2.47 million non-reimbursable tranche
-- Companies: 19, of which 10 first-time recipients and 15 SMEs
-- EU co-financing: 13 operations under POPE 2021-2027
-
-The governing council of CDTI Innovación, the public business entity attached to Spain's Ministry of Science, Innovation and Universities, signed off 19 new business R&D+I projects in October. Their combined budget is €17.21 million, of which CDTI will contribute €12.75 million. Every project takes the form of a loan, and together they carry a non-reimbursable tranche of €2.47 million.
-Most of the money sits in the Línea Directa de Expansión, with 13 projects and a CDTI contribution of €8,926,650.13. The Línea Directa de Innovación accounts for four projects and €3,266,716.13, while the two Proyectos de I+D receive €561,233.83 and show the highest financing rate of the three, at 85%.
-Thirteen of the 19 operations are co-financed by the Programa Operativo Plurirregional de España (POPE) 2021-2027. That programme lets CDTI offer a non-reimbursable tranche of up to 30% on co-financed projects, whatever the size of the beneficiary. Murcia is the largest region in this round, with five operations and a CDTI contribution of €5,851,458.95.
-
-Why it matters (Ullswater Investments analysis): The profile of this round is encouraging for newcomers: most of the companies are SMEs, and just over half had never received CDTI money before. CDTI's direct lines are therefore a realistic entry point for firms without a funding track record. The POPE rule deserves attention at planning stage, because whether a project qualifies for co-financing can change how much of a loan does not need repaying, and that holds for larger companies as well as SMEs. Applicants should check eligibility for their region and instrument before settling on a financing structure.
-
----
-
-## Open Research Europe becomes fee-free in 11 countries
-URL: https://news.ullswaterinvestments.com/2026/11/open-research-europe-fee-free-11-countries/
-Date: 2026-11-03 · Category: Research Policy · Source: European Commission – Research and Innovation (https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/eligibility-publish-open-research-europe-without-fees-expands-researchers-11-countries-2026-11-03_en)
-
-Researchers in 11 countries can now publish on the Commission's open-access platform without publication fees, under a collective funding model.
-
-- Platform: Open Research Europe (European Commission open-access publishing)
-- Change: No publication fees for researchers in 11 countries
-- Model: Collective funding
-- Details: Eligible countries and conditions in the official announcement
-
-Researchers in 11 countries can now publish in Open Research Europe, the European Commission's open-access publishing platform, without paying publication fees, under a collective funding model.
-The official announcement lists the eligible countries and the conditions.
-
-Why it matters (Ullswater Investments analysis): Open-access publication is mandatory for Horizon Europe results. A fee-free route reduces the dissemination costs that consortia must budget for, so it is worth checking eligibility before fixing the dissemination budget in a proposal.
 
 ---

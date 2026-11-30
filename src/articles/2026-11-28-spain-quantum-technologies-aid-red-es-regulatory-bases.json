@@ -1,0 +1,85 @@
+{
+  "slug": "spain-quantum-technologies-aid-red-es-regulatory-bases",
+  "date": "2026-11-28",
+  "category": "spain",
+  "title": "Spain sets rules for Red.es quantum technology grants",
+  "dek": "A new ministerial order lays down the bases for Red.es grants backing quantum use cases, quantum labs and clean rooms, and test beds, co-financed through ERDF 2021-2027.",
+  "key_facts": [
+    [
+      "Instrument",
+      "Orden TDF/1278/2026 (regulatory bases)"
+    ],
+    [
+      "Managed by",
+      "Red.es, certifiable under the ERDF 2021-2027 Multi-regional Programme"
+    ],
+    [
+      "Eligible",
+      "Companies, universities, state technology centres, public research bodies and other public R&D centres"
+    ],
+    [
+      "Format",
+      "Individual applications only, no consortia"
+    ],
+    [
+      "Timing",
+      "Up to 3 months to apply after each call extract in the BOE; projects of up to 36 months"
+    ]
+  ],
+  "body": [
+    "Spain's Ministry for Digital Transformation and the Civil Service has published in the Official State Gazette (BOE) of 28 November 2026 the regulatory bases for grants to develop quantum technologies and the quantum ecosystem in Spain. The order, signed on 19 November, will be implemented by Red.es through competitive calls, and the agency may certify the spending under the ERDF 2021-2027 Multi-regional Programme for Spain. It enters into force the day after publication.",
+    "Three types of project can be supported. The first covers experimental development projects implementing use cases in AI and quantum convergence, more accurate and efficient AI models, quantum and quantum-inspired algorithms, quantum metrology and sensing, post-quantum encryption for databases and key infrastructure, and cybersecurity. The second covers building or upgrading specialised laboratories for quantum sensing, metrology and communications and clean rooms for quantum components, reserved for public universities, public research bodies and other public R&D centres. The third covers test beds for quantum-based solutions.",
+    "Companies, universities, state-level technology centres, public research bodies and other public R&D centres can apply, but only individually: proposals from consortia or other groupings will not be considered. Projects must be carried out in Spain and project data must be hosted in the EU. Aid intensities, minimum and maximum grant amounts and budgets will be set in each call within the limits of the EU General Block Exemption Regulation, and civil works, land and buildings will not be funded. Each call will allow at most three months to apply from the publication of its extract in the BOE, and projects may last up to 36 months."
+  ],
+  "why": "Ullswater Investments analysis: these bases do not open a call yet, but they tell quantum and AI companies what the Red.es calls will look like, so applicants can prepare now. Because consortia are excluded, partners who would normally apply together will need separate, self-standing projects. Companies must also show the incentive effect, which means not starting work before applying, and large firms will need a specific justification of it. Firms already involved in Horizon Europe or EuroHPC quantum activities should check how this national aid can be combined without exceeding state aid limits.",
+  "tags": [
+    "Red.es",
+    "Quantum technologies",
+    "ERDF",
+    "Spain",
+    "Post-quantum cryptography",
+    "AI"
+  ],
+  "source_name": "Boletín Oficial del Estado (BOE)",
+  "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25080",
+  "es": {
+    "title": "España fija las bases de las ayudas de Red.es a tecnologías cuánticas",
+    "dek": "Una nueva orden ministerial establece las bases de las ayudas de Red.es a casos de uso cuánticos, laboratorios y salas blancas y bancos de pruebas, cofinanciadas con el FEDER 2021-2027.",
+    "key_facts": [
+      [
+        "Instrumento",
+        "Orden TDF/1278/2026 (bases reguladoras)"
+      ],
+      [
+        "Gestión",
+        "Red.es, certificable en el Programa Plurirregional de España FEDER 2021-2027"
+      ],
+      [
+        "Beneficiarios",
+        "Empresas, universidades, centros tecnológicos de ámbito estatal, organismos públicos de investigación y otros centros públicos de I+D"
+      ],
+      [
+        "Modalidad",
+        "Solo solicitudes individuales, sin consorcios"
+      ],
+      [
+        "Plazos",
+        "Hasta 3 meses para solicitar desde el extracto de cada convocatoria en el BOE; proyectos de hasta 36 meses"
+      ]
+    ],
+    "body": [
+      "El Ministerio para la Transformación Digital y de la Función Pública ha publicado en el Boletín Oficial del Estado (BOE) del 28 de noviembre de 2026 las bases reguladoras de las ayudas para impulsar el desarrollo de las tecnologías cuánticas y el ecosistema cuántico en España. La orden, firmada el 19 de noviembre, se aplicará a través de convocatorias en concurrencia competitiva de Red.es, que podrá certificar el gasto en el Programa Plurirregional de España FEDER 2021-2027. Entra en vigor el día siguiente al de su publicación.",
+      "Se pueden financiar tres tipos de proyectos. El primero son proyectos de desarrollo experimental que implementen casos de uso en convergencia entre IA y cuántica, modelos de IA más precisos y eficientes, algoritmos cuánticos y de inspiración cuántica, metrología y sensórica cuánticas, encriptación postcuántica para bases de datos e infraestructuras clave, y ciberseguridad. El segundo es la construcción o mejora de laboratorios especializados en sensórica, metrología y comunicaciones cuánticas y de salas blancas para componentes cuánticos, reservado a universidades públicas, organismos públicos de investigación y otros centros públicos de I+D. El tercero son bancos de pruebas para soluciones basadas en tecnologías cuánticas.",
+      "Pueden solicitar las ayudas empresas, universidades, centros tecnológicos de ámbito estatal, organismos públicos de investigación y otros centros públicos de I+D, pero solo de forma individual: no se tendrán en cuenta propuestas de consorcios ni de otras agrupaciones. Los proyectos deben ejecutarse en España y sus datos deben alojarse en la UE. Las intensidades de ayuda, los importes mínimos y máximos y los presupuestos se fijarán en cada convocatoria dentro de los límites del Reglamento general de exención por categorías, y no se financiarán obra civil, terrenos ni edificios. Cada convocatoria dará como máximo tres meses para solicitar desde la publicación de su extracto en el BOE, y los proyectos podrán durar hasta 36 meses."
+    ],
+    "why": "Análisis de Ullswater Investments: estas bases todavía no abren ninguna convocatoria, pero indican a las empresas de cuántica e IA cómo serán las de Red.es, de modo que pueden prepararse ya. Como se excluyen los consorcios, los socios que normalmente solicitarían juntos tendrán que plantear proyectos separados y autónomos. Las empresas también deben acreditar el efecto incentivador, lo que implica no empezar el trabajo antes de solicitar, y las grandes empresas tendrán que justificarlo de forma específica. Las que ya participan en actividades cuánticas de Horizonte Europa o EuroHPC deben comprobar cómo combinar esta ayuda nacional sin superar los límites de ayudas de Estado.",
+    "tags": [
+      "Red.es",
+      "Tecnologías cuánticas",
+      "FEDER",
+      "España",
+      "Criptografía postcuántica",
+      "IA"
+    ]
+  }
+}
