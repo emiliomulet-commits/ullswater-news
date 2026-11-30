@@ -1,0 +1,44 @@
+{
+  "slug": "isciii-health-funding-opportunities-horizon-europe-2027",
+  "title": "ISCIII info day: biomedical and health funding opportunities in Horizon Europe 2027",
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "type": "info-day",
+  "programme": "cluster-1",
+  "mode": "onsite",
+  "city": "Madrid",
+  "location": "Ernest Lluch Auditorium, Instituto de Salud Carlos III, Chamartín Campus, Madrid",
+  "organiser": "Instituto de Salud Carlos III (ISCIII), with FECYT",
+  "summary": "ISCIII's annual end-of-year info day on Horizon Europe funding for biomedicine and health in 2027.",
+  "details": [
+    "The session runs from 10:00 to 13:30 at ISCIII's Chamartín Campus in Madrid.",
+    "Topics include general aspects of the European programmes, the 2026-2027 work programme of the Health Cluster, the calls of the European health partnerships, and recommendations for preparing international collaborative proposals. The agenda and registration are on ISCIII's website."
+  ],
+  "why": "A broad overview for hospitals, health research institutes and health-tech companies planning 2027 Cluster 1 or health partnership proposals.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 1",
+    "Health partnerships",
+    "ISCIII"
+  ],
+  "registration_url": "https://internacional.isciii.es/w/jornada_informativa_sobre_oportunidades_de_financiacion_en_salud_en_2027_-en_horizonte_europa?catId=651583",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/jornada-informativa-oportunidades-de-financiacion-en-el-ambito-de-la-biomedicina-y-la-salud-en-2027",
+  "status": "scheduled",
+  "es": {
+    "title": "Jornada informativa del ISCIII: oportunidades de financiación en biomedicina y salud en Horizonte Europa 2027",
+    "summary": "Jornada informativa anual de fin de año del ISCIII sobre la financiación de Horizonte Europa para biomedicina y salud en 2027.",
+    "details": [
+      "La sesión se celebra de 10:00 a 13:30 en el Campus de Chamartín del ISCIII, en Madrid.",
+      "Los temas incluyen aspectos generales de los programas europeos, el programa de trabajo 2026-2027 del Clúster de Salud, las convocatorias de los partenariados europeos de salud y recomendaciones para preparar propuestas de colaboración internacional. La agenda y la inscripción están en la web del ISCIII."
+    ],
+    "why": "Una visión general para hospitales, institutos de investigación sanitaria y empresas de tecnología sanitaria que preparan propuestas para 2027 en el Clúster 1 o en partenariados de salud.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 1",
+      "Partenariados de salud",
+      "ISCIII"
+    ],
+    "location": "Salón de Actos Ernest Lluch, Instituto de Salud Carlos III, Campus de Chamartín, Madrid"
+  }
+}

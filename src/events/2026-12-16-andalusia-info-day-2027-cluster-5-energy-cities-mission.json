@@ -1,0 +1,46 @@
+{
+  "slug": "andalusia-info-day-2027-cluster-5-energy-cities-mission",
+  "title": "Andalusia info day: 2027 Horizon Europe calls in Cluster 5 Energy, the Cities Mission and the Clean Industrial Deal",
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "type": "info-day",
+  "programme": "cluster-5",
+  "mode": "onsite",
+  "city": "Seville",
+  "location": "Tecnoincubadora Marie Curie, Sevilla TechPark, Calle Leonardo da Vinci 18, Seville",
+  "organiser": "Andalucía TRADE, with Sevilla TechPark, Smart City Cluster, CDTI, Enterprise Europe Network, Red OTRI Andalucía, Euraxess and Red PIDI",
+  "summary": "A session in Seville where CDTI presents the 2027 Horizon Europe calls in Cluster 5 Energy, the Cities Mission and the horizontal Clean Industrial Deal, Bridging Actions and Nature calls.",
+  "details": [
+    "The session runs from 10:00 to 14:00 at Sevilla TechPark.",
+    "The programme includes a participation case from the company Cuerva Energía, the services of the Enterprise Europe Network and short presentations of R&D capabilities by interested organisations. At the end, one-to-one meetings with CDTI's National Contact Points can be held to review project ideas; they must be requested on registration."
+  ],
+  "why": "Energy and smart-city companies in Andalusia can present their capabilities to potential partners and have a 2027 idea reviewed by CDTI on the same day.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 5",
+    "Cities Mission",
+    "Clean Industrial Deal",
+    "Andalusia"
+  ],
+  "registration_url": "https://een-andalucia.es/event/jornada-informativa-horizonte-europa-cluster-5-energia-clean-industrial-deal-bridging-actions-mision-de-ciudades/",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/infoday-regional-andalucia-convocatorias-2027-del-cluster-5-energia-mision-de-ciudades-clean",
+  "status": "scheduled",
+  "es": {
+    "title": "Infoday Andalucía: convocatorias 2027 de Horizonte Europa del Clúster 5 Energía, la Misión de Ciudades y el Clean Industrial Deal",
+    "summary": "Jornada en Sevilla en la que el CDTI presenta las convocatorias 2027 de Horizonte Europa del Clúster 5 Energía, de la Misión de Ciudades y de las convocatorias horizontales Clean Industrial Deal, Bridging Actions y Nature.",
+    "details": [
+      "La sesión se celebra de 10:00 a 14:00 en el Sevilla TechPark.",
+      "El programa incluye la experiencia de participación de la empresa Cuerva Energía, los servicios de la Enterprise Europe Network y presentaciones breves de capacidades de I+D+i de las entidades interesadas. Al final se pueden mantener reuniones bilaterales con los puntos nacionales de contacto del CDTI para revisar ideas de proyecto; deben solicitarse al inscribirse."
+    ],
+    "why": "Las empresas de energía y de ciudades inteligentes de Andalucía pueden presentar sus capacidades a posibles socios y que el CDTI revise una idea para 2027 el mismo día.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 5",
+      "Misión de Ciudades",
+      "Clean Industrial Deal",
+      "Andalucía"
+    ],
+    "location": "Tecnoincubadora Marie Curie, Sevilla TechPark, Calle Leonardo da Vinci 18, Sevilla"
+  }
+}

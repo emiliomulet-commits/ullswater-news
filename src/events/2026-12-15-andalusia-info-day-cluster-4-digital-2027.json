@@ -1,0 +1,44 @@
+{
+  "slug": "andalusia-info-day-cluster-4-digital-2027",
+  "title": "Andalusia info day on Horizon Europe Cluster 4 Digital calls",
+  "start": "2026-12-15",
+  "end": "2026-12-15",
+  "type": "info-day",
+  "programme": "cluster-4",
+  "mode": "onsite",
+  "city": "Málaga",
+  "location": "The Green Lemon, Málaga TechPark, Campanillas, Málaga",
+  "organiser": "Andalucía TRADE, with Innova IRV, CDTI, Enterprise Europe Network, Euraxess, Red PIDI and Red OTRI Andalucía",
+  "summary": "A session in Málaga on the upcoming digital calls in Horizon Europe Cluster 4, aimed at companies, universities and research centres.",
+  "details": [
+    "The session runs from 10:00 to 13:45 at Málaga TechPark. Registration is open until 10:00 on 14 December 2026.",
+    "After the session, participants can meet CDTI to review a project idea. Meetings must be requested on registration by sending the downloadable form to Andalucía TRADE before 10:00 on 10 December 2026."
+  ],
+  "why": "One of the few regional sessions dedicated to Cluster 4 Digital: AI, data and software companies in Andalusia can test a proposal idea with CDTI.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 4",
+    "Digital",
+    "Andalusia"
+  ],
+  "registration_url": "https://eventos.cdti.es/agenda/20261215_jornada_Digital_Malaga",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/jornada-informativa-andalucia-cluster-4-digital",
+  "status": "scheduled",
+  "es": {
+    "title": "Jornada informativa Andalucía sobre las convocatorias del Clúster 4 Digital de Horizonte Europa",
+    "summary": "Jornada en Málaga sobre las próximas convocatorias de digital del Clúster 4 de Horizonte Europa, dirigida a empresas, universidades y centros de investigación.",
+    "details": [
+      "La sesión se celebra de 10:00 a 13:45 en el Málaga TechPark. La inscripción está abierta hasta las 10:00 del 14 de diciembre de 2026.",
+      "Tras la jornada, los asistentes pueden reunirse con el CDTI para revisar una idea de proyecto. Las reuniones se solicitan al inscribirse, enviando la ficha descargable a Andalucía TRADE antes de las 10:00 del 10 de diciembre de 2026."
+    ],
+    "why": "Una de las pocas jornadas regionales dedicadas al Clúster 4 Digital: las empresas de IA, datos y software de Andalucía pueden contrastar una idea de propuesta con el CDTI.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 4",
+      "Digital",
+      "Andalucía"
+    ],
+    "location": "The Green Lemon, Málaga TechPark, Campanillas, Málaga"
+  }
+}
