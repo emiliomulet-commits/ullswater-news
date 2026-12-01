@@ -1,5 +1,5 @@
 # Open and forthcoming EU funding calls · EU Funding News · Ullswater Investments
-# Checked 2026-11-30 from the EU Funding & Tenders Portal. Columns: identifier | title | status | opens | deadline | budget | page
+# Checked 2026-12-01 from the EU Funding & Tenders Portal. Columns: identifier | title | status | opens | deadline | budget | page
 
 CREA-MEDIA-2027-DEVSLATE | European slate development | Open | 2026-09-30 | 2026-12-01 | €22.4M (topic total) | https://calls.ullswaterinvestments.com/call/crea-media-2027-devslate/
 DIGITAL-JU-CHIPS-2026-AI-GFP | AI compute evaluation and deployment platform for EU infrastructure | Open | 2026-07-07 | 2026-12-01 | ≈ €50M–€70M / project | https://calls.ullswaterinvestments.com/call/digital-ju-chips-2026-ai-gfp/
@@ -168,7 +168,8 @@ ERASMUS-YOUTH-2027-CB-SMC | Capacity Building in the field of Youth in South Med
 ERASMUS-YOUTH-2027-CB-SSA | Capacity Building in the field of Youth in Sub-Saharan Africa | Forthcoming | 2026-12-02 | 2027-03-02 | €9M (topic total) | https://calls.ullswaterinvestments.com/call/erasmus-youth-2027-cb-ssa/
 ERASMUS-YOUTH-2027-CB-WB | Capacity Building in the field of Youth in Western Balkans | Forthcoming | 2026-12-02 | 2027-03-02 | €3M (topic total) | https://calls.ullswaterinvestments.com/call/erasmus-youth-2027-cb-wb/
 ERASMUS-YOUTH-2027-YOUTH-TOG | European Youth Together 2027 | Forthcoming | 2026-12-02 | 2027-03-02 | €9.3M (topic total) | https://calls.ullswaterinvestments.com/call/erasmus-youth-2027-youth-tog/
-HORIZON-BRIDGING-2027-05-01 | Skills for innovative SMEs | Forthcoming | 2026-12-01 | 2027-03-03 | €30M (topic total) | https://calls.ullswaterinvestments.com/call/horizon-bridging-2027-05-01/
+LIFE-2027-CET-ENERCOMFACILITY | European Energy Communities Facility | Forthcoming | 2026-12-01 | 2027-03-02 | €15M (topic total) | https://calls.ullswaterinvestments.com/
+HORIZON-BRIDGING-2027-05-01 | Skills for innovative SMEs | Open | 2026-12-01 | 2027-03-03 | €30M (topic total) | https://calls.ullswaterinvestments.com/call/horizon-bridging-2027-05-01/
 ERASMUS-EDU-2027-EUR-UNIV | European Universities | Open | 2026-10-29 | 2027-03-04 | €218.4M (topic total) | https://calls.ullswaterinvestments.com/call/erasmus-edu-2027-eur-univ/
 ESC-SOLID-2027-VTHPA | ESC-SOLID-2027-VTHPA | Forthcoming | 2026-11-26 | 2027-03-04 | €5.5M (topic total) | https://calls.ullswaterinvestments.com/call/esc-solid-2027-vthpa/
 HORIZON-CL5-2027-01-D1-07 | Advancing understanding, modelling and prediction of extreme events in a changing climate | Open | 2026-11-17 | 2027-03-04 | ≈ €6M / project | https://calls.ullswaterinvestments.com/call/horizon-cl5-2027-01-d1-07/
@@ -216,6 +217,7 @@ HORIZON-CL5-2027-02-D3-15 | Production technologies for solar photovoltaics beyo
 HORIZON-CL5-2027-02-D3-24 | Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system | Forthcoming | 2026-12-03 | 2027-03-31 | ≈ €10M / project | https://calls.ullswaterinvestments.com/call/horizon-cl5-2027-02-d3-24/
 HORIZON-CL5-2027-02-D3-30 | Advancements in Direct Air Capture | Forthcoming | 2026-12-03 | 2027-03-31 | ≈ €8M / project | https://calls.ullswaterinvestments.com/call/horizon-cl5-2027-02-d3-30/
 HORIZON-CL5-2027-02-D3-33 | Support to the SET Plan stakeholders’ groups in geothermal energy | Forthcoming | 2026-12-03 | 2027-03-31 | €380k (topic total) | https://calls.ullswaterinvestments.com/call/horizon-cl5-2027-02-d3-33/
+HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA | Design Ecosystem and Enabling Quantum Design Tools Innovation | Open | 2026-12-01 | 2027-03-31 | ≈ €1M–€20M / project | https://calls.ullswaterinvestments.com/
 HORIZON-MSCA-2027-COFUND-01-01 | MSCA COFUND 2027 | Forthcoming | 2026-12-08 | 2027-04-06 | €51.3M (topic total) | https://calls.ullswaterinvestments.com/call/horizon-msca-2027-cofund-01-01/
 HORIZON-MSCA-2027-COFUND-02-01 | MSCA Choose Europe for Science 2027 | Forthcoming | 2026-12-08 | 2027-04-06 | €51.3M (topic total) | https://calls.ullswaterinvestments.com/call/horizon-msca-2027-cofund-02-01/
 CREA-MEDIA-2027-FILMDIST | European Film Distribution | Forthcoming | 2026-12-03 | 2027-04-08 | €38M (topic total) | https://calls.ullswaterinvestments.com/call/crea-media-2027-filmdist/
