@@ -1,0 +1,46 @@
+{
+  "slug": "cdti-eic-work-programme-2027-whats-new",
+  "title": "What's new in the EIC Work Programme 2027: from innovation to scale-up",
+  "start": "2026-12-15",
+  "end": "2026-12-15",
+  "type": "info-day",
+  "programme": "eic",
+  "mode": "online",
+  "city": "",
+  "location": "Online",
+  "organiser": "CDTI",
+  "summary": "An online information session by CDTI on the main changes in the European Innovation Council's 2027 work programme, focused on Transition, the Accelerator and STEP Scale-up.",
+  "details": [
+    "The session runs from 10:00 to 12:30 online. The connection link is sent the day before, and the session is recorded and published afterwards on the event page.",
+    "It covers three instruments: EIC Transition in its new single-beneficiary format, the EIC Accelerator, and the EIC STEP Scaleup and Scaleup Defence call, explaining the main updates, requirements and features of each. Registration is on CDTI's events platform."
+  ],
+  "why": "A Spanish-language briefing for start-ups and SMEs planning an EIC application in 2027, especially those considering the single-beneficiary Transition route or STEP Scaleup Defence.",
+  "tags": [
+    "EIC",
+    "EIC Accelerator",
+    "EIC Transition",
+    "STEP Scaleup",
+    "CDTI"
+  ],
+  "registration_url": "https://eventos.cdti.es/agenda/EIC2027_Transition-Accelerator-STEP-SEF",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/novedades-del-programa-de-trabajo-2027-del-eic-de-la-innovacion-al-escalado",
+  "status": "scheduled",
+  "es": {
+    "title": "Novedades del Programa de Trabajo 2027 del EIC: de la innovación al escalado",
+    "summary": "Jornada informativa en línea del CDTI sobre los principales cambios del programa de trabajo 2027 del Consejo Europeo de Innovación, centrada en Transition, el Accelerator y STEP Scale-up.",
+    "details": [
+      "La sesión se celebra en línea de 10:00 a 12:30. El enlace de conexión se envía el día anterior, y la sesión se graba y se publica después en la página del evento.",
+      "Trata tres instrumentos: EIC Transition en su nueva configuración monobeneficiario, el EIC Accelerator y la convocatoria EIC STEP Scaleup y Scaleup Defence, con las principales novedades, requisitos y características de cada uno. La inscripción se hace en la plataforma de eventos del CDTI."
+    ],
+    "why": "Una sesión en español para start-ups y pymes que preparan una solicitud al EIC en 2027, sobre todo las que estudian la vía monobeneficiario de Transition o STEP Scaleup Defence.",
+    "tags": [
+      "EIC",
+      "EIC Accelerator",
+      "EIC Transition",
+      "STEP Scaleup",
+      "CDTI"
+    ],
+    "location": "En línea"
+  }
+}

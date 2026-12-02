@@ -1,0 +1,49 @@
+{
+  "slug": "catalonia-info-day-2027-chips-ju-critical-space-technologies",
+  "title": "Catalonia info day: 2027 Chips JU calls and critical technologies for European non-dependence in space",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "type": "info-day",
+  "programme": "cluster-4",
+  "mode": "onsite",
+  "city": "Barcelona",
+  "location": "World Trade Center Barcelona, Moll de Barcelona s/n, South Building",
+  "organiser": "ACCIÓ, with CDTI",
+  "summary": "An information session held within the Chipnation 2026 congress on the 2027 European R&D funding opportunities for the semiconductor ecosystem and for critical space technologies.",
+  "details": [
+    "The session runs from 09:30 to 12:30 at the World Trade Center Barcelona.",
+    "The National Contact Points for digital and space present the upcoming 2027 calls of the Chips Joint Undertaking (Chips JU) and the calls on critical technologies for European non-dependence in space. The European Commission's officer for critical technologies explains how the EU identifies and prioritises these technologies. Proposal reviews with the relevant National Contact Points can be requested."
+  ],
+  "why": "A focused briefing for semiconductor and space-technology companies, with the option of having a draft proposal reviewed by the National Contact Points.",
+  "tags": [
+    "Chips JU",
+    "Semiconductors",
+    "Space",
+    "Critical technologies",
+    "Catalonia"
+  ],
+  "registration_url": "https://agenda.accio.gencat.cat/cercador/-/actes/2026/12/09/2188520/horizon-europe-infoday-convocatories-2027-chips-ju-tecnologies-critiques-per-a-la-no-dependencia-europea-a-lespai",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/infoday-cataluna-convocatorias-2027-chips-ju-tecnologias-criticas-para-la-no-dependencia-europea-en",
+  "status": "scheduled",
+  "es": {
+    "title": "Infoday Cataluña: convocatorias 2027 de la Chips JU y tecnologías críticas para la no dependencia europea en el espacio",
+    "summary": "Sesión informativa en el marco del congreso Chipnation 2026 sobre las oportunidades de financiación europea de I+D+i previstas para 2027 para el ecosistema de semiconductores y para tecnologías críticas del espacio.",
+    "details": [
+      "La sesión se celebra de 9:30 a 12:30 en el World Trade Center Barcelona.",
+      "Los puntos nacionales de contacto de digital y espacio presentan las próximas convocatorias 2027 de la Chips Joint Undertaking (Chips JU) y las convocatorias sobre tecnologías críticas para la no dependencia europea en el espacio. El responsable de tecnologías críticas de la Comisión Europea explica cómo la UE identifica y prioriza estas tecnologías. Se pueden solicitar revisiones de propuestas con los puntos nacionales de contacto correspondientes."
+    ],
+    "why": "Una sesión centrada en empresas de semiconductores y de tecnología espacial, con la opción de que los puntos nacionales de contacto revisen un borrador de propuesta.",
+    "tags": [
+      "Chips JU",
+      "Semiconductores",
+      "Espacio",
+      "Tecnologías críticas",
+      "Cataluña"
+    ],
+    "location": "World Trade Center Barcelona, Moll de Barcelona s/n, Edificio Sur",
+    "series_title": "Jornadas informativas de Horizonte Europa 2027 en las comunidades autónomas"
+  },
+  "series": "horizon-europe-2027-spain-regional-info-days",
+  "series_title": "Horizon Europe 2027 info days in Spain's regions"
+}

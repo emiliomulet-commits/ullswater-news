@@ -1,0 +1,44 @@
+{
+  "slug": "european-maritime-day-2027-santander",
+  "title": "European Maritime Day 2027 in Santander (workshop proposals until 7 December)",
+  "start": "2027-05-20",
+  "end": "2027-05-21",
+  "type": "conference",
+  "programme": "other",
+  "mode": "onsite",
+  "city": "Santander",
+  "location": "Santander, Cantabria",
+  "organiser": "European Commission, with the Government of Cantabria (SODERCAN)",
+  "summary": "The EU's annual meeting point for the blue economy comes to Santander. The call for workshop proposals is open until 7 December 2026.",
+  "details": [
+    "The European Commission runs the event and selects the workshops. The Government of Cantabria, coordinated by SODERCAN, co-organises the Santander edition.",
+    "Companies, research centres, universities, technology centres and associations linked to the maritime sector and the blue economy can propose a workshop through the Commission's Maritime Forum until 7 December 2026."
+  ],
+  "why": "Organising a workshop gives visibility to a project or consortium in front of the Commission's maritime services and potential partners for EMFAF and Horizon Europe ocean calls.",
+  "tags": [
+    "Blue economy",
+    "EMFAF",
+    "Maritime",
+    "Cantabria"
+  ],
+  "registration_url": "https://maritime-forum.ec.europa.eu/theme/governance/european-maritime-day/workshops_en",
+  "source_name": "SODERCAN",
+  "source_url": "https://www.sodercan.es/ultima-semana-para-presentar-propuestas-de-workshops-al-european-maritime-day-2027/",
+  "es": {
+    "title": "Día Marítimo Europeo 2027 en Santander (propuestas de talleres hasta el 7 de diciembre)",
+    "summary": "El encuentro anual de la UE sobre economía azul llega a Santander. La convocatoria de propuestas de talleres está abierta hasta el 7 de diciembre de 2026.",
+    "details": [
+      "La Comisión Europea organiza el evento y selecciona los talleres. El Gobierno de Cantabria, coordinado por SODERCAN, coorganiza la edición de Santander.",
+      "Empresas, centros de investigación, universidades, centros tecnológicos y asociaciones vinculadas al sector marítimo y la economía azul pueden proponer un taller a través del Maritime Forum de la Comisión hasta el 7 de diciembre de 2026."
+    ],
+    "why": "Organizar un taller da visibilidad a un proyecto o consorcio ante los servicios marítimos de la Comisión y ante posibles socios para convocatorias del FEMPA y de Horizonte Europa sobre océanos.",
+    "tags": [
+      "Economía azul",
+      "FEMPA",
+      "Marítimo",
+      "Cantabria"
+    ],
+    "location": "Santander, Cantabria"
+  },
+  "status": "scheduled"
+}

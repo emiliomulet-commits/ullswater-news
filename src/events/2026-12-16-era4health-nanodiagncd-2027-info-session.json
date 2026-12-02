@@ -1,0 +1,44 @@
+{
+  "slug": "era4health-nanodiagncd-2027-info-session",
+  "title": "ERA4Health NanoDiagNCD 2027 call: ISCIII information session",
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "type": "info-day",
+  "programme": "cluster-1",
+  "mode": "online",
+  "city": "",
+  "location": "Online (ISCIII YouTube channel)",
+  "organiser": "Instituto de Salud Carlos III (ISCIII)",
+  "summary": "An online presentation of the €15.22 million ERA4Health joint call on nanotechnology-based diagnostic and monitoring tools for non-communicable diseases.",
+  "details": [
+    "The session runs from 10:00 to 13:30 CET and can be followed live on the ISCIII YouTube channel.",
+    "Spanish teams can be funded by AEI, ISCIII, the Andalusian Health Department and FICYT/SEKUENS, with €1.8 million in total and different eligibility rules for each funder."
+  ],
+  "why": "Useful for Spanish groups and companies checking which national funder can support them before joining a NanoDiagNCD consortium.",
+  "tags": [
+    "ERA4Health",
+    "Horizon Europe",
+    "Diagnostics",
+    "ISCIII"
+  ],
+  "registration_url": "https://www.youtube.com/@InstitutodeSaludCarlosIII/streams",
+  "source_name": "Agencia Estatal de Investigación (AEI)",
+  "source_url": "https://www.aei.gob.es/noticias/agencia-estatal-investigacion-financia-participacion-espanola-convocatoria-europea",
+  "es": {
+    "title": "Convocatoria ERA4Health NanoDiagNCD 2027: sesión informativa del ISCIII",
+    "summary": "Presentación en línea de la convocatoria conjunta ERA4Health de 15,22 millones de euros sobre herramientas de diagnóstico y seguimiento basadas en nanotecnología para enfermedades no transmisibles.",
+    "details": [
+      "La sesión se celebra de 10:00 a 13:30 CET y puede seguirse en directo en el canal de YouTube del ISCIII.",
+      "Los equipos españoles pueden recibir financiación de la AEI, el ISCIII, la Consejería de Salud de Andalucía y FICYT/SEKUENS, con 1,8 millones de euros en total y reglas de elegibilidad distintas para cada financiador."
+    ],
+    "why": "Útil para grupos y empresas españoles que quieran comprobar qué financiador nacional puede apoyarles antes de entrar en un consorcio NanoDiagNCD.",
+    "tags": [
+      "ERA4Health",
+      "Horizonte Europa",
+      "Diagnóstico",
+      "ISCIII"
+    ],
+    "location": "En línea (canal de YouTube del ISCIII)"
+  },
+  "status": "scheduled"
+}

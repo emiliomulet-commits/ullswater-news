@@ -1,0 +1,49 @@
+{
+  "slug": "valencia-info-day-2027-cluster-5-cluster-6-missions",
+  "title": "Valencia region info day: 2027 Horizon Europe calls in Cluster 5, Cluster 6, Missions and the Clean Industrial Deal",
+  "start": "2026-12-14",
+  "end": "2026-12-14",
+  "type": "info-day",
+  "programme": "cluster-5",
+  "mode": "onsite",
+  "city": "Paterna (Valencia)",
+  "location": "Instituto Tecnológico de la Energía, Paterna, Valencia",
+  "organiser": "IVACE and REDIT, with the Instituto Tecnológico de la Energía and CDTI",
+  "summary": "A regional session presenting the 2027 Horizon Europe calls in Cluster 5, Cluster 6, four EU Missions and the horizontal Clean Industrial Deal, Bridging Actions and Nature calls.",
+  "details": [
+    "The session runs from 09:30 to 13:30 at the Instituto Tecnológico de la Energía in Paterna.",
+    "CDTI presents the calls in Cluster 5 Climate, Energy and Mobility, Cluster 6, the Cities, Climate Adaptation, Ocean and Soil Missions, and the Clean Industrial Deal, Bridging Actions and Nature calls. Participants can ask questions, briefly pitch a project idea and meet other players in the innovation ecosystem. Registration is on the event's official page."
+  ],
+  "why": "Useful for companies and technology centres in the Valencia region weighing energy, mobility or climate topics for 2027, and a chance to pitch an idea to potential partners.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 5",
+    "Cluster 6",
+    "Clean Industrial Deal",
+    "Valencia"
+  ],
+  "registration_url": "https://www.seimed.eu/event/infoday-regional-horizonte-europa-convocatorias-2027-cluster-5-cluster-6-missions-bridging-actions-nature-calls-12309/register",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/infoday-regional-comunidad-valenciana-convocatorias-2027-del-cluster-5-cluster-6-misiones-clean",
+  "status": "scheduled",
+  "es": {
+    "title": "Infoday Comunidad Valenciana: convocatorias 2027 de Horizonte Europa del Clúster 5, Clúster 6, Misiones y Clean Industrial Deal",
+    "summary": "Jornada regional que presenta las convocatorias 2027 de Horizonte Europa del Clúster 5, del Clúster 6, de cuatro Misiones de la UE y de las convocatorias horizontales Clean Industrial Deal, Bridging Actions y Nature.",
+    "details": [
+      "La sesión se celebra de 9:30 a 13:30 en el Instituto Tecnológico de la Energía, en Paterna.",
+      "El CDTI presenta las convocatorias del Clúster 5 Clima, Energía y Movilidad, del Clúster 6, de las Misiones de Ciudades, Adaptación al Cambio Climático, Océanos y Suelos, y de las convocatorias Clean Industrial Deal, Bridging Actions y Nature. Los asistentes pueden plantear dudas, presentar brevemente una idea de proyecto y conectar con otros agentes del ecosistema innovador. La inscripción se hace en la página oficial del evento."
+    ],
+    "why": "Útil para empresas y centros tecnológicos de la Comunidad Valenciana que estudian temas de energía, movilidad o clima para 2027, y una ocasión para presentar una idea a posibles socios.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 5",
+      "Clúster 6",
+      "Clean Industrial Deal",
+      "Comunidad Valenciana"
+    ],
+    "location": "Instituto Tecnológico de la Energía, Paterna, Valencia",
+    "series_title": "Jornadas informativas de Horizonte Europa 2027 en las comunidades autónomas"
+  },
+  "series": "horizon-europe-2027-spain-regional-info-days",
+  "series_title": "Horizon Europe 2027 info days in Spain's regions"
+}

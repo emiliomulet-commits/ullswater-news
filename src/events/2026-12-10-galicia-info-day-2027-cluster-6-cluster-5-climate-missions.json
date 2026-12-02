@@ -1,0 +1,49 @@
+{
+  "slug": "galicia-info-day-2027-cluster-6-cluster-5-climate-missions",
+  "title": "Galicia info day: 2027 Horizon Europe calls in Cluster 6, Cluster 5-Climate and Missions",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "type": "info-day",
+  "programme": "cluster-6",
+  "mode": "onsite",
+  "city": "Santiago de Compostela",
+  "location": "Galician Innovation Agency, Rúa Airas Nunes s/n, Santiago de Compostela",
+  "organiser": "Galician Innovation Agency (GAIN), with CDTI",
+  "summary": "An in-person session presenting the 2027 Horizon Europe calls in Cluster 6, Cluster 5-Climate, the Ocean, Soil and Climate Adaptation Missions, and the horizontal Nature and Bridging actions.",
+  "details": [
+    "The session runs from 10:00 to 13:00 at the Galician Innovation Agency in Santiago de Compostela.",
+    "Spain's National Contact Point for Cluster 6, the Soil Mission and PRIMA presents the calls and holds one-to-one meetings with interested organisations. Registration is on the event's official page."
+  ],
+  "why": "Agri-food, marine and bioeconomy organisations in Galicia can discuss a 2027 project idea face to face with the National Contact Point.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 6",
+    "Cluster 5",
+    "EU Missions",
+    "Galicia"
+  ],
+  "registration_url": "http://gain.xunta.gal/eventos/711/infoday+das+convocatorias+2027+cl6+cl5+-+clima+misions+oceanos+solo+clima+actividades+horizontais+nature+bridging+actions",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/infoday-en-galicia-convocatorias-2027-cl6-cl5-clima-y-misiones-oceanos-suelo-y-clima-nature-y",
+  "status": "scheduled",
+  "es": {
+    "title": "Infoday Galicia: convocatorias 2027 de Horizonte Europa del Clúster 6, Clúster 5-Clima y Misiones",
+    "summary": "Jornada presencial que presenta las convocatorias 2027 de Horizonte Europa del Clúster 6, del Clúster 5-Clima, de las Misiones de Océanos, Suelos y Adaptación al Cambio Climático, y de las acciones horizontales Nature y Bridging.",
+    "details": [
+      "La sesión se celebra de 10:00 a 13:00 en la Agencia Gallega de Innovación, en Santiago de Compostela.",
+      "La punto nacional de contacto del Clúster 6, de la Misión de Suelos y de PRIMA presenta las convocatorias y mantiene reuniones bilaterales con las entidades interesadas. La inscripción se hace en la página oficial del evento."
+    ],
+    "why": "Las entidades agroalimentarias, marinas y de bioeconomía de Galicia pueden comentar en persona una idea de proyecto para 2027 con la punto nacional de contacto.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 6",
+      "Clúster 5",
+      "Misiones de la UE",
+      "Galicia"
+    ],
+    "location": "Agencia Gallega de Innovación, Rúa Airas Nunes s/n, Santiago de Compostela",
+    "series_title": "Jornadas informativas de Horizonte Europa 2027 en las comunidades autónomas"
+  },
+  "series": "horizon-europe-2027-spain-regional-info-days",
+  "series_title": "Horizon Europe 2027 info days in Spain's regions"
+}

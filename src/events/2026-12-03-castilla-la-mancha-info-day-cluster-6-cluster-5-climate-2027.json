@@ -41,6 +41,9 @@
       "Misiones de la UE",
       "Castilla-La Mancha"
     ],
-    "location": "Salón de Actos del Instituto de Desarrollo Regional (IDR), Paseo de los Estudiantes s/n, Albacete; retransmisión a otros campus de la UCLM"
-  }
+    "location": "Salón de Actos del Instituto de Desarrollo Regional (IDR), Paseo de los Estudiantes s/n, Albacete; retransmisión a otros campus de la UCLM",
+    "series_title": "Jornadas informativas de Horizonte Europa 2027 en las comunidades autónomas"
+  },
+  "series": "horizon-europe-2027-spain-regional-info-days",
+  "series_title": "Horizon Europe 2027 info days in Spain's regions"
 }

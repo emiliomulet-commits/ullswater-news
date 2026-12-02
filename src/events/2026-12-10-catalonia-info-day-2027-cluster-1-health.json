@@ -1,0 +1,49 @@
+{
+  "slug": "catalonia-info-day-2027-cluster-1-health",
+  "title": "Catalonia info day on the 2027 Horizon Europe Health Cluster calls",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "type": "info-day",
+  "programme": "cluster-1",
+  "mode": "onsite",
+  "city": "Barcelona",
+  "location": "ACCIÓ, Passeig de Gràcia 129, Barcelona",
+  "organiser": "ACCIÓ and CDTI, with the Enterprise Europe Network",
+  "summary": "An information session in Barcelona on what is new in the 2027 calls of Cluster 1 Health, the Cancer Mission and the Innovative Health Initiative (IHI).",
+  "details": [
+    "The session runs from 10:00 to 12:30 at ACCIÓ's offices in Barcelona.",
+    "Sessions cover the 2027 calls of Cluster 1, the Cancer Mission and IHI, help to improve proposals already in preparation, and ACCIÓ's services for accessing these funds. One-to-one meetings with the National Contact Points and ACCIÓ can be requested. Registration is on the event's official page."
+  ],
+  "why": "Health companies and research groups preparing 2027 Cluster 1, Cancer Mission or IHI proposals can get feedback on a draft while there is still time to change it.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 1",
+    "Cancer Mission",
+    "IHI",
+    "Catalonia"
+  ],
+  "registration_url": "https://eventos.cdti.es/agenda/20261210_CL1_Cataluna",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/jornada-informativa-en-cataluna-sobre-las-convocatorias-2027-del-cluster-de-salud",
+  "status": "scheduled",
+  "es": {
+    "title": "Jornada informativa en Cataluña sobre las convocatorias 2027 del Clúster de Salud de Horizonte Europa",
+    "summary": "Sesión informativa en Barcelona sobre las novedades de las convocatorias 2027 del Clúster 1 Salud, la Misión de Cáncer y la Innovative Health Initiative (IHI).",
+    "details": [
+      "La sesión se celebra de 10:00 a 12:30 en la sede de ACCIÓ en Barcelona.",
+      "Las sesiones tratan las convocatorias 2027 del Clúster 1, la Misión de Cáncer y la IHI, cómo mejorar las propuestas que ya se están preparando y los servicios de ACCIÓ para acceder a estos fondos. Se pueden pedir reuniones bilaterales con los puntos nacionales de contacto y con ACCIÓ. La inscripción se hace en la página oficial del evento."
+    ],
+    "why": "Las empresas de salud y los grupos de investigación que preparan propuestas para 2027 en el Clúster 1, la Misión de Cáncer o la IHI pueden recibir comentarios sobre un borrador cuando aún hay tiempo para cambiarlo.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 1",
+      "Misión de Cáncer",
+      "IHI",
+      "Cataluña"
+    ],
+    "location": "ACCIÓ, Passeig de Gràcia 129, Barcelona",
+    "series_title": "Jornadas informativas de Horizonte Europa 2027 en las comunidades autónomas"
+  },
+  "series": "horizon-europe-2027-spain-regional-info-days",
+  "series_title": "Horizon Europe 2027 info days in Spain's regions"
+}

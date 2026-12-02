@@ -1,0 +1,44 @@
+{
+  "slug": "eciv-open-call-2-info-webinar",
+  "title": "ECIV Open Call 2: interregional information webinar",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "type": "webinar",
+  "programme": "horizon-europe",
+  "mode": "online",
+  "city": "",
+  "location": "Online",
+  "organiser": "European Circular Innovation Valley (ECIV), co-led by the Government of Navarra and Sodena",
+  "summary": "An online information session on ECIV's €10.3 million second open call for near-market circular economy projects, funded by Horizon Europe and regional partners.",
+  "details": [
+    "The interregional webinar starts at 13:30 on Friday 11 December 2026. A separate session for entities from Navarra follows on Tuesday 15 December at 13:00.",
+    "The call funds projects of €500,000 to €3 million at TRL 6–8, with up to €500,000 per beneficiary, and closes on 26 February 2027 at 17:00 CET. Partner search is supported on a B2Match platform."
+  ],
+  "why": "The webinar is the best moment to check eligibility and consortium rules before committing partners from at least two ECIV funding territories.",
+  "tags": [
+    "Horizon Europe",
+    "Cascade funding",
+    "Circular economy",
+    "Navarra"
+  ],
+  "registration_url": "https://eciv.eu/calls/view/8/open-call-2",
+  "source_name": "Gobierno de Navarra",
+  "source_url": "https://www.navarra.es/es/-/nota-prensa/el-proyecto-europeo-eciv-liderado-por-gobierno-de-navarra-abre-su-segunda-convocatoria-de-ayudas-a-proyectos-para-impulsar-la-economia-circular",
+  "es": {
+    "title": "ECIV Open Call 2: seminario web informativo interregional",
+    "summary": "Sesión informativa en línea sobre la segunda convocatoria de ECIV, de 10,3 millones de euros, para proyectos de economía circular cercanos al mercado, financiada por Horizonte Europa y socios regionales.",
+    "details": [
+      "El seminario web interregional empieza a las 13:30 del viernes 11 de diciembre de 2026. Habrá una sesión aparte para entidades navarras el martes 15 de diciembre a las 13:00.",
+      "La convocatoria financia proyectos de 500.000 euros a 3 millones en TRL 6-8, con hasta 500.000 euros por beneficiario, y se cierra el 26 de febrero de 2027 a las 17:00 CET. La búsqueda de socios cuenta con una plataforma B2Match."
+    ],
+    "why": "El seminario es el mejor momento para comprobar la elegibilidad y las reglas del consorcio antes de comprometer socios de al menos dos territorios financiadores de ECIV.",
+    "tags": [
+      "Horizonte Europa",
+      "Financiación en cascada",
+      "Economía circular",
+      "Navarra"
+    ],
+    "location": "En línea"
+  },
+  "status": "scheduled"
+}

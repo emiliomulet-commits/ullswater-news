@@ -1,0 +1,47 @@
+{
+  "slug": "granada-info-day-2027-cluster-2-new-european-bauhaus",
+  "title": "Granada info day: 2027 Horizon Europe Cluster 2 calls and the New European Bauhaus",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "type": "info-day",
+  "programme": "cluster-2",
+  "mode": "onsite",
+  "city": "Granada",
+  "location": "Edificio Macroscopio (Pabellón Tecno-Foro), Parque de las Ciencias, Granada",
+  "organiser": "Andalucía TRADE, with Granada 2031 European Capital of Culture Consortium, Clúster onTech, EEN Andalucía, Red OTRI Andalucía and Red PIDI",
+  "summary": "An in-person session in Granada on the 2027 calls of Horizon Europe Cluster 2 (Culture, Creativity and Inclusive Society) and the upcoming New European Bauhaus calls, with pitching and partner matching.",
+  "details": [
+    "The session runs from 10:00 to 14:25. The National Contact Points of Andalucía TRADE and FECYT present the 2027 Cluster 2 calls, FECYT's New European Bauhaus contact point presents the upcoming NEB calls, and a programme evaluator shares tips.",
+    "Organisations can briefly present their capabilities in a pitching session, and there are partner-matching activities and networking around the three Cluster 2 destinations. One-to-one meetings with the contact points can be requested when registering. Registration closes on 8 December 2026."
+  ],
+  "why": "Cluster 2 consortia mix universities, cultural bodies, companies and public authorities; this session is a practical place in Andalusia to find partners for 2027 proposals.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 2",
+    "New European Bauhaus",
+    "Andalusia"
+  ],
+  "registration_url": "https://forms.cloud.microsoft/e/iUHGbbLj1V?origin=lprLink",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/granada-acoge-el-infoday-regional-de-horizonte-europa-sobre-las-call-2027-del-cluster-2",
+  "es": {
+    "title": "Jornada informativa en Granada: convocatorias 2027 del Clúster 2 de Horizonte Europa y la Nueva Bauhaus Europea",
+    "summary": "Jornada presencial en Granada sobre las convocatorias 2027 del Clúster 2 de Horizonte Europa (Cultura, Creatividad y Sociedad Inclusiva) y las próximas convocatorias de la Nueva Bauhaus Europea, con pitching y búsqueda de socios.",
+    "details": [
+      "La sesión se celebra de 10:00 a 14:25. Los puntos nacionales de contacto de Andalucía TRADE y FECYT presentan las convocatorias 2027 del Clúster 2, el punto de contacto de la Nueva Bauhaus Europea de FECYT presenta las próximas convocatorias NEB y un evaluador del programa comparte consejos.",
+      "Las organizaciones pueden presentar brevemente sus capacidades en una sesión de pitching, y hay actividades de búsqueda de socios y networking en torno a los tres destinos del Clúster 2. Se pueden solicitar reuniones bilaterales con los puntos de contacto al inscribirse. La inscripción se cierra el 8 de diciembre de 2026."
+    ],
+    "why": "Los consorcios del Clúster 2 combinan universidades, entidades culturales, empresas y administraciones; esta jornada es un lugar práctico en Andalucía para encontrar socios para las propuestas de 2027.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 2",
+      "Nueva Bauhaus Europea",
+      "Andalucía"
+    ],
+    "location": "Edificio Macroscopio (Pabellón Tecno-Foro), Parque de las Ciencias, Granada",
+    "series_title": "Jornadas informativas de Horizonte Europa 2027 en las comunidades autónomas"
+  },
+  "status": "scheduled",
+  "series": "horizon-europe-2027-spain-regional-info-days",
+  "series_title": "Horizon Europe 2027 info days in Spain's regions"
+}
