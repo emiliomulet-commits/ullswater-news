@@ -1,0 +1,81 @@
+{
+  "slug": "industrial-ai-blueprint-snabe-ten-game-changers",
+  "date": "2026-11-30",
+  "category": "digital-ai",
+  "title": "Industrial AI blueprint sets ten game changers for Europe",
+  "dek": "Special Envoy Jim Hagemann Snabe hands von der Leyen a blueprint naming six priority sectors and ten initiatives to speed up industrial AI adoption in Europe.",
+  "key_facts": [
+    [
+      "Author",
+      "Jim Hagemann Snabe, Special Envoy for Industrial AI"
+    ],
+    [
+      "Priority sectors",
+      "Health, transport, agri-food, defence and space, advanced manufacturing, robotics"
+    ],
+    [
+      "Initiatives",
+      "10 game changers, each with a 2030 vision and 12-month steps"
+    ],
+    [
+      "Compute goal",
+      "Boost Europe's compute capacity to 15% of global share"
+    ],
+    [
+      "Next step",
+      "Commission to take stock of progress in March 2027"
+    ]
+  ],
+  "body": [
+    "On 30 November 2026 Commission President Ursula von der Leyen received a blueprint on industrial artificial intelligence from Jim Hagemann Snabe, whom the Commission appointed Special Envoy for Industrial AI on 3 June 2026. The report was originally planned for March, but was brought forward as a blueprint with initial recommendations because of the speed of AI progress.",
+    "The blueprint rests on three principles: AI should preserve human agency, deliver real value and shared prosperity, and serve people. It singles out six sectors where AI could be transformative for Europe (health, transport, agri-food, defence and space, advanced manufacturing and robotics) and reviews four layers of the industrial AI stack: AI models, governance, energy and compute, and semiconductors. It warns that Europe risks falling further behind without immediate action.",
+    "Ten game-changing initiatives are proposed for the Commission and industry, each with a vision for 2030 and concrete steps within 12 months. They include raising Europe's compute capacity to 15% of global share, a stronger EU role in advanced semiconductors, AI for preventive healthcare and precision agriculture, and responsible defence systems. Four enablers are identified: simpler rules, more data sharing, certification of AI models and targeted financing. The Commission will review the recommendations, has opened a call for input and feedback, and will take stock of progress in March 2027."
+  ],
+  "why": "Ullswater Investments analysis: the blueprint is not a funding call, but it signals where EU AI money is likely to concentrate in the coming work programmes. Companies and consortia working on AI in health, manufacturing, agri-food, robotics, transport or defence should align their project narratives with these sectors and with themes such as data sharing and model certification. The call for input is also a chance for industry to shape the initiatives before the March 2027 stocktake.",
+  "tags": [
+    "Artificial intelligence",
+    "Industrial AI",
+    "Semiconductors",
+    "Compute"
+  ],
+  "source_name": "European Commission – Press corner",
+  "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
+  "es": {
+    "title": "Un plan de IA industrial propone diez iniciativas clave para Europa",
+    "dek": "El enviado especial Jim Hagemann Snabe entrega a Von der Leyen un plan que identifica seis sectores prioritarios y diez iniciativas para acelerar la adopción de la IA industrial en Europa.",
+    "key_facts": [
+      [
+        "Autor",
+        "Jim Hagemann Snabe, enviado especial para la IA industrial"
+      ],
+      [
+        "Sectores prioritarios",
+        "Salud, transporte, agroalimentario, defensa y espacio, fabricación avanzada, robótica"
+      ],
+      [
+        "Iniciativas",
+        "10 iniciativas transformadoras, cada una con una visión a 2030 y pasos a 12 meses"
+      ],
+      [
+        "Objetivo de computación",
+        "Elevar la capacidad de computación de Europa al 15 % del total mundial"
+      ],
+      [
+        "Próximo paso",
+        "La Comisión hará balance de los avances en marzo de 2027"
+      ]
+    ],
+    "body": [
+      "El 30 de noviembre de 2026 la presidenta de la Comisión, Ursula von der Leyen, recibió un plan sobre inteligencia artificial industrial de Jim Hagemann Snabe, a quien la Comisión nombró enviado especial para la IA industrial el 3 de junio de 2026. El informe estaba previsto inicialmente para marzo, pero se adelantó en forma de plan con recomendaciones iniciales debido a la rapidez de los avances de la IA.",
+      "El plan se basa en tres principios: la IA debe preservar la capacidad de decisión humana, aportar valor real y prosperidad compartida, y estar al servicio de las personas. Destaca seis sectores en los que la IA podría ser transformadora para Europa (salud, transporte, agroalimentario, defensa y espacio, fabricación avanzada y robótica) y analiza cuatro capas de la cadena de la IA industrial: modelos de IA, gobernanza, energía y computación, y semiconductores. Advierte de que Europa corre el riesgo de quedarse aún más atrás si no actúa de inmediato.",
+      "Se proponen diez iniciativas transformadoras para la Comisión y la industria, cada una con una visión para 2030 y pasos concretos en un plazo de 12 meses. Entre ellas figuran elevar la capacidad de computación de Europa al 15 % del total mundial, reforzar el papel de la UE en semiconductores avanzados, la IA para la salud preventiva y la agricultura de precisión, y sistemas de defensa responsables. Se identifican cuatro facilitadores: normas más sencillas, más intercambio de datos, certificación de modelos de IA y financiación específica. La Comisión estudiará las recomendaciones, ha abierto una consulta para recabar aportaciones y hará balance de los avances en marzo de 2027."
+    ],
+    "why": "Análisis de Ullswater Investments: el plan no es una convocatoria de financiación, pero indica dónde es probable que se concentre el dinero de la UE para IA en los próximos programas de trabajo. Las empresas y consorcios que trabajan con IA en salud, fabricación, agroalimentación, robótica, transporte o defensa deberían alinear el relato de sus proyectos con estos sectores y con temas como el intercambio de datos y la certificación de modelos. La consulta abierta es también una oportunidad para que la industria influya en las iniciativas antes del balance de marzo de 2027.",
+    "tags": [
+      "Inteligencia artificial",
+      "IA industrial",
+      "Semiconductores",
+      "Computación"
+    ]
+  }
+}

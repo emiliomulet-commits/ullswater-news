@@ -1,5 +1,64 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## Spain clears €156.8m for ISCIII's 2027 health research call
+URL: https://news.ullswaterinvestments.com/2026/12/isciii-strategic-action-health-2027-157-million/
+Date: 2026-12-01 · Category: Health & Health Data · Source: La Moncloa – Referencia del Consejo de Ministros (https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261201-referencia-rueda-de-prensa-ministros.aspx)
+
+The Council of Ministers lets the Carlos III Health Institute process its 2027 Strategic Action in Health call early, with €156.8 million spread over 2027–2031.
+
+- Call: Acción Estratégica en Salud 2027 (Strategic Action in Health)
+- Managed by: Instituto de Salud Carlos III (ISCIII)
+- Total: €156,814,440, in annual instalments from 2027 to 2031
+- 2027 instalment: €96,256,290
+- Decision: Council of Ministers, 1 December 2026 (early processing)
+
+Spain's Council of Ministers approved on 1 December 2026 an agreement that raises the limits on future spending commitments of the Instituto de Salud Carlos III (ISCIII). The change allows the institute to process in advance the competitive call of the Strategic Action in Health (Acción Estratégica en Salud) for 2027, which groups the health research grants managed by ISCIII.
+The new call will be funded with annual instalments from 2027 to 2031 for a total of €156,814,440. The largest share falls in 2027, with €96,256,290, followed by €48,072,750 in 2028. Because the commitments from earlier calls also weigh on those years, the agreement lifts the 2027 commitment limit and authorises a 2031 instalment.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: early processing means the 2027 call can be prepared and published sooner, so hospitals, research institutes, universities and companies working with them should start planning proposals now. The multi-year profile shows that most funding is front-loaded into the first two years, which suits projects ready to start quickly. Teams also preparing EU health applications under Horizon Europe or EU4Health can use the national call to build preliminary results and partnerships.
+
+---
+
+## Commission partly clears Spain's final €25.9bn recovery payment
+URL: https://news.ullswaterinvestments.com/2026/11/spain-final-recovery-payment-25-9-billion-partial-green-light/
+Date: 2026-11-30 · Category: Spain · Source: European Commission – Press corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2622)
+
+Brussels backs most of Spain's seventh and last NextGenerationEU payment request, flags seven unmet milestones and targets and confirms a €627 million cut.
+
+- Payment request: Seventh and final, €25.9 billion (gross) under the Recovery and Resilience Facility
+- Fulfilled: 93 of 97 milestones and 48 of 51 targets
+- Not fully met: 7 milestones and targets, including the Next Tech financial instrument
+- Confirmed reduction: €627 million (temporary employment reform in the civil service)
+- Next steps: EFC opinion within four weeks; Spain has two months to submit observations
+
+On 30 November 2026 the European Commission gave a partial green light to Spain's seventh and final payment request under the Recovery and Resilience Facility, worth €25.9 billion. Spain submitted the request on 30 September 2026. It rests on 148 milestones and targets, and the Commission found that 93 of the 97 milestones and 48 of the 51 targets have been satisfactorily fulfilled. The request covers reforms and investments in renewable energy, water efficiency, sustainable transport, semiconductor value chains, business competitiveness, social and affordable housing, the digital and energy transition of public administration, health, aerospace and social investment.
+Among the flagship measures are support for renewable hydrogen and industrial decarbonisation, the semiconductor and advanced technology ecosystem (R&D, clean-room infrastructure and dedicated financing facilities), new financing tools run by the national promotional bank ICO and the Regional Resilience Fund, and the National Health Data Space. Seven milestones and targets were judged not fully met. They concern green transition investments, social services, support for vulnerable groups, entrepreneurs and microenterprises, rare disease care and services for victims of sexual violence, a justice and anti-corruption reform, and the Next Tech financial instrument. Separately, the Commission definitively reduced Spain's allocation by €627 million, the amount suspended in July 2025 over the reversal of a milestone on temporary employment in the civil service.
+The preliminary assessment now goes to the Economic and Financial Committee, which has four weeks to give its opinion. Spain will have two months to present observations on the unmet milestones and targets; if the Commission maintains its view, it will proportionally reduce the €25.9 billion. Payment for the milestones and targets already cleared can follow the committee's positive opinion and a Commission payment decision. Spain's plan is backed by €80 billion in grants and €21 billion in loans, and the Facility closes at the end of 2026.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is the closing stage of Spain's recovery plan, so applicants should not expect new calls funded by the Facility; the remaining question is how much of the final tranche is paid. Companies that rely on instruments named in the assessment, such as ICO financing lines, the Regional Resilience Fund or Next Tech, should follow the final decision closely. For new R&D and innovation projects, the focus now shifts to national programmes, ERDF-funded regional calls and EU programmes such as Horizon Europe.
+
+---
+
+## Industrial AI blueprint sets ten game changers for Europe
+URL: https://news.ullswaterinvestments.com/2026/11/industrial-ai-blueprint-snabe-ten-game-changers/
+Date: 2026-11-30 · Category: Digital & AI · Source: European Commission – Press corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617)
+
+Special Envoy Jim Hagemann Snabe hands von der Leyen a blueprint naming six priority sectors and ten initiatives to speed up industrial AI adoption in Europe.
+
+- Author: Jim Hagemann Snabe, Special Envoy for Industrial AI
+- Priority sectors: Health, transport, agri-food, defence and space, advanced manufacturing, robotics
+- Initiatives: 10 game changers, each with a 2030 vision and 12-month steps
+- Compute goal: Boost Europe's compute capacity to 15% of global share
+- Next step: Commission to take stock of progress in March 2027
+
+On 30 November 2026 Commission President Ursula von der Leyen received a blueprint on industrial artificial intelligence from Jim Hagemann Snabe, whom the Commission appointed Special Envoy for Industrial AI on 3 June 2026. The report was originally planned for March, but was brought forward as a blueprint with initial recommendations because of the speed of AI progress.
+The blueprint rests on three principles: AI should preserve human agency, deliver real value and shared prosperity, and serve people. It singles out six sectors where AI could be transformative for Europe (health, transport, agri-food, defence and space, advanced manufacturing and robotics) and reviews four layers of the industrial AI stack: AI models, governance, energy and compute, and semiconductors. It warns that Europe risks falling further behind without immediate action.
+Ten game-changing initiatives are proposed for the Commission and industry, each with a vision for 2030 and concrete steps within 12 months. They include raising Europe's compute capacity to 15% of global share, a stronger EU role in advanced semiconductors, AI for preventive healthcare and precision agriculture, and responsible defence systems. Four enablers are identified: simpler rules, more data sharing, certification of AI models and targeted financing. The Commission will review the recommendations, has opened a call for input and feedback, and will take stock of progress in March 2027.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the blueprint is not a funding call, but it signals where EU AI money is likely to concentrate in the coming work programmes. Companies and consortia working on AI in health, manufacturing, agri-food, robotics, transport or defence should align their project narratives with these sectors and with themes such as data sharing and model certification. The call for input is also a chance for industry to shape the initiatives before the March 2027 stocktake.
+
+---
+
 ## Spain sets rules for Red.es quantum technology grants
 URL: https://news.ullswaterinvestments.com/2026/11/spain-quantum-technologies-aid-red-es-regulatory-bases/
 Date: 2026-11-28 · Category: Spain · Source: Boletín Oficial del Estado (BOE) (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25080)
@@ -942,66 +1001,5 @@ The alliance aims to mobilise up to €80 billion in total investment, with aver
 On the defence side, the European Commission is committing €100 million to the Defence Equity Facility 2.0, which aims to more than double the size of the first facility with a €1 billion fundraising target and a first closing expected soon. It will widen investment in defence technologies, space and cybersecurity. The first Defence Equity Facility, launched in 2024 with €175 million under InvestEU, is now almost fully invested. A new platform, DEF Exchange, will match public stakeholders with venture capital, private equity, private credit and infrastructure fund managers.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is not a grant call, and companies cannot apply to it directly. The money flows through large venture and growth funds, so the companies that benefit are scale-ups already raising late-stage rounds. For deep-tech firms that have received EIC or Horizon Europe grants, it signals more European capital for the step after public funding, and a grant track record is useful evidence when talking to these funds. Spanish companies should note that Spain is among the first Member States in the fund-of-funds and that three Spanish financial groups are in the investor alliance. Defence, space and cyber start-ups should watch which fund managers are selected under the Defence Equity Facility 2.0.
-
----
-
-## EU and India conclude talks on India joining Horizon Europe
-URL: https://news.ullswaterinvestments.com/2026/11/india-horizon-europe-association-concluded/
-Date: 2026-11-06 · Category: Research Policy · Source: European Commission – EURAXESS India (https://euraxess.ec.europa.eu/worldwide/india/news/eu-india-eu-and-india-conclude-negotiations-association-horizon-europe)
-
-Association is envisaged for January 2027. Indian organisations would then be able to receive funding directly and lead Pillar II collaborative projects.
-
-- Programme: Horizon Europe (2021–2027), budget €93.5 billion
-- Association envisaged: January 2027
-- Negotiations: Exploratory talks from 6 February 2026; formal talks from 17 July 2026
-- Next step: Formal signature, once both sides complete their procedures
-
-The European Commission and India have finished negotiating India's association to Horizon Europe, the EU's research and innovation programme for 2021–2027. Association is the closest form of cooperation open to countries outside the EU, and it is envisaged to apply from January 2027.
-Once the agreement is in force, organisations based in India would be able to receive Horizon Europe funding directly and to lead collaborative projects under Pillar II, which covers global challenges and European industrial competitiveness. Areas highlighted for joint work include health, digital technologies, industry, space, climate, energy and the bioeconomy.
-The arrangements do not yet apply. Closing the negotiations clears the way for the agreement to be signed, which depends on both sides completing their internal procedures. The talks began with exploratory discussions on 6 February 2026, and formal negotiations opened on 17 July 2026.
-
-Why it matters (Ullswater Investments analysis): For European consortia, this widens the pool of partners that can take part on equal terms with EU organisations. Indian universities, research bodies and companies are likely to start appearing more often in Pillar II proposals, including as coordinators. Teams planning for 2027 calls should talk to Indian partners early, but should not count on the new terms until the agreement has entered into force. Until then, the current participation rules for India continue to apply.
-
----
-
-## AI Gigafactories call: Lot 1 extended to February, tenders must be resubmitted
-URL: https://news.ullswaterinvestments.com/2026/11/eurohpc-ai-gigafactories-call-deadlines-resubmission/
-Date: 2026-11-05 · Category: Digital & AI · Source: EuroHPC Joint Undertaking (https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en)
-
-EuroHPC moves the Lot 1 deadline to 4 February 2027, keeps Lot 2 at 3 December 2026 and asks all bidders to recreate and resubmit their tenders.
-
-- Call: EUROHPC-2026-CEI-AIGF-01
-- Published: 30 July 2026
-- Lot 1 deadline: 4 February 2027, 17:00 (Luxembourg time)
-- Lot 2 deadline: 3 December 2026, 17:00 (unchanged)
-- Resubmission: Draft and submitted tenders will not be considered; use the new submission links
-- Notice: 5 November 2026
-
-The EuroHPC Joint Undertaking has extended the deadline for Lot 1 of its call for tenders to select AI Gigafactory consortia to 4 February 2027 at 17:00. The aim is to give all Member States time to complete national budgetary procedures and submit their financial commitments. The Lot 2 deadline is unchanged at 3 December 2026, 17:00.
-All draft and already submitted tenders in the system, for either lot, will not be considered. Bidders must recreate and resubmit them through new submission links on the EU Funding & Tenders Portal. Only the links have changed; the published call documents are unaffected.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Spain's Plan IA360 counts on a gigafactory candidacy, so these dates set its pace. Suppliers and partners of any consortium should check that the tender has been resubmitted through the new links before the relevant deadline.
-
----
-
-## EIC 2027 work programme opens over €1.8 billion for deep tech
-URL: https://news.ullswaterinvestments.com/2026/11/eic-2027-work-programme-1-8-billion/
-Date: 2026-11-05 · Category: EIC, Defence & Equity · Source: European Innovation Council (https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en)
-
-The Commission has adopted the EIC's 2027 plan: €578 million for the Accelerator, €248 million for Pathfinder and €100 million for a defence equity call.
-
-- Total: Over €1.8 billion
-- EIC Accelerator: €578 million (grants below €2.5 million, investments €0.5–10 million)
-- EIC Pathfinder: €248 million (grants up to €4 million)
-- STEP Scale Up: €290 million (investments €10–30 million)
-- STEP Scale Up Defence: €100 million (up to €30 million direct equity)
-- Scaleup Europe Fund: €400 million
-
-The European Commission has adopted the European Innovation Council's work programme for 2027, which puts more than €1.8 billion on the table for strategic technologies and for companies that want to scale up. The money is spread across six main schemes, from early-stage research to large equity rounds.
-The EIC Accelerator remains the largest line at €578 million for start-ups and SMEs, combining grants below €2.5 million with investments of €0.5 million to €10 million. Pathfinder receives €248 million for multi-disciplinary research teams, with grants of up to €4 million, while Transition has €92 million and grants of up to €2.5 million to turn research results into innovation. A further €25 million goes to the Advanced Innovation Challenges, which pay a €300,000 lump sum.
-At the scale-up end, STEP Scale Up has €290 million for investments of €10 million to €30 million, and a dedicated STEP Scale Up Defence call has €100 million with up to €30 million in direct equity. The Scaleup Europe Fund receives €400 million for equity investments above €30 million, reaching up to several hundred million euro.
-According to the EIC, the 2027 programme completes the funding for three instruments introduced during 2026: the Scaleup Europe Fund (€1 billion), defence investments (€200 million) and the Advanced Innovation Challenges pilot (€25 million). A redesigned Women TechEU programme doubles its grants to €150,000 per start-up. The EIC will present its 2027 funding opportunities at an online information day on 19 November, followed by a session on the EIC Accelerator Challenges on 20 November.
-
-Why it matters (Ullswater Investments analysis): With the 2027 budget now fixed, applicants can plan their calendar against a known envelope rather than estimates. The Accelerator stays the main entry point for start-ups and SMEs, but the growing weight of equity instruments shows the EIC increasingly expects companies to arrive with an investment case, not only a technology case. Dual-use and defence companies now have a recurring, dedicated route. Teams should read the full work programme and call texts before choosing a scheme, as rules and evaluation steps can change from one year to the next.
 
 ---
