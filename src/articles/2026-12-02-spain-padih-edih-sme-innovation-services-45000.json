@@ -1,0 +1,91 @@
+{
+  "slug": "spain-padih-edih-sme-innovation-services-45000",
+  "date": "2026-12-02",
+  "category": "digital-ai",
+  "title": "Spain sets rules for new PADIH grants: up to €45,000 per SME for EDIH services",
+  "dek": "Order ITU/1291/2026 lets SMEs buy testing, training and ecosystem-access services from European Digital Innovation Hubs, with grants of up to 80% of costs.",
+  "key_facts": [
+    [
+      "Rules",
+      "Order ITU/1291/2026 (BOE, 1 December 2026), in force 2 December"
+    ],
+    [
+      "Programme",
+      "PADIH – Programme to Support Digital Innovation Hubs"
+    ],
+    [
+      "Beneficiaries",
+      "SMEs with an establishment in Spain"
+    ],
+    [
+      "Grant",
+      "Up to €45,000 per SME per call, up to 80% of eligible costs"
+    ],
+    [
+      "Services",
+      "Testing and experimentation, training, access to innovation ecosystems, provided by EDIH members"
+    ],
+    [
+      "Manager",
+      "Fundación EOI (Ministry of Industry and Tourism); budget set by each call"
+    ]
+  ],
+  "body": [
+    "Spain's Ministry of Industry and Tourism has published Order ITU/1291/2026, the regulatory bases for a new round of the Programme to Support Digital Innovation Hubs (PADIH). The grants will partly fund the services that SMEs contract from entities belonging to a European Digital Innovation Hub (EDIH), the network co-funded by the Digital Europe programme. Spain has 25 EDIHs recognised by the EU. The order entered into force on 2 December; applications will open with future calls, which will set the budget.",
+    "SMEs will be able to receive up to €45,000 per call, covering up to 80% of eligible costs. Three types of service are eligible: testing and experimentation, such as proofs of concept, prototypes and pilot demonstrations; training linked to the technology being adopted; and support to access innovation ecosystems in other regions. Grants are awarded competitively. Companies must choose a provider on the PADIH platform and obtain an offer before applying, and payment comes after the services are delivered and justified."
+  ],
+  "why": "Ullswater Investments analysis: PADIH is one of the simplest ways for an SME to test AI, data or other advanced digital technologies with expert support. Companies should contact their regional EDIH now to scope a service and obtain an offer, so they are ready when the first call opens.",
+  "tags": [
+    "EDIH",
+    "Digital Europe",
+    "SMEs",
+    "Digital transformation",
+    "EOI",
+    "Spain"
+  ],
+  "source_name": "BOE – Order ITU/1291/2026",
+  "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25274",
+  "es": {
+    "title": "España aprueba las bases de las nuevas ayudas PADIH: hasta 45.000 euros por pyme para servicios de los EDIH",
+    "dek": "La Orden ITU/1291/2026 permite a las pymes contratar servicios de ensayo, formación y acceso a ecosistemas a los Centros Europeos de Innovación Digital, con ayudas de hasta el 80 % del coste.",
+    "key_facts": [
+      [
+        "Bases",
+        "Orden ITU/1291/2026 (BOE de 1 de diciembre de 2026), en vigor desde el 2 de diciembre"
+      ],
+      [
+        "Programa",
+        "PADIH – Programa de Apoyo a los Digital Innovation Hubs"
+      ],
+      [
+        "Beneficiarios",
+        "Pymes con establecimiento en España"
+      ],
+      [
+        "Ayuda",
+        "Hasta 45.000 euros por pyme y convocatoria, hasta el 80 % de los costes subvencionables"
+      ],
+      [
+        "Servicios",
+        "Ensayo y experimentación, formación y acceso a ecosistemas de innovación, prestados por miembros de los EDIH"
+      ],
+      [
+        "Gestión",
+        "Fundación EOI (Ministerio de Industria y Turismo); el presupuesto lo fija cada convocatoria"
+      ]
+    ],
+    "body": [
+      "El Ministerio de Industria y Turismo ha publicado la Orden ITU/1291/2026, con las bases reguladoras de una nueva etapa del Programa de Apoyo a los Digital Innovation Hubs (PADIH). Las ayudas financiarán parcialmente los servicios que las pymes contraten con entidades de un Centro Europeo de Innovación Digital (EDIH), la red cofinanciada por el programa Europa Digital. España cuenta con 25 EDIH reconocidos por la UE. La orden entró en vigor el 2 de diciembre; el plazo de solicitud se abrirá con futuras convocatorias, que fijarán el presupuesto.",
+      "Las pymes podrán recibir hasta 45.000 euros por convocatoria, con una cobertura de hasta el 80 % de los costes subvencionables. Hay tres tipos de servicios subvencionables: ensayo y experimentación, como pruebas de concepto, prototipos y demostraciones piloto; formación ligada a la tecnología que se adopta; y apoyo para acceder a ecosistemas de innovación de otras regiones. Las ayudas se conceden en concurrencia competitiva. Las empresas deben elegir un proveedor en la plataforma PADIH y obtener una oferta antes de solicitar, y el pago llega cuando los servicios se han prestado y justificado."
+    ],
+    "why": "Análisis de Ullswater Investments: PADIH es una de las vías más sencillas para que una pyme pruebe IA, datos u otras tecnologías digitales avanzadas con apoyo experto. Las empresas deberían contactar ya con su EDIH regional para definir un servicio y obtener una oferta, y así estar listas cuando se abra la primera convocatoria.",
+    "tags": [
+      "EDIH",
+      "Europa Digital",
+      "Pymes",
+      "Transformación digital",
+      "EOI",
+      "España"
+    ]
+  }
+}

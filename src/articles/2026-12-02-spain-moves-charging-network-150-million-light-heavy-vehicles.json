@@ -1,0 +1,91 @@
+{
+  "slug": "spain-moves-charging-network-150-million-light-heavy-vehicles",
+  "date": "2026-12-02",
+  "category": "climate-energy",
+  "title": "MOVES Red de Recarga: €149.85m for light and heavy EV charging on Spain's roads",
+  "dek": "MITECO approves €149.85 million, which may be ERDF co-funded, for a new IDAE programme covering charging stations for light vehicles on the TEN-T and, for the first time, heavy vehicles.",
+  "key_facts": [
+    [
+      "Programme",
+      "MOVES Red de Recarga (successor to MOVES Corredores de Recarga)"
+    ],
+    [
+      "Budget",
+      "€149.85 million"
+    ],
+    [
+      "Fund",
+      "ERDF 2021–2027 Multi-Regional Programme (co-financing possible)"
+    ],
+    [
+      "Managing body",
+      "IDAE, as ERDF intermediate body"
+    ],
+    [
+      "Scope",
+      "Light vehicles on the TEN-T road network; heavy vehicles on the core or comprehensive network, urban nodes and safe parking areas"
+    ],
+    [
+      "Consultation",
+      "Draft bases and call open until 22 December 2026"
+    ]
+  ],
+  "body": [
+    "Spain's Ministry for the Ecological Transition has approved €149.85 million for MOVES Red de Recarga, the successor to the MOVES Corredores de Recarga programme resolved in June. The draft regulatory bases and first call are in public consultation until 22 December 2026. The funds may be co-financed by the European Regional Development Fund, with IDAE acting as intermediate body of the 2021–2027 Multi-Regional Programme.",
+    "The main novelty is support for heavy-vehicle charging, which the previous programme did not cover. Stations for light vehicles must be on the trans-European transport network (TEN-T). Heavy-vehicle stations may be on the core or comprehensive network, in urban nodes or in safe and secure parking areas. Sections where the targets of the EU Alternative Fuels Infrastructure Regulation (AFIR) are not yet met will be prioritised, but this is not an eligibility condition."
+  ],
+  "why": "Ullswater Investments analysis: charge-point operators, logistics companies and owners of truck parking areas now have a dedicated line for heavy-vehicle charging. Mapping AFIR gaps on the corridors they serve will help them score well once the call opens.",
+  "tags": [
+    "Electric mobility",
+    "Charging infrastructure",
+    "ERDF",
+    "AFIR",
+    "IDAE",
+    "Spain"
+  ],
+  "source_name": "Ministry for the Ecological Transition (MITECO)",
+  "source_url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-asigna-casi-150-millones-en-ayudas-a-la-movilidad-elec.html",
+  "es": {
+    "title": "MOVES Red de Recarga: 149,85 millones para recarga de vehículos ligeros y pesados en carretera",
+    "dek": "El MITECO aprueba 149,85 millones de euros, cofinanciables con FEDER, para un nuevo programa del IDAE que cubre estaciones de recarga para vehículos ligeros en la red RTE-T y, por primera vez, para vehículos pesados.",
+    "key_facts": [
+      [
+        "Programa",
+        "MOVES Red de Recarga (sucesor de MOVES Corredores de Recarga)"
+      ],
+      [
+        "Presupuesto",
+        "149,85 millones de euros"
+      ],
+      [
+        "Fondo",
+        "Programa Plurirregional FEDER 2021-2027 (posible cofinanciación)"
+      ],
+      [
+        "Gestor",
+        "IDAE, como organismo intermedio del FEDER"
+      ],
+      [
+        "Ámbito",
+        "Ligeros en la red de carreteras RTE-T; pesados en la red básica o global, nodos urbanos y zonas de estacionamiento seguro"
+      ],
+      [
+        "Audiencia pública",
+        "Borrador de bases y convocatoria abierto hasta el 22 de diciembre de 2026"
+      ]
+    ],
+    "body": [
+      "El Ministerio para la Transición Ecológica ha aprobado 149,85 millones de euros para MOVES Red de Recarga, el sucesor del programa MOVES Corredores de Recarga resuelto en junio. El borrador de bases reguladoras y primera convocatoria está en audiencia pública hasta el 22 de diciembre de 2026. Los fondos podrán cofinanciarse con el Fondo Europeo de Desarrollo Regional, y el IDAE actúa como organismo intermedio del Programa Plurirregional 2021-2027.",
+      "La principal novedad es el apoyo a la recarga de vehículos pesados, que el programa anterior no cubría. Las estaciones para vehículos ligeros deben situarse en la red transeuropea de transporte (RTE-T). Las de pesados pueden ubicarse en la red básica o global, en nodos urbanos o en zonas de estacionamiento seguras y protegidas. Se priorizarán los tramos en los que aún no se cumplen los objetivos del Reglamento europeo de infraestructura para combustibles alternativos (AFIR), aunque no es un requisito de elegibilidad."
+    ],
+    "why": "Análisis de Ullswater Investments: los operadores de puntos de recarga, las empresas logísticas y los titulares de aparcamientos de camiones cuentan ahora con una línea específica para la recarga de pesados. Identificar los huecos AFIR en los corredores en los que operan les ayudará a puntuar bien cuando se abra la convocatoria.",
+    "tags": [
+      "Movilidad eléctrica",
+      "Infraestructura de recarga",
+      "FEDER",
+      "AFIR",
+      "IDAE",
+      "España"
+    ]
+  }
+}
