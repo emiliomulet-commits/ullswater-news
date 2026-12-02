@@ -380,6 +380,26 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## Commission launches the Pan-European Investment Platform for affordable housing
+URL: https://news.ullswaterinvestments.com/2026/12/eu-pan-european-investment-platform-affordable-sustainable-housing/
+Date: 2026-12-02 · Category: EU Budget & Policy · Source: European Commission Representation in Luxembourg (https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en)
+
+The EIB Group, EBRD and Council of Europe Development Bank join national promotional banks in a platform to close Europe's estimated €150 billion annual housing investment gap.
+
+- Launched: 1 December 2026, Brussels
+- Origin: European Affordable Housing Plan (December 2025)
+- Partners: EIB Group, EBRD, Council of Europe Development Bank, national and regional promotional banks, housing developers
+- Investment gap: About €150 billion a year, according to the Commission
+- Scale: Partners and EU programmes account for about €100 billion of housing finance a year
+- Support: An EU-level expert group will support the platform
+
+The European Commission launched the Pan-European Investment Platform for Affordable and Sustainable Housing on 1 December 2026, one year after announcing it in the European Affordable Housing Plan. The platform brings together the EIB Group, the European Bank for Reconstruction and Development and the Council of Europe Development Bank with national and regional promotional banks and housing developers, to turn investment opportunities into bankable projects and increase the supply of affordable homes, especially for low- and middle-income households.
+The Commission estimates Europe's housing investment gap at around €150 billion a year. According to the Commission, the platform's partners and EU funding programmes together account for about €100 billion of housing finance annually, and the EU has mobilised at least €47 billion in housing-related investment since 2021. An EU-level expert group will support the platform's work.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the platform does not open a new call, but it will shape how EIB loans, cohesion funds and national promotional banks such as ICO finance housing. Municipalities, public housing companies and developers in Spain should prepare pipelines of affordable and energy-efficient projects that can be packaged for these lenders.
+
+---
+
 ## EU calls opening in December 2026: MSCA, ERA and the Innovation Fund heat auction
 URL: https://news.ullswaterinvestments.com/2026/12/eu-calls-opening-december-2026-msca-era-innovation-fund/
 Date: 2026-12-02 · Category: Horizon Europe · Source: European Research Executive Agency (REA) (https://rea.ec.europa.eu/funding-and-grants/horizon-europe-reforming-and-enhancing-european-ri-system/reforming-and-enhancing-eu-research-and-innovation-system_en)
@@ -417,6 +437,26 @@ The ERA4Health partnership, co-funded by the EU under Horizon Europe, has launch
 Spanish teams can be funded by the State Research Agency (€800,000), the Carlos III Health Institute (€600,000), the Andalusian Health Department (€250,000) and FICYT/SEKUENS in Asturias (€150,000), each under its own eligibility rules; the AEI does not fund private companies. Consortia must have three to five partners from at least three countries and combine at least two of academia, clinical practice and industry. ISCIII will present the call online on 16 December 2026. Deadlines are published on the ERA4Health call page.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: joint calls are a practical route for Spanish health research groups to lead or join international consortia with national money. Companies should check which Spanish funder can support them before joining a consortium, since eligibility differs between funders.
+
+---
+
+## EIB lends €40m to GAM under InvestEU for remanufacturing, electrification and AI
+URL: https://news.ullswaterinvestments.com/2026/12/eib-gam-40-million-investeu-loan-circular-electrification/
+Date: 2026-12-02 · Category: Spain · Source: Diario del Puerto (https://www.diariodelpuerto.com/logistica/gam-firma-un-prestamo-con-el-bei-para-respaldar-sus-inversiones-en-espana-BH27024588)
+
+The InvestEU-guaranteed loan backs the Spanish industrial services group's 2026–2029 investments, about half of them in the transition regions of Castile and León and Asturias.
+
+- Lender: European Investment Bank (EIB)
+- Borrower: GAM, Spanish industrial services company
+- Amount: €40 million
+- Guarantee: InvestEU
+- Investments: 2026–2029: machinery remanufacturing, fleet electrification and storage, training, digitalisation and AI
+- Regions: About half in Castile and León and Asturias
+
+The European Investment Bank has signed a €40 million loan with GAM, a Spanish industrial services company, to support its investment programme in Spain from 2026 to 2029. The loan is guaranteed by InvestEU, the EU programme that backs EIB Group financing for higher-risk investments.
+The money will fund four areas: remanufacturing and refurbishment of machinery, including GAM's Reviver initiative at its Villacé (León) plant; progressive electrification of its rental fleet and energy-storage solutions; technical training through its Kirleo initiative; and digitalisation and artificial intelligence tools for fleet management, predictive maintenance and asset use. About half of the investment will take place in the transition regions of Castile and León and Asturias. The operation also contributes to TechEU, the EIB Group programme to accelerate innovation.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: InvestEU-backed EIB loans are within reach of mid-sized Spanish companies, not only large corporates, when they combine circular-economy, electrification and digital investments. Companies with large multi-year investment programmes should consider the EIB as a lender alongside banks and CDTI.
 
 ---
 
@@ -951,43 +991,5 @@ On the ground, each member state would set up at least one quantum competence an
 The Act also introduces a requirement covering certain digital procurements by public administrations to which NIS2 applies, which would apply to procurement procedures launched six months after the regulation enters into force. Governance would rely on a Quantum Strategy Board of member states, chaired by the Commission, and a European Quantum Alliance gathering mainly industry.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: for quantum start-ups and scale-ups, the most relevant element is the planned equity fund, which signals that EU support for strategic technologies will increasingly combine grants with equity. Companies preparing growth rounds or industrial projects should follow how the fund is designed during the legislative process, and suppliers of security technology should note that post-quantum cryptography is becoming a public procurement requirement.
-
----
-
-## Madrid hosts the EIT Health Summit 2026 for the first time
-URL: https://news.ullswaterinvestments.com/2026/11/madrid-hosts-eit-health-summit-2026/
-Date: 2026-11-25 · Category: Health & Health Data · Source: Comunidad de Madrid (https://www.comunidad.madrid/notas-prensa/2026/11/24/comunidad-madrid-acoge-primera-vez-cumbre-importante-europa-innovacion-salud)
-
-The summit, held on 24 and 25 November, marks ten years of EIT Health, the EU-backed health innovation community.
-
-- Dates: 24–25 November 2026
-- Place: Madrid (in person)
-- Milestone: 10th anniversary of EIT Health
-- Event page: https://www.eit.europa.eu/news-events/events/eit-health-summit-2026
-
-Madrid is hosting the EIT Health Summit 2026 on 24 and 25 November, the first time the event has come to the city. The summit marks ten years of EIT Health, the health innovation community of the European Institute of Innovation and Technology. Sessions look at partnerships and the next decade of healthcare innovation in Europe.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: EIT Health runs accelerators, innovation projects and funding calls for health startups and SMEs. Hosting the summit raises the visibility of the Spanish health innovation ecosystem among its European partners.
-
----
-
-## Madrid's 2027 budget raises industrial aid to €44 million
-URL: https://news.ullswaterinvestments.com/2026/11/madrid-2027-budget-industrial-aid-44-million/
-Date: 2026-11-25 · Category: Spain · Source: Comunidad de Madrid (https://www.comunidad.madrid/noticias/2026/11/23/comunidad-madrid-presenta-empresarios-presupuestos-regionales-contemplan-recursos-industria-autonomos)
-
-The regional draft budget increases industrial aid by 13%, equipment grants for small industrial firms to €19 million and digitalisation aid by 10%.
-
-- Presented: To business leaders at CEIM, 23 November 2026
-- Total 2027 budget: €32.911 billion (+7.3%)
-- Industrial aid: €44 million (+13%)
-- Equipment grants, small industrial firms: From €15 million to €19 million
-- Digitalisation aid: +10%
-- Training in biotech, AI and quantum: €27 million
-- Status: Pending approval by the Madrid Assembly
-
-The Community of Madrid has presented its draft 2027 budget to the business community. Industrial aid rises to €44 million, 13% more than this year. Grants for equipment in small industrial firms grow from €15 million to €19 million, and digitalisation aid increases by 10%.
-The draft also earmarks more than €16 million for the 2026–2029 Family Business Support Strategy and €27 million for training in biotechnology, artificial intelligence and quantum computing. The total regional budget is €32.9 billion, up 7.3%. The regional parliament has yet to approve it.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the figures show which Madrid support lines will grow in 2027. Industrial SMEs planning equipment or digitalisation investments can expect larger calls next year.
 
 ---
