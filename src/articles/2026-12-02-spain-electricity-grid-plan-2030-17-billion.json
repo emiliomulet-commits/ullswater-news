@@ -1,0 +1,89 @@
+{
+  "slug": "spain-electricity-grid-plan-2030-17-billion",
+  "date": "2026-12-02",
+  "category": "climate-energy",
+  "title": "Spain approves its 2030 electricity grid plan: €17.1bn and 47 GW of new demand",
+  "dek": "The binding transmission plan adds about 15,000 km of new or upgraded lines and 193 substations to connect industry, hydrogen, transport and 154 GW of renewables.",
+  "key_facts": [
+    [
+      "Approved",
+      "Council of Ministers, 20 November 2026"
+    ],
+    [
+      "Investment",
+      "€17,142 million: €15,133m national grid and €2,010m interconnections"
+    ],
+    [
+      "Infrastructure",
+      "193 new substations, 6,707 km of new lines and upgrades on 8,164 existing lines"
+    ],
+    [
+      "New demand",
+      "47 GW for industry, hydrogen, transport, ports and electrified homes"
+    ],
+    [
+      "Renewables",
+      "Supports 154 GW planned for 2030"
+    ],
+    [
+      "Savings",
+      "More than €3.5 billion a year, according to Red Eléctrica"
+    ]
+  ],
+  "body": [
+    "Spain's Council of Ministers has approved the electricity transmission plan to 2030, a binding plan derived from the National Energy and Climate Plan 2023–2030. It foresees €17,142 million of investment: €15,133 million to reinforce the national transmission grid and €2,010 million for international interconnections. It includes 193 new substations, 6,707 km of new lines and capacity increases on 8,164 existing lines, close to 15,000 km in total.",
+    "The plan enables 47 GW of new electricity demand, linked to industry, hydrogen, transport, port electrification and about three million highly electrified homes, and is designed for demand growth of 50% compared with 2025. It supports 154 GW of renewable generation planned for 2030 and aims to cut curtailment. According to Red Eléctrica, it will save more than €3.5 billion a year. The final plan followed 2,566 public submissions and two rounds of consultation with the regions."
+  ],
+  "why": "Ullswater Investments analysis: grid access is now the main bottleneck for new industrial and hydrogen projects in Spain. Companies planning electro-intensive investments should check where new capacity will appear in the plan before choosing sites, and align any EU or national funding application with those connection dates.",
+  "tags": [
+    "Electricity grids",
+    "PNIEC",
+    "Industry",
+    "Renewables",
+    "Spain"
+  ],
+  "source_name": "Ministry for the Ecological Transition (MITECO)",
+  "source_url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-la-planificacion-electrica-en-el-horizonte-2.html",
+  "es": {
+    "title": "España aprueba la planificación eléctrica 2030: 17.142 millones y 47 GW de nueva demanda",
+    "dek": "La planificación vinculante de la red de transporte suma unos 15.000 km de líneas nuevas o reforzadas y 193 subestaciones para conectar industria, hidrógeno, transporte y 154 GW renovables.",
+    "key_facts": [
+      [
+        "Aprobación",
+        "Consejo de Ministros, 20 de noviembre de 2026"
+      ],
+      [
+        "Inversión",
+        "17.142 millones: 15.133 M€ en la red nacional y 2.010 M€ en interconexiones"
+      ],
+      [
+        "Infraestructura",
+        "193 nuevas subestaciones, 6.707 km de líneas nuevas y aumento de capacidad en 8.164 líneas existentes"
+      ],
+      [
+        "Nueva demanda",
+        "47 GW para industria, hidrógeno, transporte, puertos y viviendas electrificadas"
+      ],
+      [
+        "Renovables",
+        "Da soporte a 154 GW previstos para 2030"
+      ],
+      [
+        "Ahorro",
+        "Más de 3.500 millones al año, según Red Eléctrica"
+      ]
+    ],
+    "body": [
+      "El Consejo de Ministros ha aprobado la planificación de la red de transporte de electricidad con horizonte 2030, un plan vinculante derivado del Plan Nacional Integrado de Energía y Clima 2023-2030. Prevé una inversión de 17.142 millones de euros: 15.133 millones para reforzar la red de transporte nacional y 2.010 millones para interconexiones internacionales. Incluye 193 nuevas subestaciones, 6.707 km de nuevas líneas y aumentos de capacidad en 8.164 líneas existentes, cerca de 15.000 km en total.",
+      "La planificación habilita 47 GW de nueva demanda eléctrica, ligada a la industria, el hidrógeno, el transporte, la electrificación de puertos y unos tres millones de viviendas muy electrificadas, y está diseñada para un crecimiento de la demanda del 50 % respecto a 2025. Da soporte a los 154 GW de generación renovable previstos para 2030 y busca reducir los vertidos. Según Red Eléctrica, ahorrará más de 3.500 millones al año. El texto final recoge 2.566 alegaciones y dos rondas de consulta con las comunidades autónomas."
+    ],
+    "why": "Análisis de Ullswater Investments: el acceso a la red es hoy el principal cuello de botella de los nuevos proyectos industriales y de hidrógeno en España. Las empresas que planean inversiones electrointensivas deberían comprobar dónde aparecerá nueva capacidad antes de elegir emplazamiento, y alinear cualquier solicitud de fondos europeos o nacionales con esas fechas de conexión.",
+    "tags": [
+      "Redes eléctricas",
+      "PNIEC",
+      "Industria",
+      "Renovables",
+      "España"
+    ]
+  }
+}

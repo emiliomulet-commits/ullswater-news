@@ -1,5 +1,45 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## Spain approves €6.4bn in zero-interest Industry loans for seven defence programmes
+URL: https://news.ullswaterinvestments.com/2026/12/spain-zero-interest-loans-6-4-billion-defence-modernisation-programmes/
+Date: 2026-12-02 · Category: EIC, Defence & Equity · Source: BOE – Royal Decree 1014/2026 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24304)
+
+Royal Decree 1014/2026 sets the rules for repayable advances that pre-finance the technological and industrial development of seven special modernisation programmes for the Armed Forces.
+
+- Instrument: Royal Decree 1014/2026 of 18 November (BOE, 20 November 2026)
+- Ministry: Ministry of Industry and Tourism, with the Ministry of Defence
+- Amount: €6,402 million in zero-interest loans
+- Programmes: Seven special modernisation programmes for multiple Armed Forces capabilities
+- Procedure: Direct award to the companies developing each programme
+- Context: Industrial and Technological Plan for Security and Defence
+
+Spain has approved Royal Decree 1014/2026, which sets the rules for direct awards of repayable advances, in the form of loans, to several companies for the technological and industrial development of seven special modernisation programmes for the Armed Forces. The Ministry of Industry and Tourism will mobilise €6,402 million in zero-interest loans to pre-finance the programmes.
+Industry has pre-financed Defence's special modernisation programmes since the Eurofighter and F-100 frigate agreements of 1996, under a framework renewed in March 2026. The new loans follow the series of decrees approved in 2025 and 2026 under the Industrial and Technological Plan for Security and Defence. A separate decree published the same day amends an earlier loan to Airbus Defence and Space.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: most of this money flows to prime contractors, but their supply chains will need Spanish SMEs and technology centres. Companies with dual-use technologies should position themselves with the primes, and also look at EU instruments such as the European Defence Fund and EDIP, where Spain's industrial base is growing.
+
+---
+
+## Spain's technology sovereignty decree raises the innovation tax credit to 15%
+URL: https://news.ullswaterinvestments.com/2026/12/spain-technology-sovereignty-decree-innovation-tax-credit-15/
+Date: 2026-12-02 · Category: Research Policy · Source: Ministry of Science, Innovation and Universities (https://www.ciencia.gob.es/Noticias/2026/noviembre/Real-Decreto-ley-soberania-cientifica-tecnologica-Espana.html)
+
+A royal decree-law creates national interest centres for technology sovereignty and improves tax and social security incentives for company R&D and innovation.
+
+- Approved: Council of Ministers, 20 November 2026
+- Innovation tax credit: Up from 12% to 15% in the cases provided for
+- Monetisation cap: Up from €1 million to €3 million a year for loss-making firms with certified innovation
+- R&D staff bonus: Social security rebate extended from 3 to 5 years
+- Industrial PhDs: Bonus up from €115 to €200 a month
+- New status: Up to 20 'National Interest Centres for Scientific and Technological Sovereignty' in ten technology areas
+
+Spain's Council of Ministers has approved a royal decree-law on competitiveness and technological sovereignty in science and research. For companies, the deduction for technological innovation rises from 12% to 15% in the cases provided for, and the annual cap on cashing in R&D and innovation deductions rises from €1 million to €3 million for loss-making companies with certified innovation activity. Social security rebates for permanent staff dedicated exclusively to R&D or innovation are extended from three to five years, and the bonus for industrial PhD contracts rises from €115 to €200 a month.
+The decree also lets public research institutions working on sovereignty-related technologies, such as semiconductors, AI, quantum, biotechnology, space, energy and robotics, be declared National Interest Centres, initially up to 20, for five years renewable once. An interministerial commission chaired by the science ministry will select them, and strategic projects get more flexibility in hiring, procurement and the creation of companies. Other measures simplify agreements, allow town councils to host testbeds and turn the Barcelona Supercomputing Center into a public foundation able to create a company to commercialise its research.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the higher innovation credit and monetisation cap make Spain's R&D tax regime more useful for start-ups and loss-making scale-ups, which can now cash in more of their deductions. Companies combining grants and tax credits should review their certification plans for 2027.
+
+---
+
 ## Spain's R&D spending tops €25 billion for the first time
 URL: https://news.ullswaterinvestments.com/2026/12/spain-rd-spending-2025-record-25-billion/
 Date: 2026-12-02 · Category: Research Policy · Source: Ministry of Science, Innovation and Universities (https://www.ciencia.gob.es/Noticias/2026/noviembre/estadistica-actividades-I-D-INE.html)
@@ -140,6 +180,66 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## Spain transposes ETS2, opening the way to over €6.8bn from the Social Climate Fund
+URL: https://news.ullswaterinvestments.com/2026/12/spain-ets2-transposition-social-climate-fund-6-8-billion/
+Date: 2026-12-02 · Category: Climate & Energy · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-la-transposicion-de-la-normativa-europea-que.html)
+
+A royal decree-law completes the transposition of the EU emissions trading reforms, including ETS2 for buildings and road transport fuels from 2028.
+
+- Approved: Council of Ministers, 20 November 2026
+- Instrument: Royal Decree-law transposing the latest EU ETS reforms, including ETS2
+- ETS2 scope: CO₂ from fuels used in buildings and road transport; obligations on fuel suppliers
+- Allowance surrender: From 1 January 2028
+- Social Climate Fund: Spain could receive more than €6.8 billion in 2026–2032 (25% national co-financing)
+- Mobilisation: About €9 billion for the Social Climate Plan
+
+Spain's Council of Ministers has approved a royal decree-law that completes the transposition of the latest reforms of the EU Emissions Trading System, including the new ETS2. ETS2 covers CO₂ emissions from fuels used in buildings and road transport. The obligations fall on the companies that sell and supply fuels, not on final consumers: they have monitored and reported emissions since 2024 and must surrender allowances from 1 January 2028. The decree also updates the rules for industry and power generation, adjusts aviation and fully includes maritime transport.
+The transposition is a condition for Spain to access the EU Social Climate Fund, from which it could receive more than €6.8 billion between 2026 and 2032. With 25% national co-financing, the government expects to mobilise about €9 billion for the measures in its Social Climate Plan, which support decarbonisation and vulnerable households and groups. Future ETS2 auction revenue could also fund energy and climate transition actions.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the Social Climate Fund will become one of the largest new sources of EU money for building renovation, clean transport and support for vulnerable groups from 2026. Municipalities, social organisations and companies in these markets should follow the Social Climate Plan closely, because it will define the calls.
+
+---
+
+## Spain drafts aid covering up to 100% of energy upgrades in vulnerable households
+URL: https://news.ullswaterinvestments.com/2026/12/spain-energy-efficiency-aid-vulnerable-households-consultation/
+Date: 2026-12-02 · Category: Climate & Energy · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-impulsa-un-nuevo-programa-de-ayudas-para-mejorar-la-ef.html)
+
+A new IDAE programme under the 2026–2030 energy poverty strategy, possibly backed by the Social Climate Fund, is open for consultation until 14 January 2027.
+
+- Programme: Energy-efficiency aid for homes of vulnerable consumers
+- Framework: National Strategy against Energy Poverty 2026–2030
+- Funding: State budget, possibly with Social Climate Fund resources
+- Aid: Up to 100% of eligible costs, with caps per home set in each call
+- Delivery: Third-sector non-profits and local public entities identify households and carry out the works
+- Consultation: Until 14 January 2027
+
+Spain's Ministry for the Ecological Transition has opened a consultation on a draft order for a new IDAE programme to improve the energy efficiency of homes occupied by vulnerable consumers, whether owners or tenants. It falls under the National Strategy against Energy Poverty 2026–2030 and will be funded from the state budget, possibly with resources from the EU Social Climate Fund. The consultation is open until 14 January 2027.
+The aid can cover up to 100% of eligible costs, with maximum amounts per home set in each call. It funds insulation of facades, roofs and floors, new windows, solar shading, upgrades to heating, lighting and equipment, self-consumption solar PV, solar thermal, heat pumps and efficient appliances, as well as training for the professionals involved. Non-profit social organisations and local public entities will identify the households and carry out the works, and grants will be awarded competitively.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is one of the first Spanish schemes that could channel Social Climate Fund money, which starts flowing as ETS2 approaches. Social organisations, municipal housing companies and installers should prepare delivery partnerships now.
+
+---
+
+## Spain approves its 2030 electricity grid plan: €17.1bn and 47 GW of new demand
+URL: https://news.ullswaterinvestments.com/2026/12/spain-electricity-grid-plan-2030-17-billion/
+Date: 2026-12-02 · Category: Climate & Energy · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-la-planificacion-electrica-en-el-horizonte-2.html)
+
+The binding transmission plan adds about 15,000 km of new or upgraded lines and 193 substations to connect industry, hydrogen, transport and 154 GW of renewables.
+
+- Approved: Council of Ministers, 20 November 2026
+- Investment: €17,142 million: €15,133m national grid and €2,010m interconnections
+- Infrastructure: 193 new substations, 6,707 km of new lines and upgrades on 8,164 existing lines
+- New demand: 47 GW for industry, hydrogen, transport, ports and electrified homes
+- Renewables: Supports 154 GW planned for 2030
+- Savings: More than €3.5 billion a year, according to Red Eléctrica
+
+Spain's Council of Ministers has approved the electricity transmission plan to 2030, a binding plan derived from the National Energy and Climate Plan 2023–2030. It foresees €17,142 million of investment: €15,133 million to reinforce the national transmission grid and €2,010 million for international interconnections. It includes 193 new substations, 6,707 km of new lines and capacity increases on 8,164 existing lines, close to 15,000 km in total.
+The plan enables 47 GW of new electricity demand, linked to industry, hydrogen, transport, port electrification and about three million highly electrified homes, and is designed for demand growth of 50% compared with 2025. It supports 154 GW of renewable generation planned for 2030 and aims to cut curtailment. According to Red Eléctrica, it will save more than €3.5 billion a year. The final plan followed 2,566 public submissions and two rounds of consultation with the regions.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: grid access is now the main bottleneck for new industrial and hydrogen projects in Spain. Companies planning electro-intensive investments should check where new capacity will appear in the plan before choosing sites, and align any EU or national funding application with those connection dates.
+
+---
+
 ## Spain and the EIF expand Deep Start to €470.7m for deep-tech VC funds
 URL: https://news.ullswaterinvestments.com/2026/12/spain-eif-deep-start-470-million-deep-tech-funds/
 Date: 2026-12-02 · Category: Spain · Source: Ministry of Science, Innovation and Universities (https://www.ciencia.gob.es/Noticias/2026/noviembre/dotacion-programa-Deep-Start-Innvierte.html)
@@ -157,6 +257,106 @@ Spain's Ministry of Science, Innovation and Universities and the European Invest
 Deep Start invests as a limited partner in venture capital funds that back spin-offs from Spanish research at pre-seed, seed and start-up stage. Eligible funds must focus on technology transfer and deep tech, invest in intellectual property of Spanish origin and secure at least 15% private commitments. Priority areas include artificial intelligence, aerospace, life sciences and health, robotics, the blue economy and agri-food. The increase is part of Spain's Deep Tech Strategy, which aims to mobilise more than €8 billion by 2030.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Deep Start does not fund companies directly, but it increases the capital available to the funds that do. University and research-centre spin-offs, and fund managers raising deep-tech vehicles, should track which funds join the programme, because they will be among the most active seed investors in Spain over the next few years.
+
+---
+
+## Spain's data-centre decree: 80% hourly-matched renewables and digital sovereignty rules
+URL: https://news.ullswaterinvestments.com/2026/12/spain-data-centres-royal-decree-80-percent-hourly-renewables/
+Date: 2026-12-02 · Category: Digital & AI · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-el-real-decreto-para-la-sostenibilidad-energ.html)
+
+Centres above 10 MW must prove hourly renewable supply to obtain grid access, and high-security systems must keep sensitive data in the EEA.
+
+- Approved: Council of Ministers, 20 November 2026 (implements Royal Decree-law 7/2026)
+- Scope: Grid access requirements for data centres above 10 MW
+- Renewables: 80% of consumption matched hourly with renewables added within 36 months
+- Digital sovereignty: For systems rated HIGH under the National Security Framework: sensitive data in the EEA, EU/EEA staff and control of third-country access
+- Efficiency: Transitional limits WUE ≤ 0.1 and PUE ≤ 1.25
+- Reporting: Centres above 500 kW report energy data to MITECO annually
+
+Spain's Council of Ministers has approved a royal decree on the energy sustainability of data centres. To obtain grid access and connection rights, centres above 10 MW must show that 80% of their consumption is matched hour by hour with renewable generation added to the grid no more than 36 months before they start operating, until renewables exceed 90% of the national mix. For five years, centres that accept priority disconnection can follow an alternative route based on peak-hour renewable shares.
+Digital sovereignty requirements apply regardless of size to systems rated HIGH under Spain's National Security Framework: the most sensitive data must stay in the European Economic Area, staff and resources must be in the EU or EEA, and access from third countries must be effectively controlled. The decree sets transitional water and energy efficiency limits (WUE of 0.1 or lower and PUE of 1.25 or lower), requires centres above 500 kW to report energy data each year, and gives projects already in process six months to comply.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the rules turn hourly renewable matching and EU data residency into conditions for building large data centres in Spain. This creates demand for local renewable power purchase agreements, storage and sovereign cloud services, areas where EU funding for clean energy and data infrastructure can help.
+
+---
+
+## CE Oficinas 2.0: €10m to fund community transformation offices for energy communities
+URL: https://news.ullswaterinvestments.com/2026/12/spain-ce-oficinas-2-0-10-million-energy-community-offices/
+Date: 2026-12-02 · Category: Climate & Energy · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-abre-a-audiencia-publica-un-nuevo-programa-para-la-pro.html)
+
+IDAE consults on a new programme for offices that promote and support energy communities across municipalities, provinces and regions.
+
+- Programme: CE Oficinas 2.0 (Oficinas de Transformación Comunitaria)
+- Budget: €10 million (first call)
+- Funding: Extraordinary credit under Royal Decree-Law 7/2026
+- Beneficiaries: Public bodies or non-profit private entities
+- Coverage: Municipality of 175,000+, area or island of 100,000+, province or region; plus national offices on industry and energy poverty
+- Consultation: Open until 22 December 2026
+
+Spain's Ministry for the Ecological Transition has opened a public consultation on CE Oficinas 2.0, a €10 million programme to fund Community Transformation Offices (OTC) that promote and support energy communities. IDAE will award non-repayable grants competitively. The money comes from an extraordinary credit created by Royal Decree-Law 7/2026.
+Beneficiaries must be public bodies or non-profit private entities. Each office must serve a municipality of at least 175,000 inhabitants; a district, association of municipalities, metropolitan area or island of at least 100,000; a province; or an autonomous community. National offices specialised in industry and in energy poverty are also eligible, with one beneficiary for each. Comments on the draft can be sent until 22 December 2026.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: these offices are the local entry point for citizens, SMEs and councils that want to set up energy communities, and they help them access EU and national funding. Local agencies and associations already active in community energy should check whether they meet the population thresholds.
+
+---
+
+## SEKUENS seeks an anchor company for the Carrio agri-food innovation hub in a former mine
+URL: https://news.ullswaterinvestments.com/2026/12/sekuens-carrio-agrifood-innovation-hub-anchor-project-call/
+Date: 2026-12-02 · Category: Spain · Source: IDEPA / SEKUENS (https://www.idepa.es/detalle-noticia/-/asset_publisher/ffsyxGQomDym/content/sekuens-abre-la-convocatoria-para-seleccionar-el-proyecto-empresarial-tractor-que-impulsara-el-polo-de-innovacion-de-carrio)
+
+Asturian SMEs and self-employed innovators can apply until 18 December to install a bioprocess project in over 1,000 m² at the former Carrio mine, under the Just Transition Fund.
+
+- Agency: SEKUENS (Asturias)
+- Site: Former Carrio mining well, Laviana (Nalón valley): two workshop buildings, over 1,000 m²
+- Fund: Just Transition Fund
+- Who can apply: SMEs, micro-enterprises and self-employed professionals
+- Projects: Innovative agri-food bioprocess projects, e.g. precision fermentation, probiotics, functional ingredients, bioreactors, encapsulation
+- Deadline: 18 December 2026
+
+Asturias's innovation agency SEKUENS has opened a call to select the anchor business project for a new agri-food technology innovation centre at the former Carrio mining well in Laviana, in the Nalón coalfield. The initiative is part of Asturias's Just Transition Fund actions. The selected project will use two former machinery workshops of about 283 and 746 m², more than 1,000 m² in total.
+SMEs, micro-enterprises and self-employed professionals can apply with innovative projects with a strong technological or industrial component, such as pre-industrial bioprocesses for precision fermentation, probiotics, functional ingredients, bioreactors or micro- and nano-encapsulation. The project must have an anchor effect that helps smaller companies invest in new capabilities. Applications are open until 18 December 2026.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Just Transition Fund projects in former mining areas combine facilities, regional aid and EU co-funding. Agri-food biotech start-ups looking for pilot-scale space in Spain should consider the call, and can later link it with CDTI and EU funding for scale-up.
+
+---
+
+## Red.es call: about €115m for dual-use research infrastructure closes on 9 December
+URL: https://news.ullswaterinvestments.com/2026/12/red-es-115-million-dual-use-research-infrastructure-deadline-9-december/
+Date: 2026-12-02 · Category: EIC, Defence & Equity · Source: Red.es (https://www.red.es/es/actualidad/noticias/convocatoria-investigacion-tecnologias-duales)
+
+Public universities and research centres can request €900,000 to €8 million to create or upgrade infrastructure for AI, quantum, semiconductors, cybersecurity, space and other dual-use technologies.
+
+- Agency: Red.es
+- Budget: About €115 million
+- Beneficiaries: Public universities and university institutes, public research bodies and other public R&D centres
+- Projects: €900,000 to €8 million each
+- Aid intensity: Up to 95% in Andalusia, Canary Islands, Castilla-La Mancha and Extremadura; up to 80% in six other regions
+- Deadline: 9 December 2026
+
+Red.es's call for advanced research infrastructure in dual-use technologies, worth about €115 million, closes on 9 December 2026. It funds the creation and modernisation of research infrastructure for technologies with both civil and defence applications, including artificial intelligence, robotics, advanced computing, semiconductors, quantum technologies, cybersecurity, secure communications and space.
+Public universities and university institutes, public research bodies and other public R&D centres can apply for projects of €900,000 to €8 million, depending on the project and the regional budget available. Aid covers up to 95% of eligible costs in Andalusia, the Canary Islands, Castilla-La Mancha and Extremadura, and up to 80% in Castile and León, the Valencian Community, Galicia, Murcia, the Balearic Islands and Aragon. Applications are submitted through Red.es's electronic office and assessed competitively.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: dual-use infrastructure built now will position Spanish centres for the European Defence Fund, EDIP and the new EU defence-tech instruments. Eligible centres that have not yet applied have only days left and should focus on projects with clear links to EU programmes.
+
+---
+
+## Ivace+i resolves first Valencian aid call for industrial mid-caps: €819,354 for 10 projects
+URL: https://news.ullswaterinvestments.com/2026/12/ivace-mid-caps-first-call-digital-transformation-819000/
+Date: 2026-12-02 · Category: Spain · Source: Ivace+i (https://www.ivace.es/index.php/es/noticias/notas-de-prensa/60311-ivace-i-resuelve-la-primera-convocatoria-de-ayudas-dirigida-a-mid-caps-de-la-comunitat-valenciana-por-valor-de-819-000-euros)
+
+The Valencian innovation agency funds digital transformation projects at mid-sized industrial companies, with grants of up to 45% and €100,000 per project.
+
+- Agency: Ivace+i (Generalitat Valenciana)
+- Call: First aid call for industrial mid-caps
+- Aid: €819,354 for 10 projects
+- Provinces: Valencia 5, Alicante 4, Castellón 1
+- Intensity: Up to 45% of eligible investment, maximum €100,000 per project
+- Beneficiaries include: Hilex, Actiu, Marazzi Iberia and Fermax
+
+The Valencian Institute of Business Competitiveness and Innovation (Ivace+i) has resolved its first aid call aimed specifically at industrial mid-caps, awarding €819,354 to ten digital transformation projects. Five are in the province of Valencia, four in Alicante and one in Castellón. Beneficiaries include Hilex Transformaciones Metálicas, Actiu Berbegal y Formas, Marazzi Iberia and Fermax Electrónica.
+The aid supports projects that use advanced technologies to improve production processes, add digital features to new products, integrate data capture and analysis systems, and develop innovative digital solutions. Grants cover up to 45% of eligible investment, with a maximum of €100,000 per project.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: mid-caps often fall between SME schemes and large-company programmes. A dedicated regional line is useful, and the same companies can combine it with CDTI loans and EU instruments that now explicitly target mid-caps, such as the STEP and EIB lines.
 
 ---
 
@@ -240,6 +440,46 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## CDTI-SOST opens 39th Brussels specialisation programme for EU R&I managers
+URL: https://news.ullswaterinvestments.com/2026/12/cdti-sost-brussels-peg-39-eu-rd-managers-2027/
+Date: 2026-12-02 · Category: Horizon Europe · Source: Horizonte Europa (Spanish portal) (https://www.horizonteeuropa.es/abierto-el-plazo-para-participar-en-la-39a-edicion-del-programa-de-especializacion-de-gestores-en)
+
+Up to ten experienced Spanish R&I managers can spend three weeks in Brussels in early 2027 working on the 2027 calls and FP10; expressions of interest close on 14 January.
+
+- Programme: Programa de Especialización de Gestores (PEG), 39th edition
+- Organiser: CDTI-SOST office in Brussels
+- Dates: 22 February – 12 March 2027, Brussels
+- Places: Up to 10 managers
+- Profile: Managers with EU experience from organisations with strong potential in Horizon Europe Pillar II and the EIC
+- Deadline: 14 January 2027, 12:00
+
+CDTI's Spanish Office for Science and Technology in Brussels (SOST) has opened applications for the 39th edition of its Programa de Especialización de Gestores (PEG), a three-week stay in Brussels from 22 February to 12 March 2027 for experienced managers of EU research and innovation programmes. This edition focuses on the 2027 Horizon Europe calls and the debate on the next Framework Programme (FP10).
+The first ten days combine a compulsory training agenda with speakers from CDTI, the European Commission and other European bodies. For the rest of the stay, each manager follows an individual agenda of meetings, contacts and events, supervised by SOST staff. Up to ten candidates will be selected, with priority for organisations with critical mass and strong potential in Pillar II and the EIC. CDTI does not provide additional funding. Expressions of interest are due by 14 January 2027 at 12:00.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: time in Brussels during the preparation of the last Horizon Europe calls and the FP10 negotiations is a direct way to build contacts with Commission officers and future consortium partners. Organisations that plan to coordinate Pillar II proposals should consider nominating a manager.
+
+---
+
+## CDTI seeks Spanish companies for bilateral R&D projects with China and Brazil
+URL: https://news.ullswaterinvestments.com/2026/12/cdti-partner-searches-china-chineka-brazil-sao-paulo/
+Date: 2026-12-02 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/cdti-innovacion-busqueda-empresa-espanola-colaboracion-china-chineka-tecnologias-geofisicas-recuperacion-suelos-contaminados)
+
+Two partner searches: soil remediation with geophysical monitoring for the CHINEKA Spain–China call, and AI-assisted 3D printing of personalised medicines with a São Paulo company.
+
+- China project: Non-invasive geophysical techniques to characterise and monitor contaminated-soil remediation
+- China partners: Shandong University and BCEG Environmental Remediation (BCEER)
+- China programme: 8th CHINEKA Spain–China bilateral call (or the next one)
+- Brazil project: AI-assisted platform for 3D printing of personalised oral medicines
+- Brazil partner: 593iCAN Soluções em Impressão 3D (São Paulo)
+- Contacts: china@cdti.es; brasil@cdti.es
+
+CDTI Innovación has published two searches for Spanish companies to join bilateral R&D projects. In the first, Shandong University and BCEG Environmental Remediation are preparing a proposal for the 8th CHINEKA Spain–China call on non-invasive geophysical techniques, such as electrical resistivity tomography and induced polarisation, to characterise contaminated sites and monitor in-situ decontamination. They are looking for Spanish environmental engineering and remediation firms, geophysical and monitoring instrument makers, and hydrogeological modelling companies; the technical contact is at Eurecat.
+In the second, the São Paulo company 593iCAN, which makes software and semi-solid extrusion printers for personalised medicines, seeks a Spanish partner to co-develop a platform that adds sensors, real-time data and AI to simplify set-up and optimise production of personalised oral doses. The project could be submitted to the Spain–State of São Paulo bilateral R&D cooperation programme. In both cases, Spanish partners would be funded by CDTI through its international R&D instruments.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: CDTI partner searches are a low-cost way into international projects: the foreign partner and the call are already identified, and CDTI funds the Spanish side. Companies with matching capabilities should reply quickly, because consortia close early.
+
+---
+
 ## CDTI and KETEP open Spain–Korea KSEI call on renewables, hydrogen and grids
 URL: https://news.ullswaterinvestments.com/2026/12/cdti-ketep-spain-korea-ksei-energy-call-2027/
 Date: 2026-12-02 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/abierta-llamada-cooperacion-tecnologica-espana-corea-ksei-energia-renovable-hidrogeno-redes-electricas)
@@ -260,6 +500,26 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## CDTI awards €7.5m in ERDF grants to 19 interregional knowledge-transfer networks
+URL: https://news.ullswaterinvestments.com/2026/12/cdti-innovation-transfer-ecosystems-2025-7-5-million-19-networks/
+Date: 2026-12-02 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/el-cdti-innovacion-destina-75-millones-19-redes-interregionales-de-transferencia-de)
+
+The Ecosistemas de Innovación y Transferencia 2025 call funds 19 of 65 proposals across 15 regions, with Andalusia receiving the largest share.
+
+- Call: Ecosistemas de Innovación y Transferencia 2025 (CDTI Innovación)
+- Grants: €7.5 million for 19 interregional actions (call budget €11.4 million)
+- Selection: 19 of 65 proposals
+- Fund: ERDF; Complementary Knowledge Transfer Plan, State Plan 2024–2027
+- Regions: 15; Andalusia 37.8% (about €2.85m), Castilla-La Mancha 11.3%, Extremadura 10.6%
+- Resolved: 30 November 2026
+
+CDTI Innovación has published the final resolution of its 2025 Innovation and Transfer Ecosystems call, awarding €7.5 million in ERDF-co-funded grants to 19 interregional actions selected from 65 proposals. The call, with a total budget of €11.4 million, is part of the Complementary Knowledge Transfer Plan under Spain's State Research Plan 2024–2027.
+The networks connect regional innovation ecosystems so that knowledge is transferred and put to use across regions, with attention to social and territorial cohesion. Aid reaches 15 autonomous communities. Andalusia receives the largest share (37.79%, about €2.85 million) and the most participations, followed by Castilla-La Mancha (11.28%), Extremadura (10.58%) and Catalonia (7.25%). The just ecological transition of the agri-food system takes 43.7% of the aid, across seven projects.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: interregional transfer networks are a training ground for the kind of multi-actor consortia that Horizon Europe and Interreg reward. Universities, technology centres and companies in these networks should use them to prepare joint EU proposals.
+
+---
+
 ## CDTI approves €41m for 64 business R&D projects, 27 co-funded by the ERDF
 URL: https://news.ullswaterinvestments.com/2026/12/cdti-council-november-2026-41-million-64-projects/
 Date: 2026-12-02 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/consejo-cdti-innovacion-destina-41-millones-euros-64-proyectos-idi-empresarial)
@@ -277,6 +537,26 @@ The Governing Council of CDTI Innovación, Spain's innovation agency, has approv
 By instrument, the council approved 32 R&D projects, 13 under the Línea Directa de Expansión, 8 under the Línea Directa de Innovación, 6 Red Cervera projects with technology centres, 3 dual-use R&D projects and 2 fisheries and aquaculture projects. Twenty-seven operations are co-financed by the ERDF through the Multi-Regional Programme for Spain 2021–2027, which allows a non-refundable tranche of up to 30% regardless of company size; Murcia (8) and Catalonia (4) have the most. Two more are co-financed by the EMFAF in Castile and León and Asturias. Catalonia leads overall with 18 operations, followed by Madrid and Murcia with 10 each.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: CDTI's monthly councils show that its standing instruments keep running all year, unlike calls with fixed deadlines. Companies with an R&D or innovation project can apply at any time, and those in regions with ERDF co-funding can obtain a larger non-refundable share.
+
+---
+
+## Basque industrial cybersecurity aid reaches €14m after 1,068 applications
+URL: https://news.ullswaterinvestments.com/2026/12/basque-industrial-cybersecurity-programme-14-million-1068-applications/
+Date: 2026-12-02 · Category: Digital & AI · Source: SPRI – Basque Business Development Agency (https://www.spri.eus/es/blog/ciberseguridad/las-empresas-industriales-vascas-movilizan-24-millones-en-inversion-en-ciberseguridad-industrial-gracias-al-apoyo-del-gobierno-vasco/)
+
+The Basque Government raised its industrial cybersecurity programme by more than 25%, mobilising about €24 million of investment by industrial companies.
+
+- Programme: Programa de Ciberseguridad Industrial (SPRI, Basque Government)
+- Aid: €14 million, more than 25% above the initial budget
+- Applications: 1,068
+- Investment: About €24 million in industrial cybersecurity projects
+- Context: Part of the Basque 'industrial shield' measures
+- Published: 1 December 2026
+
+Basque industrial companies have proposed cybersecurity projects worth about €24 million under the Basque Government's 2026 Industrial Cybersecurity Programme, managed by the SPRI agency. Demand reached 1,068 applications, and the government raised the aid by more than 25% over the budgeted amount, to €14 million, as part of its 'industrial shield' measures.
+The programme supports companies in protecting their industrial systems and operational technology against cyber threats. SPRI published the results around International Cybersecurity Day on 30 November; the next call has not yet been announced.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the high demand shows that cybersecurity is now a mainstream investment for industrial SMEs, helped by NIS2 and supply-chain requirements. Companies that missed this round should prepare a risk assessment and project plan so they can apply quickly when the 2027 call opens.
 
 ---
 
@@ -317,6 +597,26 @@ Spain's State Research Agency (AEI) has published the resolution of its 2025 Kno
 Madrid (793 grants) and Catalonia (791) lead the regional ranking, followed by Andalusia (514), the Valencian Community (327) and Galicia (190). Biomedicine is the largest area with 402 grants, ahead of environmental science and technology (304), agricultural and food sciences (276) and physical sciences (276). CSIC is the top beneficiary with 557 grants. Almost half of the funded projects (49.5%) have at least one woman as principal investigator.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: a national success rate above 40% makes PID one of the most accessible competitive research schemes in Europe. Funded teams now have a three- or four-year base that they can use to lead or join Horizon Europe consortia, where a running national project is a strong credential.
+
+---
+
+## AEI's Europa Excelencia 2026 funds 35 ERC proposals left out for lack of budget
+URL: https://news.ullswaterinvestments.com/2026/12/aei-europa-excelencia-2026-35-erc-projects/
+Date: 2026-12-02 · Category: Research Policy · Source: Agencia Estatal de Investigación (AEI) (https://www.aei.gob.es/noticias/convocatoria-proyectos-europa-excelencia-2026-financiara-35-investigaciones-proximos-dos)
+
+Spain's State Research Agency awards €2.49 million to 35 two-year projects whose ERC Starting, Consolidator and Advanced Grant proposals were rated fundable but not funded.
+
+- Call: Europa Excelencia 2026 (Plan Estatal)
+- Funding: €2.49 million
+- Projects: 35, lasting two years
+- ERC schemes: Starting (10), Consolidator (12), Advanced (13)
+- Eligibility: Proposals evaluated positively and eligible by the ERC but not funded for budget reasons
+- Announced: 20 November 2026
+
+Spain's State Research Agency (AEI) has resolved its Europa Excelencia 2026 call, awarding €2.49 million to 35 research projects over the next two years. The scheme funds researchers in Spain whose European Research Council proposals were evaluated positively and found eligible but could not be funded because of the ERC budget.
+The projects come from ten Starting Grant, twelve Consolidator Grant and thirteen Advanced Grant proposals. According to the AEI, 20% of the grants went to women and 37.1% to researchers of foreign nationality.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Europa Excelencia keeps strong ERC applicants working in Spain and gives them two years to strengthen a resubmission. Host institutions should help these researchers plan the next ERC deadline from the start of the grant.
 
 ---
 
@@ -689,305 +989,5 @@ The Community of Madrid has presented its draft 2027 budget to the business comm
 The draft also earmarks more than €16 million for the 2026–2029 Family Business Support Strategy and €27 million for training in biotechnology, artificial intelligence and quantum computing. The total regional budget is €32.9 billion, up 7.3%. The regional parliament has yet to approve it.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the figures show which Madrid support lines will grow in 2027. Industrial SMEs planning equipment or digitalisation investments can expect larger calls next year.
-
----
-
-## Innovation Fund: ten more IF24 projects sign €477 million in grants
-URL: https://news.ullswaterinvestments.com/2026/11/innovation-fund-if24-ten-more-projects-477-million/
-Date: 2026-11-25 · Category: Climate & Energy · Source: European Climate, Infrastructure and Environment Executive Agency (CINEA) (https://cinea.ec.europa.eu/news-events/news/commission-awards-eur477-million-grants-cleantech-projects-under-innovation-fund-2026-11-25_en)
-
-Ten projects from the IF24 reserve list have signed grant agreements with CINEA, bringing the number of funded projects under the 2024 call to 64.
-
-- Programme: Innovation Fund – IF24 Call
-- New grants: Around €477 million for 10 projects in 7 countries
-- Total under IF24: 64 projects with signed grant agreements
-- Expected impact: Almost 28 million tonnes of CO2 avoided in the first ten years
-- Demand: 359 applications, more than nine times the budget
-
-Ten additional projects selected under the Innovation Fund 2024 call (IF24) signed grant agreements with the European Climate, Infrastructure and Environment Executive Agency (CINEA) on 25 November 2026. They share around €477 million, funded by revenues from the EU Emissions Trading System, and join the 54 projects that signed in March 2026, bringing the total under the call to 64.
-The new projects come from the reserve list and are spread across seven European countries. Four are in the manufacturing of components, two in chemicals, and one each in glass, ceramics and construction materials, intra-day energy storage, road transport and hydrogen. Together they are expected to avoid almost 28 million tonnes of CO2 emissions over their first ten years of operation.
-The Commission had initially selected 61 projects under IF24 with a total budget of around €2.4 billion, but some did not complete grant preparation, so further projects were invited from the reserve list to make full use of the funding. The call received 359 applications and was oversubscribed more than nine times. Across all its calls, the Innovation Fund has awarded around €16.5 billion to over 290 projects, including those still in grant preparation.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: being placed on the Innovation Fund reserve list is not the end of the road, because projects that fail to complete grant preparation free up budget for those next in line. Applicants should therefore keep reserve-list projects ready to move quickly, with permits, financing and partners in place. The strong oversubscription also confirms that only mature, well-documented projects with credible emission-reduction calculations and a solid business case stand a real chance.
-
----
-
-## Cristina Oyón becomes the first woman to lead the Basque development agency SPRI
-URL: https://news.ullswaterinvestments.com/2026/11/cristina-oyon-director-general-spri/
-Date: 2026-11-25 · Category: Spain · Source: SPRI (https://www.spri.eus/es/blog/competitividad-industrial/cristina-oyon-nueva-directora-general-del-grupo-spri/)
-
-The Basque Government appoints the head of SPRI's technology and innovation area, who will manage the Transformative Projects of the Euskadi 2030 Industry Plan.
-
-- Appointed: Basque Government, 24 November 2026
-- Replaces: Jon Ansoleaga
-- Background: Head of SPRI's technology, innovation and sustainability area since 2020
-- European roles: Vice-president of EURADA; former member of the Commission's "Industry 2030" high-level group
-- Remit: Transformative Projects of the Euskadi 2030 Industry Plan
-
-The Basque Government has appointed Cristina Oyón as director general of the SPRI Group, the Basque business development agency. She is the first woman to hold the post. She has led SPRI's technology, innovation and sustainability area since 2020 and is vice-president of EURADA, the European Association of Development Agencies.
-Her mandate includes receiving and assessing the Transformative Projects under the Euskadi 2030 Industry Plan.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: SPRI runs most Basque business support programmes, many of which are not published in Spain's national grants database, so changes in its leadership may shape the 2027 programmes.
-
----
-
-## CEF Energy: about €750 million for 2026 calls, similar sum for 2027
-URL: https://news.ullswaterinvestments.com/2026/11/cef-energy-750-million-2026-calls/
-Date: 2026-11-25 · Category: Climate & Energy · Source: CINEA – European Climate, Infrastructure and Environment Executive Agency (https://cinea.ec.europa.eu/news-events/news/cef-energy-2026-delivering-today-powering-tomorrow-2026-11-25_en)
-
-CINEA's new CEF Energy publication reviews 200+ cross-border actions and points to a similar EU contribution for the 2027 calls.
-
-- Programme: Connecting Europe Facility – Energy (CEF Energy)
-- 2026 calls: About €750 million
-- 2027 calls: Similar EU contribution foreseen
-- Results: More than 200 cross-border actions; helped commission 55 PCIs/PMIs
-- Timing: Publication released for the 7th PCI Energy Days
-
-The European Climate, Infrastructure and Environment Executive Agency (CINEA) has released a publication on the results of the Connecting Europe Facility for Energy, timed to coincide with the 7th PCI Energy Days. It covers the six infrastructure areas the programme supports: electricity, natural gas, smart grids, CO2 networks, cross-border renewable energy and hydrogen.
-According to CINEA, the programme has supported more than 200 cross-border actions. It has contributed to the commissioning of 55 Projects of Common Interest and Projects of Mutual Interest, and helped launch construction on a further 30.
-Looking ahead, about €750 million has been allocated to the 2026 CEF Energy calls, and the agency foresees a similar EU contribution for the 2027 calls.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: CEF Energy funds large cross-border infrastructure, so it is mainly relevant for promoters of projects already on the Union list of Projects of Common or Mutual Interest. The signal of a similar envelope for 2027 gives promoters planning studies or works a reason to start preparing early, and the PCI Energy Days are a useful moment to follow the programme's priorities.
-
----
-
-## CDTI to act as secretariat of Spain's new commission on technology sovereignty
-URL: https://news.ullswaterinvestments.com/2026/11/cdti-secretariat-cictiap-technology-sovereignty-commission/
-Date: 2026-11-25 · Category: Spain · Source: CDTI (https://www.cdti.es/noticias/cdti-secretaria-nueva-comision-interministerial-cictiap-ciencia-tecnologia-innovacion-autonomia-proyectos-estrategicos)
-
-Created by Royal Decree-law 40/2026, the CICTIAP commission will first assess up to 20 national interest centres and takes over Spain's Deep Tech Strategy.
-
-- Legal basis: Royal Decree-law 40/2026 (Official State Gazette, 21 November 2026)
-- Body: Interministerial Commission for Science, Technology and Innovation for Strategic Autonomy (CICTIAP), attached to the Ministry of Science
-- Vice-presidencies: Digital Transformation, Economy, Defence and Industry
-- Secretariat: CDTI
-- First task: Assess the designation of up to 20 national interest centres
-- Also: Takes over governance of the Deep Tech Strategy 2026–2030
-
-CDTI will act as secretariat of CICTIAP, the new interministerial commission created by Royal Decree-law 40/2026 to steer science, technology and innovation policy towards strategic autonomy. The commission has four vice-presidencies, held by the ministries for Digital Transformation, Economy, Defence and Industry.
-Its first task is to assess the designation of up to 20 national interest centres. It also takes over the functions of the committee in charge of Spain's Deep Tech Strategy 2026–2030.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: CDTI's central role suggests that public funding for strategic technologies such as semiconductors, AI, quantum and space will be coordinated more closely across ministries.
-
----
-
-## Castilla y León opens €5.4 million ERDF call for applied-science research
-URL: https://news.ullswaterinvestments.com/2026/11/castilla-y-leon-erdf-applied-science-research-call/
-Date: 2026-11-25 · Category: Spain · Source: BOCYL – Boletín Oficial de Castilla y León (https://bocyl.jcyl.es/boletines/2026/11/24/pdf/BOCYL-D-24112026-227-8.pdf)
-
-The call funds applied-science research projects starting in 2027 at universities, public research bodies and health research foundations in the region.
-
-- Published: BOCYL No. 227, 24 November 2026 (BDNS 943540)
-- Budget: Up to €5.4 million, co-funded by the ERDF
-- Scope: Applied-science research projects starting in 2027
-- Eligible: Universities, public research organisations, ICTS and health research foundations based in Castilla y León
-- Deadline: 21 December 2026
-
-The regional government of Castilla y León has opened a €5.4 million call, co-funded by the European Regional Development Fund, for applied-science research projects starting in 2027. Universities, public research organisations, singular scientific and technical infrastructures and health research foundations based in the region can apply until 21 December 2026.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the call is not open to companies directly, but it funds research groups that often partner with industry, so it is a way to start collaborations with regional research centres.
-
----
-
-## Basque project Q-CLINIC uses quantum-inspired AI to streamline clinical studies
-URL: https://news.ullswaterinvestments.com/2026/11/basque-q-clinic-quantum-ai-clinical-studies/
-Date: 2026-11-25 · Category: Health & Health Data · Source: SPRI (https://www.spri.eus/es/blog/teics-comunicacion/q-clinic-mejora-el-rendimiento-de-los-estudios-clinicos-gracias-a-la-inteligencia-artificial-cuantica/)
-
-Led by Ubikare with Vicomtech and Multiverse Computing, the project is funded by SPRI's Smart Industry – Quantum Technologies 2025 programme.
-
-- Funding: SPRI Smart Industry – Quantum Technologies 2025 (Basque Government)
-- Consortium: Ubikare (lead), Vicomtech, Multiverse Computing
-- What it does: Turns clinical notes into coded data (SNOMED CT, LOINC, HL7/FHIR)
-- Duration: 16 months, until spring 2027
-- Goal: Cut administrative workload by 30–40%
-
-A Basque consortium led by Ubikare, with the research centre Vicomtech and the quantum software company Multiverse Computing, is developing Q-CLINIC. The project uses quantum-inspired AI to turn clinicians' free-text notes into structured data coded to international standards such as SNOMED CT, LOINC and HL7/FHIR.
-The 16-month project is funded by SPRI's Smart Industry – Quantum Technologies 2025 programme and will run until spring 2027. Its goal is to cut the administrative workload of health professionals by 30–40%.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: structured, interoperable health data is a precondition for the European Health Data Space. The project also shows how Basque programmes, which do not always appear in Spain's national grants database, fund applied quantum and AI work.
-
----
-
-## Basque energy agency EVE invests in BiMEP marine energy test site
-URL: https://news.ullswaterinvestments.com/2026/11/basque-eve-bimep-marine-energy-capital-increase/
-Date: 2026-11-25 · Category: Climate & Energy · Source: BOPV – Boletín Oficial del País Vasco (https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/11/2605025a.shtml)
-
-EVE will put €487,500 into a €650,000 capital increase for the Biscay Marine Energy Platform, with Spain's IDAE covering the rest.
-
-- Instrument: Decree 187/2026 (BOPV No. 225, 24 November 2026)
-- Capital increase: €650,000
-- EVE share: 75% (€487,500)
-- IDAE share: 25% (€162,500)
-- Purpose: BiMEP's planned investments (€633,000)
-- Site: Armintza (Biscay)
-
-The Basque Government has authorised its energy agency EVE to put €487,500 into a €650,000 capital increase for BiMEP, the Biscay Marine Energy Platform. Spain's IDAE covers the remaining 25%.
-The money funds BiMEP's planned investments, which total €633,000, at its offshore test site for marine renewable energy converters in Armintza.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: open-sea test sites like BiMEP are key infrastructure for marine energy companies that need to validate their technology before preparing EU-funded demonstration projects.
-
----
-
-## Aragon awards €9 million in ERDF funding for municipal waste recycling
-URL: https://news.ullswaterinvestments.com/2026/11/aragon-erdf-9-million-municipal-waste-recycling/
-Date: 2026-11-25 · Category: Climate & Energy · Source: BOA – Boletín Oficial de Aragón (https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1476468351212&type=pdf)
-
-The call drew 59 applications worth €20.9 million; local authorities and waste consortia receive 75% of eligible costs.
-
-- Instrument: Order MAT/1701/2026 (BOA No. 228, 25 November 2026)
-- Programme: ERDF Aragon 2021–2027
-- Budget: €9 million
-- Demand: 59 applications requesting €20.87 million
-- Lines: Composting plants, equipment, separate collection, recycling points, other equipment
-- Aid: 75% of eligible costs
-- Beneficiaries: Local authorities and waste consortia
-
-Aragon has resolved a €9 million call under its ERDF 2021–2027 programme to boost preparation for reuse and recycling of municipal waste. The 59 applications requested €20.9 million, more than twice the available budget.
-Local authorities and waste consortia will receive 75% of eligible costs for composting plants, separate collection, recycling points and equipment.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the resolution will lead to public tenders for waste equipment and infrastructure in Aragon, which are business opportunities for suppliers of circular-economy technology.
-
----
-
-## Spain's State Research Agency opens €10 million call for R&D technical and management staff
-URL: https://news.ullswaterinvestments.com/2026/11/aei-2026-call-rd-technical-management-staff-10-million/
-Date: 2026-11-25 · Category: Spain · Source: Agencia Estatal de Investigación (AEI) (https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-personal-tecnico-gestion-idi-2026-0)
-
-Research bodies, universities, health research institutes and technology centres can apply until 17 December for three-year contracts.
-
-- Call: 2026 grants for R&D&I technical and management staff (AEI)
-- Budget: Up to €10 million (€235,200 reserved for people with a disability of 33% or more)
-- Deadlines: Candidates: 10 December; institutions: 17 December 2026, 14:00
-- Eligible: Public research bodies, universities, National Health System bodies, accredited health research institutes, State technology centres, other non-profit R&D centres
-- Aid: €19,600/year (graduates) or €16,300/year (higher technicians), for 3 years
-
-Spain's State Research Agency has opened its 2026 call to fund contracts for technical and R&D&I management staff, with a budget of up to €10 million. Research bodies, universities, health research institutes, technology centres and other non-profit R&D centres can apply.
-Candidates must register by 10 December and institutions must submit applications by 17 December 2026 at 14:00. The grant covers three-year contracts at €19,600 per year for graduates or €16,300 per year for higher technicians.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: project management and technical support staff are a frequent bottleneck when research centres prepare and run Horizon Europe projects. This call helps them strengthen those teams.
-
----
-
-## Red NEURONA starts in Extremadura with 28 interested companies
-URL: https://news.ullswaterinvestments.com/2026/11/red-neurona-launches-extremadura-pilot-28-companies/
-Date: 2026-11-23 · Category: Spain · Source: Europa Press (via Onda Cero Extremadura) (https://ondacerosur.es/2026/11/el-gobierno-inicia-en-extremadura-la-red-neurona-para-acercar-la-inteligencia-artificial-a-las-pequenas-empresas/)
-
-First Vice-President Carlos Cuerpo opened Plan IA360's network of AI demonstration centres in Olivenza; CDTI and ICEX will mentor the companies.
-
-- Date: 23 November 2026
-- Place: Olivenza (Badajoz), Extremadura
-- Presided by: Carlos Cuerpo, First Vice-President of the Government
-- Companies: 28 Extremadura companies interested in the pilot
-- Support: Mentoring through CDTI and ICEX; CDTI and ICO financing discussed
-- Next step: Extension to more autonomous communities during 2027
-
-The Government held the constitutive session of Red NEURONA, the public-private and territorial network of AI demonstration and deployment centres in Plan IA360, in Olivenza (Badajoz). It was chaired by First Vice-President Carlos Cuerpo and attended by 28 Extremadura companies interested in the model.
-The companies will be mentored through CDTI and ICEX to identify the best technology options for their problems. Financing from CDTI and ICO was put on the table, along with a possible subsidy to lower project costs, and an advanced capacity centre will be set up to help develop projects and prototypes.
-The Government plans to extend the project to more autonomous communities during 2027.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is the first visible step of the NEURONA roll-out. Amounts and access rules have not been published, so interested SMEs and technology providers in other regions should follow which communities join next and how CDTI and ICO financing will be channelled.
-
----
-
-## Ullswater launches its Funding Assistant, an AI chat for EU calls and Spanish grants
-URL: https://news.ullswaterinvestments.com/2026/11/ullswater-launches-ai-funding-assistant/
-Date: 2026-11-22 · Category: Spain · Source: Ullswater Investments (https://www.ullswaterinvestments.com/)
-
-The free assistant, now on every Ullswater website, answers questions on 465 open and forthcoming EU calls, more than 150 Spanish State and regional grants, funding news and events, and links each answer to its source.
-
-- What it is: A free AI chat assistant ("Asistente de ayudas" in Spanish) on every Ullswater Investments website
-- What it covers: 465 open and forthcoming EU calls, Spanish State and regional grants for companies, EU funding news, events and webinars, and Ullswater's services and European projects
-- Languages: English and Spanish
-- How it works: Claude (Anthropic) searching the data published on Ullswater's websites, updated every day; every answer links to the call, grant or page it comes from
-- Talk to an expert: One-hour Teams meetings, Monday to Friday, 10:00–11:00 (Madrid time)
-- Privacy: No registration; questions are stored anonymously for 12 months, without IP addresses
-
-Ullswater Investments has launched its Funding Assistant, a free AI chat available on all its websites: www.ullswaterinvestments.com, the EU calls site calls.ullswaterinvestments.com, this news site, the events site and the sites of the European R&D projects Ullswater takes part in. The assistant opens from the button at the bottom right of every page and works in English and Spanish.
-The assistant answers questions in plain language. It can find, filter and compare the 465 open and forthcoming EU calls published on calls.ullswaterinvestments.com, read the official topic text to explain what a call funds and who can apply, and list the open Spanish State and regional grants for companies taken from the official BDNS database, filtered by region and company size. It also searches the news and events published by Ullswater, including info days, brokerage events and the Commission webinars library, and explains Ullswater's services and its European projects that are open to new partners.
-Every specific fact comes from the data published on Ullswater's websites, which are updated every day from the EU Funding & Tenders Portal, the Spanish BDNS and official sources, and each answer links to the call, grant or page it is based on. The assistant knows the page the user is reading, so a reader of a news article or a call page can simply ask what it means for their organisation. It is built on Claude, Anthropic's AI model, and states clearly that users are talking to an AI system.
-When a user needs help to apply, find partners or prepare a proposal, the assistant offers a one-hour Teams meeting with an Ullswater expert, bookable online from Monday to Friday between 10:00 and 11:00 (Madrid time). No registration is needed to use the chat: questions are stored anonymously for 12 months to improve the service, without IP addresses, as explained in Ullswater's privacy policy.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: public funding information is scattered across the EU Funding & Tenders Portal, the Spanish BDNS and dozens of regional agencies, and it is written in programme language. The assistant puts EU calls and Spanish grants behind a single question, in English or Spanish, so companies, universities and research centres can check in minutes whether there is funding for their project before deciding whether to apply.
-
----
-
-## Spain selects bodies for five EU4Health joint actions: 5-day window
-URL: https://news.ullswaterinvestments.com/2026/11/spain-eu4health-2026-joint-actions-selection/
-Date: 2026-11-21 · Category: Health & Health Data · Source: Boletín Oficial del Estado (BOE) · Orden SND/1258/2026 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24491)
-
-The Spanish Ministry of Health opens a competitive procedure to nominate the Spanish entities that will join five EU4Health joint actions under the 2026 Work Plan.
-
-- Legal basis: Orden SND/1258/2026, of 12 November (BOE no. 290, 21 November 2026)
-- Programme: EU4Health, 2026 Work Plan, managed by HaDEA
-- Joint actions: Five: EU4H-2027-JA-HERA-IBA-01 and -02, EU4H-2027-JA-SANTE-IBA-01, -02 and -03
-- EU co-funding per action: €5,000,000 · €15,000,000 · €24,850,000 · €7,900,000 · €3,330,000
-- Who can apply: Public-sector legal entities and supervised non-profit entities whose activity includes health research and innovation, tax-resident in Spain
-- Deadline: Five working days from the day after publication in the BOE
-
-Spain's Ministry of Health has published an order that sets the competitive procedure for choosing which Spanish authorities and bodies will take part, with funding as beneficiaries, in the joint actions approved in the 2026 Work Plan of the EU4Health programme. Joint actions are carried out with Member States' authorities, and the EU regulation does not set how each country picks its participants, so the ministry is doing it through a published call.
-Five joint actions are open. Two come from DG HERA: coordinating whole genome sequencing activities for preparedness and response (€5 million of EU co-funding) and strengthening EU deployable diagnostic capacities and pre-positioned medical countermeasures (€15 million). Three come from DG SANTE: enhancing public health security in the Union (€24.85 million), capacity building and AI capabilities in the European medicines regulatory network (€7.9 million), and reinforced market surveillance of medical devices and in vitro diagnostics, JAMS 3.0 (€3.33 million).
-Only public-sector legal entities and non-profit entities supervised by the competent authorities, whose activity includes health research and innovation and that are tax-resident in Spain, can apply. Applications go by email to the ministry unit responsible for each action, using the forms annexed to the order, within five working days from the day after publication. Each unit proposes its candidates, the Secretary of State for Health resolves, and HaDEA then continues the grant procedure with the nominated authorities.
-The assessment is a pass/fail check against criteria such as legal competence in the field, capacity to coordinate consortia, quality and European added value of the proposal, alignment with the ministry's priorities, and previous experience in joint actions and European projects.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: joint actions are one of the few EU4Health routes that only Member State authorities can enter, and the national nomination is the gate. The window is very short, so eligible hospitals, research institutes and agencies should already have a clear idea of their role, their affiliated entities and their own co-funding before writing to the ministry. Experience in previous joint actions and European projects weighs in the assessment, so a short, evidence-based track record is worth preparing. Private companies cannot apply directly, but they may later work with nominated bodies within the rules of each action.
-
----
-
-## STEP report: almost €24 billion mobilised and 614 Seals awarded
-URL: https://news.ullswaterinvestments.com/2026/11/step-report-24-billion-614-projects/
-Date: 2026-11-19 · Category: EU Budget & Policy · Source: European Commission – Press corner (IP/26/2356) (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2356)
-
-The second annual STEP report shows €23.9 billion of EU funds mobilised by end-2025, €5.3 billion in direct calls last year and defence added as a fourth sector.
-
-- EU funds mobilised (end-2025): €23.9 billion: €10 billion direct management, €13.9 billion cohesion
-- STEP Seals: 614 in total, 452 of them in 2025
-- Direct STEP calls in 2025: €5.3 billion (€3.5 billion clean tech, €746 million digital, €509 million biotech, €553 million multi-sector)
-- Sectors: Digital, clean tech, biotech and, since 2025, defence
-- Cumulative EU contribution: €30 billion (€15 billion direct, €15 billion cohesion)
-
-The European Commission has published the second annual report on the Strategic Technologies for Europe Platform (STEP), covering 2025. STEP, in place since March 2024, steers existing EU programmes towards critical technologies. By the end of 2025 it had mobilised €23.9 billion of EU funds: €10 billion through programmes managed directly by the Commission and €13.9 billion reprogrammed from cohesion policy funds.
-In 2025 the Defence Readiness Omnibus added defence as a fourth STEP sector next to digital, clean tech and biotech. As a result, Digital Europe and the EIC Accelerator can now fund dual-use technologies, and the EIC's STEP Scale Up call is also open to defence-only projects. Directly managed STEP calls totalled €5.3 billion in 2025: €3.5 billion for clean tech, €746 million for digital, €509 million for biotech and €553 million for multi-sector calls. A total of 614 STEP Seals have been awarded, 452 of them in 2025, and more than 200 sealed projects appear on a Dealroom dashboard aimed at investors.
-On the cohesion side, by the end of 2025 19 countries had aligned funds with STEP through 96 programme amendments, and 54 calls had been launched in 11 countries. Eleven Member States had already selected projects, supporting an estimated 11,900 companies and 21,644 jobs. Spain is among the largest contributors, together with Germany, Italy and Romania. The cumulative EU contribution to STEP priorities now reaches €30 billion, split equally between direct management and cohesion.
-The Commission says the STEP experience is feeding into its proposal for a European Competitiveness Fund for 2028-2034, which would bring together 14 programmes, and that the STEP Portal serves as a testbed for a future single access point to EU funding.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: STEP is not a separate budget but a label that redirects money from existing programmes, so applicants should look for STEP-flagged topics in Horizon Europe, the EIC, Digital Europe and the Innovation Fund, and for STEP calls in their regional cohesion programmes. A STEP Seal is worth pursuing even when a proposal is not funded, because it helps when approaching national, regional and private funders. Spanish companies should check the STEP calls run by their regional and national managing authorities, since Spain is one of the main contributors on the cohesion side. Defence and dual-use firms gain new routes through the EIC and Digital Europe. The report also previews how the European Competitiveness Fund could work after 2027.
-
----
-
-## EIB Group approves €14 billion, a third for EU energy autonomy
-URL: https://news.ullswaterinvestments.com/2026/11/eib-group-approves-14-billion-energy-autonomy/
-Date: 2026-11-19 · Category: Climate & Energy · Source: European Investment Bank (https://www.eib.org/en/press/all/2026-424-eib-group-approves-eur14-billion-in-new-financing-with-focus-on-eu-energy-autonomy)
-
-The EIB and EIF Boards back €14 billion in new financing, with €4.2 billion for clean-energy infrastructure and €3.8 billion for business competitiveness.
-
-- Total approved: €14 billion in new financing (EIB and EIF Boards, Luxembourg)
-- Clean-energy infrastructure in the EU: €4.2 billion
-- Business competitiveness: €3.8 billion, mainly through innovation
-- Energy share: Around a third of the package
-
-The Boards of Directors of the European Investment Bank and the European Investment Fund, meeting in Luxembourg this week, endorsed €14 billion in fresh financing. Energy accounts for around a third of the package, which the EIB Group presents as part of its effort to strengthen the EU's energy autonomy.
-Within the EU, €4.2 billion goes to clean-energy infrastructure: district heating and cooling in Austria and Germany, renewable energy in France, Italy, Spain and Lithuania, and electricity grids in Cyprus and Hungary. A further €3.8 billion is earmarked for business competitiveness across Europe, mainly through support for innovation. Other approved projects cover water infrastructure in Belgium, schools in France, affordable housing in Ireland and urban development in Romania.
-Outside the EU, the Boards backed waste management and plastics projects in Gabon, water infrastructure and climate resilience in Jordan, and climate adaptation and rural development in Uzbekistan, in line with the Global Gateway strategy. The Boards also endorsed revised codes of conduct covering conflicts of interest and cooling-off periods, which still need final approval by the EIB Board of Governors and the EIF General Meeting. In 2025 the EIB Group signed €100 billion in new financing and advisory services for over 870 projects.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: these are Board approvals, not open calls, so companies cannot apply to this package directly. For energy and cleantech developers, the message is that the EIB Group keeps energy security and grids at the top of its lending, which matters when planning the debt side of projects that also seek EU grants such as the Innovation Fund. Innovative companies should note the share aimed at business competitiveness, which typically reaches them through direct EIB venture debt or through intermediated EIF products offered by local banks and funds. Spanish promoters of renewable projects should watch for the signature announcements that follow these approvals.
-
----
-
-## EDF project D-STORM opens €90,000 cascade call for SMEs
-URL: https://news.ullswaterinvestments.com/2026/11/edf-d-storm-cascade-funding-call-smes/
-Date: 2026-11-18 · Category: EIC, Defence & Equity · Source: European Commission – Defence Industry and Space (https://defence-industry-space.ec.europa.eu/edf-d-storm-project-launches-first-open-call-cascade-funding-2026-11-18_en)
-
-The European Defence Fund project D-STORM offers up to €10,000 to SMEs and start-ups with operational know-how on loitering munitions and combat drones, until 11 January 2027.
-
-- Programme: European Defence Fund (EDF) – cascade funding
-- Budget: €90,000 in total, up to €10,000 per recipient
-- Who can apply: SMEs and start-ups in EU Member States, Norway or Ukraine
-- Deadline: 11 January 2027, 11:00 CET
-
-D-STORM (Drone-based Scalable Tactical Operations Responsive Munitions), a project funded by the European Defence Fund, launched its first open call for cascade funding on 18 November 2026, as announced by the Commission's Directorate-General for Defence Industry and Space. The project is developing affordable, scalable tactical munitions and the operational concepts that go with them.
-The call looks for first-hand operational knowledge on loitering munitions and unmanned combat air systems to refine the project's concepts of operations and operational requirements. Relevant expertise includes swarm characteristics, the number and reusability of effectors, field constraints such as jamming, mission types, logistics and maintenance, pre-launch preparation, assembly and configuration of effectors, and their recovery.
-Selected recipients will receive up to €10,000 each, from a total budget of €90,000. The call targets SMEs, including start-ups, established in EU Member States, Norway or Ukraine, with priority for entities operating directly in Ukraine. Over a period of up to four weeks, recipients will provide structured recommendations using the project's templates, take part in interviews with the technical teams and attend a workshop that may be held in Ukraine, for example in Kyiv or Lviv, or in an EU country. Applications are open until 11 January 2027 at 11:00 CET.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the amounts are small, but cascade calls like this one are a low-barrier way for SMEs with real field experience to work inside an EDF consortium, build references with defence primes and understand how EDF projects define their requirements. For companies considering future EDF or EDIP proposals, this kind of participation can be a useful first step. Applicants should document their operational experience precisely, since the call rewards first-hand knowledge rather than technology development.
 
 ---

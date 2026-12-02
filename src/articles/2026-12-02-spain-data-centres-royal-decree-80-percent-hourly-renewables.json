@@ -1,0 +1,89 @@
+{
+  "slug": "spain-data-centres-royal-decree-80-percent-hourly-renewables",
+  "date": "2026-12-02",
+  "category": "digital-ai",
+  "title": "Spain's data-centre decree: 80% hourly-matched renewables and digital sovereignty rules",
+  "dek": "Centres above 10 MW must prove hourly renewable supply to obtain grid access, and high-security systems must keep sensitive data in the EEA.",
+  "key_facts": [
+    [
+      "Approved",
+      "Council of Ministers, 20 November 2026 (implements Royal Decree-law 7/2026)"
+    ],
+    [
+      "Scope",
+      "Grid access requirements for data centres above 10 MW"
+    ],
+    [
+      "Renewables",
+      "80% of consumption matched hourly with renewables added within 36 months"
+    ],
+    [
+      "Digital sovereignty",
+      "For systems rated HIGH under the National Security Framework: sensitive data in the EEA, EU/EEA staff and control of third-country access"
+    ],
+    [
+      "Efficiency",
+      "Transitional limits WUE ≤ 0.1 and PUE ≤ 1.25"
+    ],
+    [
+      "Reporting",
+      "Centres above 500 kW report energy data to MITECO annually"
+    ]
+  ],
+  "body": [
+    "Spain's Council of Ministers has approved a royal decree on the energy sustainability of data centres. To obtain grid access and connection rights, centres above 10 MW must show that 80% of their consumption is matched hour by hour with renewable generation added to the grid no more than 36 months before they start operating, until renewables exceed 90% of the national mix. For five years, centres that accept priority disconnection can follow an alternative route based on peak-hour renewable shares.",
+    "Digital sovereignty requirements apply regardless of size to systems rated HIGH under Spain's National Security Framework: the most sensitive data must stay in the European Economic Area, staff and resources must be in the EU or EEA, and access from third countries must be effectively controlled. The decree sets transitional water and energy efficiency limits (WUE of 0.1 or lower and PUE of 1.25 or lower), requires centres above 500 kW to report energy data each year, and gives projects already in process six months to comply."
+  ],
+  "why": "Ullswater Investments analysis: the rules turn hourly renewable matching and EU data residency into conditions for building large data centres in Spain. This creates demand for local renewable power purchase agreements, storage and sovereign cloud services, areas where EU funding for clean energy and data infrastructure can help.",
+  "tags": [
+    "Data centres",
+    "Digital sovereignty",
+    "Renewables",
+    "MITECO",
+    "Spain"
+  ],
+  "source_name": "Ministry for the Ecological Transition (MITECO)",
+  "source_url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-el-real-decreto-para-la-sostenibilidad-energ.html",
+  "es": {
+    "title": "El real decreto de centros de datos: 80 % de renovables con casación horaria y requisitos de soberanía digital",
+    "dek": "Los centros de más de 10 MW deberán acreditar suministro renovable hora a hora para obtener acceso a red, y los sistemas de seguridad alta deberán mantener los datos sensibles en el EEE.",
+    "key_facts": [
+      [
+        "Aprobación",
+        "Consejo de Ministros, 20 de noviembre de 2026 (desarrolla el Real Decreto-ley 7/2026)"
+      ],
+      [
+        "Ámbito",
+        "Requisitos de acceso a red para centros de datos de más de 10 MW"
+      ],
+      [
+        "Renovables",
+        "80 % del consumo casado hora a hora con renovables incorporadas en los 36 meses previos"
+      ],
+      [
+        "Soberanía digital",
+        "Para sistemas de categoría ALTA del Esquema Nacional de Seguridad: datos sensibles en el EEE, personal en la UE/EEE y control del acceso desde terceros países"
+      ],
+      [
+        "Eficiencia",
+        "Límites transitorios WUE ≤ 0,1 y PUE ≤ 1,25"
+      ],
+      [
+        "Información",
+        "Los centros de más de 500 kW informan cada año de sus datos energéticos al MITECO"
+      ]
+    ],
+    "body": [
+      "El Consejo de Ministros ha aprobado un real decreto sobre la sostenibilidad energética de los centros de datos. Para obtener derechos de acceso y conexión a la red, los centros de más de 10 MW deberán acreditar que el 80 % de su consumo se casa hora a hora con generación renovable incorporada a la red como máximo 36 meses antes de su entrada en funcionamiento, hasta que las renovables superen el 90 % del mix nacional. Durante cinco años, los centros que acepten la desconexión prioritaria podrán seguir una vía alternativa basada en cuotas renovables en horas punta.",
+      "Los requisitos de soberanía digital se aplican con independencia del tamaño a los sistemas de categoría ALTA del Esquema Nacional de Seguridad: los datos más sensibles deben permanecer en el Espacio Económico Europeo, el personal y los medios deben estar en la UE o el EEE, y el acceso desde terceros países debe controlarse de forma efectiva. El decreto fija límites transitorios de eficiencia hídrica y energética (WUE igual o inferior a 0,1 y PUE igual o inferior a 1,25), obliga a los centros de más de 500 kW a informar cada año de sus datos energéticos y da seis meses a los proyectos en tramitación para adaptarse."
+    ],
+    "why": "Análisis de Ullswater Investments: las nuevas reglas convierten la casación horaria renovable y la residencia de datos en la UE en condiciones para construir grandes centros de datos en España. Esto genera demanda de contratos de compra de energía renovable local, almacenamiento y servicios de nube soberana, áreas en las que la financiación europea para energía limpia e infraestructuras de datos puede ayudar.",
+    "tags": [
+      "Centros de datos",
+      "Soberanía digital",
+      "Renovables",
+      "MITECO",
+      "España"
+    ]
+  }
+}
