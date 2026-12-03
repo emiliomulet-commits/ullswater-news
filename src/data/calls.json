@@ -298,7 +298,7 @@
    "first_seen": "2026-12-03",
    "keywords": [],
    "last_seen": "2026-12-03",
-   "listed": true,
+   "listed": false,
    "opens": "2026-12-03",
    "status": "open",
    "title": "European Union Prize for Performing Arts",
@@ -349,7 +349,7 @@
     "European Films"
    ],
    "last_seen": "2026-12-03",
-   "listed": true,
+   "listed": false,
    "opens": "2027-04-07",
    "status": "forthcoming",
    "title": "Networks of European Cinemas",
@@ -387,7 +387,7 @@
     "Fiction"
    ],
    "last_seen": "2026-12-03",
-   "listed": true,
+   "listed": false,
    "opens": "2027-04-08",
    "status": "forthcoming",
    "title": "European mini-slate development",
@@ -435,7 +435,7 @@
    "first_seen": "2026-12-03",
    "keywords": [],
    "last_seen": "2026-12-03",
-   "listed": true,
+   "listed": false,
    "opens": "2026-12-03",
    "status": "open",
    "title": "European Festivals",
@@ -456,7 +456,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "European Film Distribution",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-filmdist"
   },
@@ -522,7 +522,7 @@
     "training"
    ],
    "last_seen": "2026-12-03",
-   "listed": true,
+   "listed": false,
    "opens": "2026-12-03",
    "status": "open",
    "title": "Skills and Talent Development",
@@ -1095,7 +1095,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Capacity Building in Higher Education: Cross-Regional",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-cross-regional"
   },
@@ -1113,7 +1113,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Capacity Building in Higher Education: Western Balkans",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-1"
   },
@@ -1131,7 +1131,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Capacity Building in Higher Education: Latin America",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-10"
   },
@@ -1149,7 +1149,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Capacity Building in Higher Education: Caribbean",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-11"
   },
@@ -1167,7 +1167,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Capacity Building in Higher Education: Neighbourhood East",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-2"
   },
@@ -1185,7 +1185,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Capacity Building in Higher Education: South Mediterranean",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-3"
   },
@@ -1203,7 +1203,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Capacity Building in Higher Education: Asia",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-5a"
   },
@@ -1221,7 +1221,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Capacity Building in Higher Education: Central Asia",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-6"
   },
@@ -1239,7 +1239,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Capacity Building in Higher Education: Middle East",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-7a"
   },
@@ -1257,7 +1257,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Capacity Building in Higher Education: Pacific",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-8a"
   },
@@ -1275,7 +1275,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Capacity Building in Higher Education: Sub-Saharan Africa",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-9"
   },
@@ -4287,7 +4287,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-05"
   },
@@ -4300,7 +4300,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-06"
   },
@@ -4313,7 +4313,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Concentrated solar thermal systems for decarbonising industrial processes",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-07"
   },
@@ -4326,7 +4326,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Co-funding Strategic Energy Technology (SET) Plan renewable fuel value chains at EU, national, regional, and local level",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-08"
   },
@@ -4339,7 +4339,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Innovative technologies and solutions to improve wave and tidal energy systems",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-09"
   },
@@ -4352,7 +4352,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-10"
   },
@@ -4365,7 +4365,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Production technologies for solar photovoltaics beyond the state-of-the-art (EUPI-PV Partnership)",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-15"
   },
@@ -4378,7 +4378,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24"
   },
@@ -4391,7 +4391,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Advancements in Direct Air Capture",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-30"
   },
@@ -4404,7 +4404,7 @@
    "last_seen": "2026-12-03",
    "listed": true,
    "opens": "2026-12-03",
-   "status": "open",
+   "status": "forthcoming",
    "title": "Support to the SET Plan stakeholders’ groups in geothermal energy",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-33"
   },
@@ -8093,5 +8093,5 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/socpl-2026-info-repr"
   }
  },
- "feed_updated": "2026-12-03T05:02:39.422Z"
+ "feed_updated": "2026-12-02T21:36:54.076Z"
 }
