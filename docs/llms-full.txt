@@ -480,6 +480,46 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## First EU fusion strategy: €77m partnership and two pilot facilities
+URL: https://news.ullswaterinvestments.com/2026/12/eu-fusion-strategy-public-private-partnership-77-million/
+Date: 2026-12-02 · Category: Climate & Energy · Source: European Commission – Press corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599)
+
+The Commission sets a roadmap to commercial fusion, with a Euratom-backed public-private partnership preparing industry-led calls from early 2027.
+
+- Policy: First-ever EU strategy for fusion energy
+- Fusion Public-Private Partnership: Co-funded with €77 million from Euratom, matched by industry
+- Next partnership call: Early 2027, for industry-led consortia
+- Enabling framework: Roadmap to commercialisation with a comprehensive framework by 2034
+- Pilot facilities: Two testing and validation facilities (magnetic and inertial confinement), aimed to be operational by the early 2030s
+
+On 2 December 2026 the European Commission presented the first EU strategy to accelerate fusion energy and prepare the construction of the first fusion power plants in the Union. The strategy stays neutral between technological approaches and sets a roadmap towards commercialisation, with a comprehensive enabling framework by 2034.
+It calls for two new testing and validation pilot facilities, one for magnetic and one for inertial confinement fusion, to reduce the risk of first-of-a-kind power plants. Interested Member States would finance, build and run them together with industry, while the Commission will organise a transparent site-selection process and support their conceptual and engineering designs, with the aim of having them operational by the early 2030s.
+To build an industrial ecosystem, the Commission has launched a Fusion Public-Private Partnership co-funded with €77 million from the Euratom programme and matched by industry, focused on critical enabling technologies. The co-programmed partnership will prepare new major calls for industry-led consortia, the next one in early 2027. A joint Fusion Strategy Implementation Task Force with Member States will be set up in 2027, and cooperation on ITER continues through Fusion for Energy.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the strategy shifts fusion from a purely scientific programme towards an industrial supply chain, and the partnership calls are explicitly designed for industry-led consortia. Engineering firms, component and materials suppliers, and companies with expertise in magnets, lasers, robotics or remote handling should start mapping their technologies against the fusion research agenda and building consortia now, ahead of the early 2027 call. Regions and companies interested in the pilot facilities should follow the site-selection process closely.
+
+---
+
+## EU buyers' club: €120m in carbon removal deals for 13 projects
+URL: https://news.ullswaterinvestments.com/2026/12/eu-crcf-buyers-club-120-million-13-carbon-removal-projects/
+Date: 2026-12-02 · Category: Climate & Energy · Source: European Commission – Climate Action (https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en)
+
+Twenty-four companies sign or plan offtakes for over 390,000 tonnes of certified carbon removals, several from projects backed by the Innovation Fund or EIC.
+
+- Offtake agreements: More than €120 million
+- Volume: Over 390,000 tonnes of carbon removals
+- Projects and buyers: 13 projects in 7 countries; 24 corporate buyers
+- Pathways: BioCCS, DACCS and biochar carbon removal
+- EU funding links: 3 projects hold Innovation Fund grants; EIC Accelerator Challenge on permanent carbon removal planned for 2027
+
+On 2 December 2026 the European Commission announced the first wave of offtake agreements under the EU Carbon Removals and Carbon Farming (CRCF) Buyers' Club. Twenty-four corporate buyers have signed or planned agreements worth more than €120 million for over 390,000 tonnes of carbon removals, supporting 13 projects in Denmark, France, Germany, Greece, the Netherlands, Norway and Sweden.
+The purchases cover the three permanent removal pathways approved under the CRCF: bioenergy with carbon capture and storage, direct air capture with storage, and biochar. Many of the projects also received public grants, and three of them, including Olympus Greece by Holcim and BECCS Stockholm by Stockholm Exergi, hold Innovation Fund grants. Buyers carried out their own due diligence and contracting, while the club served as an open forum to share practice.
+The Commission points to further support routes: the Innovation Fund, the EIC Accelerator with grants of up to €2.5 million combined with equity of up to €10 million, a dedicated 2027 EIC Accelerator Challenge on permanent carbon removal, and a proposed Industrial Decarbonisation Bank. The first certification schemes under the CRCF Regulation are expected to be recognised from around the first quarter of 2027, and DG CLIMA will announce further offtakes at regular intervals.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: secured offtake contracts are often the missing piece in the business case of carbon removal projects, and they strengthen applications to grant programmes that assess financial close and market demand. Developers should combine buyer agreements with public instruments such as the Innovation Fund or the 2027 EIC Accelerator Challenge, and align their monitoring and reporting with the CRCF methodologies early. Spanish developers are not in this first wave, so joining the buyers' club pipeline is a clear next step.
+
+---
+
 ## EU calls opening in December 2026: MSCA, ERA and the Innovation Fund heat auction
 URL: https://news.ullswaterinvestments.com/2026/12/eu-calls-opening-december-2026-msca-era-innovation-fund/
 Date: 2026-12-02 · Category: Horizon Europe · Source: European Research Executive Agency (REA) (https://rea.ec.europa.eu/funding-and-grants/horizon-europe-reforming-and-enhancing-european-ri-system/reforming-and-enhancing-eu-research-and-innovation-system_en)
@@ -952,42 +992,5 @@ The direct grant covers the chamber's 2026 costs as an Intermediate Body of EU c
 Spain's Government has renewed a €1 million direct grant to the Spanish Chamber of Commerce. The grant covers its 2026 staff and material costs as an Intermediate Body of the European Regional Development Fund and the European Social Fund Plus.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: through the chamber network, these EU funds reach SMEs via programmes for digitalisation, internationalisation and employment, so keeping the Intermediate Body running keeps those programmes going.
-
----
-
-## €492.2 million zero-interest loan for the SPAINSAT-NG III satellite
-URL: https://news.ullswaterinvestments.com/2026/11/spainsat-ng-iii-492-million-loan-hisdesat/
-Date: 2026-11-25 · Category: EIC, Defence & Equity · Source: La Moncloa – Council of Ministers (https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261124-referencia-rueda-de-consejo-ministros.aspx)
-
-Spain's Ministry of Industry lends HISDESAT €492.2 million for its new secure communications satellite and reschedules the €808 million loan for SPAINSAT-NG I and II.
-
-- Instrument: Royal Decree, Council of Ministers, 24 November 2026
-- Beneficiary: HISDESAT
-- Loan: €492.2 million, zero interest, no guarantees
-- Covers: Development, manufacture, launch and entry into service
-- Repayment: 2026–2030
-- SPAINSAT-NG I/II: €808 million loan rescheduled to 2026–2039, no new public spending
-
-Spain's Government has approved a €492.2 million direct loan, at zero interest and without guarantees, to the satellite operator HISDESAT for SPAINSAT-NG III. The loan covers the development, manufacture, launch and entry into service of this secure governmental communications satellite.
-A second Royal Decree reschedules repayment of the €808 million loan for SPAINSAT-NG I and II to between 2026 and 2039, with no new public spending.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the programme keeps Spain's space and defence industry and its supply chain busy, and many of those suppliers also compete for European Defence Fund and EU space programme funding.
-
----
-
-## Spain approves up to €1 billion in state guarantees to renew and decarbonise the merchant fleet
-URL: https://news.ullswaterinvestments.com/2026/11/spain-state-guarantees-1-billion-merchant-fleet/
-Date: 2026-11-25 · Category: Climate & Energy · Source: La Moncloa – Council of Ministers (https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261124-referencia-rueda-de-consejo-ministros.aspx)
-
-The guarantees, available until 2029, are part of a Royal Decree-law on transport for 2027.
-
-- Instrument: Royal Decree-law on transport for 2027, 24 November 2026
-- Amount: State guarantees of up to €1 billion
-- Available until: 2029
-- Purpose: Building, buying or converting ships and decarbonising the merchant fleet
-
-Spain's Government has approved state guarantees of up to €1 billion, available until 2029, to finance building, buying or converting ships and to decarbonise the merchant fleet. The measure is part of a Royal Decree-law on transport for 2027.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: state guarantees make it easier for shipowners to raise financing for fleet renewal and low-emission vessels, which can be combined with EU funding for clean maritime technologies.
 
 ---

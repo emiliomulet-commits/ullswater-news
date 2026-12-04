@@ -1,0 +1,41 @@
+{
+  "slug": "eu-fusion-strategy-public-private-partnership-77-million",
+  "date": "2026-12-02",
+  "category": "climate-energy",
+  "title": "First EU fusion strategy: €77m partnership and two pilot facilities",
+  "dek": "The Commission sets a roadmap to commercial fusion, with a Euratom-backed public-private partnership preparing industry-led calls from early 2027.",
+  "key_facts": [
+    ["Policy", "First-ever EU strategy for fusion energy"],
+    ["Fusion Public-Private Partnership", "Co-funded with €77 million from Euratom, matched by industry"],
+    ["Next partnership call", "Early 2027, for industry-led consortia"],
+    ["Enabling framework", "Roadmap to commercialisation with a comprehensive framework by 2034"],
+    ["Pilot facilities", "Two testing and validation facilities (magnetic and inertial confinement), aimed to be operational by the early 2030s"]
+  ],
+  "body": [
+    "On 2 December 2026 the European Commission presented the first EU strategy to accelerate fusion energy and prepare the construction of the first fusion power plants in the Union. The strategy stays neutral between technological approaches and sets a roadmap towards commercialisation, with a comprehensive enabling framework by 2034.",
+    "It calls for two new testing and validation pilot facilities, one for magnetic and one for inertial confinement fusion, to reduce the risk of first-of-a-kind power plants. Interested Member States would finance, build and run them together with industry, while the Commission will organise a transparent site-selection process and support their conceptual and engineering designs, with the aim of having them operational by the early 2030s.",
+    "To build an industrial ecosystem, the Commission has launched a Fusion Public-Private Partnership co-funded with €77 million from the Euratom programme and matched by industry, focused on critical enabling technologies. The co-programmed partnership will prepare new major calls for industry-led consortia, the next one in early 2027. A joint Fusion Strategy Implementation Task Force with Member States will be set up in 2027, and cooperation on ITER continues through Fusion for Energy."
+  ],
+  "why": "Ullswater Investments analysis: the strategy shifts fusion from a purely scientific programme towards an industrial supply chain, and the partnership calls are explicitly designed for industry-led consortia. Engineering firms, component and materials suppliers, and companies with expertise in magnets, lasers, robotics or remote handling should start mapping their technologies against the fusion research agenda and building consortia now, ahead of the early 2027 call. Regions and companies interested in the pilot facilities should follow the site-selection process closely.",
+  "tags": ["Fusion energy", "Euratom", "Public-private partnership", "ITER", "Energy research"],
+  "source_name": "European Commission – Press corner",
+  "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
+  "es": {
+    "title": "Primera estrategia de fusión de la UE: asociación de 77 millones y dos instalaciones piloto",
+    "dek": "La Comisión fija una hoja de ruta hacia la fusión comercial, con una asociación público-privada respaldada por Euratom que preparará convocatorias lideradas por la industria desde principios de 2027.",
+    "key_facts": [
+      ["Política", "Primera estrategia de la UE sobre energía de fusión"],
+      ["Asociación Público-Privada de Fusión", "Cofinanciada con 77 millones de euros de Euratom, igualados por la industria"],
+      ["Próxima convocatoria de la asociación", "Principios de 2027, para consorcios liderados por la industria"],
+      ["Marco habilitador", "Hoja de ruta hacia la comercialización con un marco completo en 2034"],
+      ["Instalaciones piloto", "Dos instalaciones de ensayo y validación (confinamiento magnético e inercial), con el objetivo de estar operativas a principios de la década de 2030"]
+    ],
+    "body": [
+      "El 2 de diciembre de 2026 la Comisión Europea presentó la primera estrategia de la UE para acelerar la energía de fusión y preparar la construcción de las primeras centrales de fusión en la Unión. La estrategia es neutral respecto a los enfoques tecnológicos y fija una hoja de ruta hacia la comercialización, con un marco habilitador completo en 2034.",
+      "Prevé dos nuevas instalaciones piloto de ensayo y validación, una para fusión por confinamiento magnético y otra por confinamiento inercial, para reducir el riesgo de las primeras centrales de su clase. Los Estados miembros interesados las financiarían, construirían y explotarían junto con la industria, mientras que la Comisión organizará un proceso transparente de selección de emplazamientos y apoyará sus diseños conceptuales y de ingeniería, con el objetivo de que estén operativas a principios de la década de 2030.",
+      "Para crear un ecosistema industrial, la Comisión ha lanzado una Asociación Público-Privada de Fusión cofinanciada con 77 millones de euros del programa Euratom e igualada por la industria, centrada en tecnologías habilitadoras críticas. La asociación coprogramada preparará nuevas grandes convocatorias para consorcios liderados por la industria, la próxima a principios de 2027. En 2027 se creará un grupo de trabajo conjunto con los Estados miembros para aplicar la estrategia, y continúa la cooperación en ITER a través de Fusion for Energy."
+    ],
+    "why": "Análisis de Ullswater Investments: la estrategia lleva la fusión de un programa puramente científico hacia una cadena de suministro industrial, y las convocatorias de la asociación están pensadas expresamente para consorcios liderados por la industria. Las ingenierías, los proveedores de componentes y materiales y las empresas con experiencia en imanes, láseres, robótica o manipulación remota deberían empezar ya a situar sus tecnologías frente a la agenda de investigación en fusión y a formar consorcios, antes de la convocatoria de principios de 2027. Las regiones y empresas interesadas en las instalaciones piloto deben seguir de cerca el proceso de selección de emplazamientos.",
+    "tags": ["Energía de fusión", "Euratom", "Asociación público-privada", "ITER", "Investigación energética"]
+  }
+}
