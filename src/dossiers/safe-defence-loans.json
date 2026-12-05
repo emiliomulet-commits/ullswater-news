@@ -56,6 +56,14 @@
       "source": "European Commission"
     },
     {
+      "sort": "2026-10-10",
+      "when": "10 Oct 2026",
+      "status": "done",
+      "text": "Spain signs its €1 billion SAFE loan agreement, announced by Commissioner Kubilius (press report).",
+      "url": "https://www.democrata.es/internacional/la-ue-otorga-a-espana-un-prestamo-de-1-000-millones-para-reforzar-sus-capacidades-de-defensa/",
+      "source": "Demócrata"
+    },
+    {
       "sort": "2026-10-28",
       "when": "28 Oct 2026",
       "status": "done",
@@ -78,6 +86,14 @@
       "text": "Nine Member States request more than €12.1 billion in the second call.",
       "url": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
       "source": "European Commission"
+    },
+    {
+      "sort": "2026-12-04",
+      "when": "4 Dec 2026",
+      "status": "done",
+      "text": "Ireland approves a €600 million SAFE expression of interest, RTÉ reports.",
+      "url": "https://www.rte.ie/news/2026/1204/1601735-defence-spending-loan/",
+      "source": "RTÉ News"
     },
     {
       "sort": "2026-12-16",
@@ -110,9 +126,11 @@
       "La Decisión de Ejecución (UE) 2026/370 del Consejo pone a disposición de España un préstamo de hasta 1.000 millones de euros.",
       "El Consejo completa la aprobación de la financiación SAFE de 18 Estados miembros (aprobaciones desde el 11 de febrero).",
       "Polonia recibe el primer pago SAFE: 6.600 millones de euros, el 15% de su asignación de 43.700 millones.",
+      "España firma su acuerdo de préstamo SAFE de 1.000 millones, anunciado por el comisario Kubilius (información de prensa).",
       "La Comisión propone un préstamo de hasta 5.400 millones de euros a Hungría tras su solicitud revisada a la baja.",
       "Se abre la segunda convocatoria SAFE: 21.300 millones de euros para todos los Estados miembros.",
       "Nueve Estados miembros solicitan más de 12.100 millones de euros en la segunda convocatoria.",
+      "Irlanda aprueba una manifestación de interés SAFE de 600 millones, según RTÉ.",
       "La Comisión anunciará las asignaciones provisionales de la segunda convocatoria (en dos semanas desde el 2 de diciembre).",
       "El mandato de la Comisión para endeudarse para SAFE llega hasta finales de 2030."
     ],
@@ -123,9 +141,11 @@
       "11 feb 2026",
       "10 abr 2026",
       "29 may 2026",
+      "10 oct 2026",
       "28 oct 2026",
       "29 oct 2026",
       "2 dic 2026",
+      "4 dic 2026",
       "Mediados de dic 2026",
       "Finales de 2030"
     ]

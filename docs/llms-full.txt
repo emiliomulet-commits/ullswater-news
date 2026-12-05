@@ -21,6 +21,27 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## Ireland to seek a €600m SAFE defence loan, RTÉ reports
+URL: https://news.ullswaterinvestments.com/2026/12/ireland-600-million-safe-loan-application/
+Date: 2026-12-04 · Category: EIC, Defence & Equity · Source: RTÉ News (press report) (https://www.rte.ie/news/2026/1204/1601735-defence-spending-loan/)
+
+According to RTÉ, the Irish Government approved a non-binding expression of interest for €600 million in SAFE loans for maritime and critical infrastructure.
+
+- Instrument: Security Action for Europe (SAFE)
+- Amount: €600 million (expression of interest)
+- Use: Maritime and critical infrastructure, likely through joint procurement
+- Status: Non-binding; to be assessed by the European Commission
+- Source: Press report (RTÉ), not an official announcement
+- Context: Ireland had not applied in the first round
+
+The Irish Government has approved an application for a €600 million loan under SAFE, the EU's defence loan instrument, according to a report by RTÉ's Europe Editor on 4 December. The request was brought jointly by the Defence Minister and the Tánaiste, and Dublin was due to send a non-binding expression of interest to the European Commission the same evening. The Commission will assess it before any loan is granted.
+RTÉ reports that the money would go to maritime and critical infrastructure, probably through joint procurement with one or more Member States. Ireland had joined SAFE's joint procurement options in June 2025 but did not apply for a loan in the first round, as the Department of Finance argued the State can borrow cheaply on the markets. The Government now sees the long maturity and ten-year grace period on principal as attractive, according to the report.
+This is a press report and the figure has not yet been confirmed by the Irish Government or the European Commission. We will update the article when an official source is available.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: if confirmed, Ireland would be one of the few newcomers in the second SAFE round, and its focus on maritime surveillance and the protection of critical infrastructure such as subsea cables opens a niche beyond classic weapons systems. Suppliers of sensors, monitoring and data platforms should watch which partner country Ireland chooses for joint procurement.
+
+---
+
 ## Valencia wins €1m European Capital of Innovation 2027, Madrid second
 URL: https://news.ullswaterinvestments.com/2026/12/valencia-regensburg-european-capital-innovation-awards-2027/
 Date: 2026-12-03 · Category: Spain · Source: European Commission – Press corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2679)
@@ -977,25 +998,5 @@ Several topics focus on digital health. One supports a European Health Data Spac
 The remaining calls address health inequalities in people with intellectual and developmental disabilities with a focus on cardiovascular health, an EU flagship programme on cardiovascular diseases, the broader effects of social media on the mental health of children and young people, the dissemination of the 5th edition of the European Code Against Cancer, the inter-specialty cancer training programme and support for organising conferences. HaDEA will hold a dedicated information session on 9 December.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: EU4Health funds national authorities, health organisations and other bodies, so hospitals, health data holders, research centres and health technology companies working with public partners should check eligibility for each topic early. The AI and EHDS topics are a natural fit for consortia already preparing for the secondary use of health data, and the info session is the best moment to clarify scope and partnership requirements before the February deadline.
-
----
-
-## EIC STEP Scale Up picks seven firms for up to €113 million in equity
-URL: https://news.ullswaterinvestments.com/2026/11/eic-step-scale-up-seven-companies-113-million/
-Date: 2026-11-26 · Category: EIC, Defence & Equity · Source: European Innovation Council (https://eic.ec.europa.eu/news/eic-step-scale-new-companies-selected-investment-support-2026-11-26_en)
-
-Seven deep tech scale-ups in quantum, aviation, space, energy and health were selected for EIC Fund investments of €10–30 million each, subject to due diligence.
-
-- Selected: 7 companies from France, Ireland and the Netherlands
-- Equity: Up to €113 million in total, €10–30 million per company
-- Competition: 24 proposals, 19 interviewed
-- STEP Seal: The 7 selected plus 4 more excellent companies
-- Budget: €300 million in 2026, €290 million for 2027, plus €100 million STEP Scaleup Defence
-
-The European Innovation Council announced on 26 November 2026 that seven companies have been selected under the EIC STEP Scale Up scheme and could receive up to €113 million in equity, between €10 million and €30 million each. They will now go to the EIC Fund for investment decisions, subject to due diligence. In this round 24 companies submitted proposals and 19 were interviewed by independent high-level experts.
-The selected companies are Ascendance Flight Technologies (France, hybrid-electric aviation), Equal 1 (Ireland, rack-based quantum computing), Exotrail (France, electric propulsion and orbital mobility for satellites), Priothera (Ireland, treatments for haematological malignancies), Qblox (the Netherlands, control stacks for quantum computers), Beyond Aerospace (France, a hydrogen-powered electric business aircraft) and Thorizon Holding (the Netherlands, modular reactors). Together with four further companies judged excellent but not funded because of the limited STEP budget, they will receive the STEP Seal, which helps them access other funding and EIC Business Acceleration Services.
-STEP Scale Up aims to leverage private co-investment to reach financing rounds of €50 million to €150 million or more, in digital, clean and resource-efficient, and biotechnologies. The call has €300 million for 2026 and a further €290 million allocated for 2027, with another €100 million available through the STEP Scaleup Defence call. It remains open on a continuous basis, and the new EIC STEP call under the 2027 Work Programme opened on 18 November 2026 with batching dates on 28 January, 29 April, 6 September and 24 November 2027.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: STEP Scale Up is designed for companies that are already raising large rounds, so applicants need committed or advanced talks with private co-investors, not just strong technology. The fact that excellent companies were left out for budget reasons shows how competitive the scheme is; for them, the STEP Seal is a practical tool to approach national promotional banks and other investors. Scale-ups planning to apply in 2027 should align their fundraising timeline with one of the batching dates.
 
 ---

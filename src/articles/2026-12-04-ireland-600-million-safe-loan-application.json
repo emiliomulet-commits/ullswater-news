@@ -1,0 +1,92 @@
+{
+  "slug": "ireland-600-million-safe-loan-application",
+  "date": "2026-12-04",
+  "category": "eic-defence",
+  "dossier": "safe-defence-loans",
+  "title": "Ireland to seek a €600m SAFE defence loan, RTÉ reports",
+  "dek": "According to RTÉ, the Irish Government approved a non-binding expression of interest for €600 million in SAFE loans for maritime and critical infrastructure.",
+  "key_facts": [
+    [
+      "Instrument",
+      "Security Action for Europe (SAFE)"
+    ],
+    [
+      "Amount",
+      "€600 million (expression of interest)"
+    ],
+    [
+      "Use",
+      "Maritime and critical infrastructure, likely through joint procurement"
+    ],
+    [
+      "Status",
+      "Non-binding; to be assessed by the European Commission"
+    ],
+    [
+      "Source",
+      "Press report (RTÉ), not an official announcement"
+    ],
+    [
+      "Context",
+      "Ireland had not applied in the first round"
+    ]
+  ],
+  "body": [
+    "The Irish Government has approved an application for a €600 million loan under SAFE, the EU's defence loan instrument, according to a report by RTÉ's Europe Editor on 4 December. The request was brought jointly by the Defence Minister and the Tánaiste, and Dublin was due to send a non-binding expression of interest to the European Commission the same evening. The Commission will assess it before any loan is granted.",
+    "RTÉ reports that the money would go to maritime and critical infrastructure, probably through joint procurement with one or more Member States. Ireland had joined SAFE's joint procurement options in June 2025 but did not apply for a loan in the first round, as the Department of Finance argued the State can borrow cheaply on the markets. The Government now sees the long maturity and ten-year grace period on principal as attractive, according to the report.",
+    "This is a press report and the figure has not yet been confirmed by the Irish Government or the European Commission. We will update the article when an official source is available."
+  ],
+  "why": "Ullswater Investments analysis: if confirmed, Ireland would be one of the few newcomers in the second SAFE round, and its focus on maritime surveillance and the protection of critical infrastructure such as subsea cables opens a niche beyond classic weapons systems. Suppliers of sensors, monitoring and data platforms should watch which partner country Ireland chooses for joint procurement.",
+  "tags": [
+    "SAFE",
+    "Defence",
+    "Ireland",
+    "Critical infrastructure",
+    "Maritime"
+  ],
+  "source_name": "RTÉ News (press report)",
+  "source_url": "https://www.rte.ie/news/2026/1204/1601735-defence-spending-loan/",
+  "es": {
+    "title": "Irlanda pedirá un préstamo SAFE de defensa de 600 millones, según RTÉ",
+    "dek": "Según RTÉ, el Gobierno irlandés aprobó una manifestación de interés no vinculante por 600 millones de euros en préstamos SAFE para infraestructura marítima y crítica.",
+    "key_facts": [
+      [
+        "Instrumento",
+        "Security Action for Europe (SAFE)"
+      ],
+      [
+        "Importe",
+        "600 millones de euros (manifestación de interés)"
+      ],
+      [
+        "Destino",
+        "Infraestructura marítima y crítica, probablemente mediante adquisición conjunta"
+      ],
+      [
+        "Estado",
+        "No vinculante; pendiente de evaluación por la Comisión Europea"
+      ],
+      [
+        "Fuente",
+        "Información de prensa (RTÉ), no anuncio oficial"
+      ],
+      [
+        "Contexto",
+        "Irlanda no se presentó a la primera ronda"
+      ]
+    ],
+    "body": [
+      "El Gobierno irlandés ha aprobado una solicitud de préstamo de 600 millones de euros en el marco de SAFE, el instrumento de préstamos de defensa de la UE, según informó el 4 de diciembre el editor de Europa de RTÉ. La solicitud la presentaron conjuntamente la ministra de Defensa y el Tánaiste, y Dublín iba a enviar esa misma tarde a la Comisión Europea una manifestación de interés no vinculante. La Comisión la evaluará antes de conceder ningún préstamo.",
+      "Según RTÉ, el dinero se destinaría a infraestructura marítima y crítica, probablemente mediante una adquisición conjunta con uno o varios Estados miembros. Irlanda se había sumado en junio de 2025 a las opciones de adquisición conjunta de SAFE, pero no pidió préstamo en la primera ronda porque el Departamento de Finanzas sostenía que el Estado puede financiarse barato en los mercados. Según la información, el Gobierno considera ahora atractivos el largo plazo y los diez años de carencia del principal.",
+      "Se trata de una información de prensa y la cifra aún no ha sido confirmada por el Gobierno irlandés ni por la Comisión Europea. Actualizaremos la noticia cuando haya una fuente oficial."
+    ],
+    "why": "Análisis de Ullswater Investments: si se confirma, Irlanda sería uno de los pocos nuevos participantes en la segunda ronda de SAFE, y su enfoque en la vigilancia marítima y la protección de infraestructuras críticas como los cables submarinos abre un nicho más allá de los sistemas de armas clásicos. Los proveedores de sensores, monitorización y plataformas de datos deberían seguir qué país socio elige Irlanda para la adquisición conjunta.",
+    "tags": [
+      "SAFE",
+      "Defensa",
+      "Irlanda",
+      "Infraestructuras críticas",
+      "Marítimo"
+    ]
+  }
+}
