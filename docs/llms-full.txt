@@ -1,5 +1,26 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## SAFE explained: how the EU's €150bn defence loan instrument works
+URL: https://news.ullswaterinvestments.com/2026/12/safe-explained-150-billion-eu-defence-loans/
+Date: 2026-12-05 · Category: EIC, Defence & Equity · Source: Council of the EU – Security Action for Europe (SAFE) (https://www.consilium.europa.eu/en/policies/safe/)
+
+Loans to Member States for joint defence procurement, a 65% European content rule and a door open to Ukraine and EEA/EFTA countries: the basics of SAFE.
+
+- Instrument: Security Action for Europe (SAFE), Regulation (EU) 2025/1106
+- Size: Up to €150 billion in loans
+- In force: Since 29 May 2025
+- Borrowers: EU Member States only; allocation is demand-driven
+- Content rule: No more than 35% of component costs from outside the EU, Ukraine and EEA/EFTA
+- First round: Council approved funding for 18 Member States, 11 February to 10 April 2026
+
+SAFE is an EU instrument that lends up to €150 billion to Member States so they can increase defence investment quickly, mainly through common procurement. The EU raises the money on the markets by issuing EU-Bonds, and passes it on as competitively priced, long-maturity loans that the beneficiary countries repay. Allocation is demand-driven. The regulation entered into force on 29 May 2025.
+In principle, a procurement must involve at least two participating countries to qualify, although SAFE allows procurements by a single Member State for a limited period. Eligible products range from ammunition, missiles and artillery systems to areas such as artificial intelligence and electronic warfare. Contracts must ensure that no more than 35% of component costs come from outside the EU, Ukraine or EEA/EFTA countries, and some categories carry stricter conditions on the ability to modify equipment without third-country restrictions.
+Only Member States can borrow, but Ukraine and EEA/EFTA countries can join common procurements on equal terms, and other non-EU countries can join once they have concluded a security and defence partnership with the EU. Between 11 February and 10 April 2026, the Council approved SAFE funding for 18 Member States.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: SAFE is not a grant programme and companies cannot apply to it directly. Its value for industry lies in the contracts that governments sign with the money and in the European-content rule, which favours suppliers based in the EU, Ukraine and EEA/EFTA countries. For Spanish SMEs and technology firms, the practical route is to qualify as suppliers or subcontractors of the primes bidding in these common procurements, and to combine that with grant instruments such as the European Defence Fund.
+
+---
+
 ## Valencia wins €1m European Capital of Innovation 2027, Madrid second
 URL: https://news.ullswaterinvestments.com/2026/12/valencia-regensburg-european-capital-innovation-awards-2027/
 Date: 2026-12-03 · Category: Spain · Source: European Commission – Press corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2679)
@@ -357,6 +378,27 @@ Asturias's innovation agency SEKUENS has opened a call to select the anchor busi
 SMEs, micro-enterprises and self-employed professionals can apply with innovative projects with a strong technological or industrial component, such as pre-industrial bioprocesses for precision fermentation, probiotics, functional ingredients, bioreactors or micro- and nano-encapsulation. The project must have an anchor effect that helps smaller companies invest in new capabilities. Applications are open until 18 December 2026.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Just Transition Fund projects in former mining areas combine facilities, regional aid and EU co-funding. Agri-food biotech start-ups looking for pilot-scale space in Spain should consider the call, and can later link it with CDTI and EU funding for scale-up.
+
+---
+
+## SAFE second call: nine Member States ask for over €12.1bn in defence loans
+URL: https://news.ullswaterinvestments.com/2026/12/safe-second-call-nine-member-states-12-1-billion/
+Date: 2026-12-02 · Category: EIC, Defence & Equity · Source: European Commission – DG Defence Industry and Space (https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en)
+
+Cyprus, Czechia, Denmark, Greece, Hungary, Lithuania, Romania, Slovakia and Slovenia want extra SAFE loans; a quarter is planned for defence cooperation with Ukraine.
+
+- Instrument: Security Action for Europe (SAFE), second call
+- Available: €21.3 billion in remaining loans
+- Requested: More than €12.1 billion by nine Member States
+- Countries: Cyprus, Czechia, Denmark, Greece, Hungary, Lithuania, Romania, Slovakia, Slovenia
+- Ukraine share: About a quarter, close to €3.2 billion
+- Next step: Tentative allocations announced within two weeks
+
+The European Commission has received expressions of interest from nine Member States for the loans still available under SAFE, the EU's long-maturity loan instrument for defence investment. Cyprus, Czechia, Denmark, Greece, Hungary, Lithuania, Romania, Slovakia and Slovenia are together asking for more than €12.1 billion in additional financial assistance, out of the €21.3 billion offered in the second call opened in October.
+According to the Commission, about 75% of the amount requested will go to strengthening the countries' own national capabilities. The remaining quarter, close to €3.2 billion, is planned for defence cooperation with Ukraine through collaboration, investments and donations. The Commission is also still assessing the validity of other plans it received.
+The Commission will now assess the investment plans in order of priority and decide on tentative allocations for the interested countries, which it says it will announce within two weeks. The money comes from Member States that asked for less than initially planned when they submitted their defence industry plans in the first round.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: SAFE lends to governments, not companies, but the money ends up in procurement contracts. With requests below the €21.3 billion available, the second round should be fully served, and the priorities set for it (air and missile defence, drones and counter-drone systems, ammunition) show where demand will grow. Suppliers in Spain and elsewhere should map which of these nine countries buy in their segment and team up with prime contractors already involved in joint procurements.
 
 ---
 
@@ -955,42 +997,5 @@ The selected companies are Ascendance Flight Technologies (France, hybrid-electr
 STEP Scale Up aims to leverage private co-investment to reach financing rounds of €50 million to €150 million or more, in digital, clean and resource-efficient, and biotechnologies. The call has €300 million for 2026 and a further €290 million allocated for 2027, with another €100 million available through the STEP Scaleup Defence call. It remains open on a continuous basis, and the new EIC STEP call under the 2027 Work Programme opened on 18 November 2026 with batching dates on 28 January, 29 April, 6 September and 24 November 2027.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: STEP Scale Up is designed for companies that are already raising large rounds, so applicants need committed or advanced talks with private co-investors, not just strong technology. The fact that excellent companies were left out for budget reasons shows how competitive the scheme is; for them, the STEP Seal is a practical tool to approach national promotional banks and other investors. Scale-ups planning to apply in 2027 should align their fundraising timeline with one of the batching dates.
-
----
-
-## €86 million for investment projects in Teruel through the 2026 FITE fund
-URL: https://news.ullswaterinvestments.com/2026/11/teruel-investment-fund-fite-2026-86-million/
-Date: 2026-11-25 · Category: Spain · Source: La Moncloa – Council of Ministers (https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261124-referencia-rueda-de-consejo-ministros.aspx)
-
-Spain approves a €43 million direct grant to Aragon for the Teruel Investment Fund; the regional government matches it.
-
-- Instrument: Royal Decree, Council of Ministers, 24 November 2026
-- State contribution: €43 million
-- Aragon contribution: €43 million (total €86 million)
-- Minimum project cost: €125,000
-- Eligible period: 1 January 2026 – 31 December 2029
-- Project selection: Government of Aragon, after a report from the Government Delegation
-
-The Spanish Government has approved a €43 million direct grant to Aragon for the 2026 Teruel Investment Fund (FITE). Aragon matches the State's contribution, bringing the fund to €86 million this year.
-The fund supports projects that generate economic activity in the province of Teruel. Projects must cost at least €125,000, and eligible actions can run from 1 January 2026 to 31 December 2029. The Government of Aragon selects the projects.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: FITE is one of Spain's main investment tools against depopulation. Companies planning industrial, agrifood or energy investments in Teruel should follow the regional selection process.
-
----
-
-## Spanish Chamber of Commerce gets €1 million to manage ERDF and ESF+ programmes
-URL: https://news.ullswaterinvestments.com/2026/11/spanish-chamber-commerce-erdf-esf-intermediate-body-grant/
-Date: 2026-11-25 · Category: Spain · Source: La Moncloa – Council of Ministers (https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261124-referencia-rueda-de-consejo-ministros.aspx)
-
-The direct grant covers the chamber's 2026 costs as an Intermediate Body of EU cohesion funds.
-
-- Instrument: Royal Decree for a direct grant, 24 November 2026
-- Amount: €1 million
-- Budget: Ministry of Economy, Trade and Business
-- Covers: 2026 staff and material costs as an Intermediate Body for ERDF and ESF+
-
-Spain's Government has renewed a €1 million direct grant to the Spanish Chamber of Commerce. The grant covers its 2026 staff and material costs as an Intermediate Body of the European Regional Development Fund and the European Social Fund Plus.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: through the chamber network, these EU funds reach SMEs via programmes for digitalisation, internationalisation and employment, so keeping the Intermediate Body running keeps those programmes going.
 
 ---
