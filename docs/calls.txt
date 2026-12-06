@@ -1,5 +1,5 @@
 # Open and forthcoming EU funding calls · EU Funding News · Ullswater Investments
-# Checked 2026-12-05 from the EU Funding & Tenders Portal. Columns: identifier | title | status | opens | deadline | budget | page
+# Checked 2026-12-06 from the EU Funding & Tenders Portal. Columns: identifier | title | status | opens | deadline | budget | page
 
 DIGITAL-JU-CHIPS-2026-SG-JAPAN | International collaboration EU and Japan on semiconductors | Open | 2026-07-07 | 2026-12-08 | ≈ €3M–€5M / project | https://calls.ullswaterinvestments.com/call/digital-ju-chips-2026-sg-japan/
 EUBA-EFSA-2026-PLANTS-02 | Database on alternatives to pesticides (emergency authorisations) | Open | 2026-10-06 | 2026-12-09 | €500k (topic total) | https://calls.ullswaterinvestments.com/call/euba-efsa-2026-plants-02/
