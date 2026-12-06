@@ -233,6 +233,25 @@ def _ulang():
 ULANG = _ulang()
 
 
+def _cut(text, limit):
+    """Cut on a word boundary and add an ellipsis (what Google would show anyway)."""
+    if len(text) <= limit:
+        return text
+    return text[:limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:·|–-") + "…"
+
+
+def seo_title(title, limit=65):
+    """Audit item 71 on news: the <title> fits in 65 characters. The brand goes first, then the site name; the
+    headline (h1) and og:title stay complete."""
+    t = title
+    while len(t) > limit and (" | " in t or " · " in t):
+        cut = max(t.rfind(" | "), t.rfind(" · "))
+        if cut < 40 and " | " not in t[cut:cut + 3]:
+            break
+        t = t[:cut]
+    return _cut(t, limit)
+
+
 def page(title, desc, path, body, ld=None, og_type="website", extra_head="", cur=None, noindex=False, bilingual=True):
     """path is the English path; the Spanish page lives at /es + path."""
     canon = SITE["url"] + P(path)
@@ -250,8 +269,8 @@ def page(title, desc, path, body, ld=None, og_type="website", extra_head="", cur
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{E(title)}</title>
-<meta name="description" content="{E(desc)}">
+<title>{E(seo_title(title))}</title>
+<meta name="description" content="{E(_cut(desc, 160))}">
 <link rel="canonical" href="{canon}">{alt}{ULANG}
 <meta name="robots" content="{'noindex, follow' if noindex else 'index, follow, max-snippet:-1, max-image-preview:large'}">
 <meta property="og:site_name" content="{E(S('name'))}">
