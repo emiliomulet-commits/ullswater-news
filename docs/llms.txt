@@ -41,6 +41,7 @@ Key facts:
 
 ## Latest articles
 
+- [Cluster 5 info day replays online: 2027 climate, energy and mobility topics](https://news.ullswaterinvestments.com/2026/12/horizon-europe-cluster-5-info-day-recordings-2027-topics/) (2026-12-07): Recordings of the 19 November Horizon Europe Cluster 5 info day are available, covering the 2027 call topics, with an estimated budget of €873 million.
 - [SAFE explained: how the EU's €150bn defence loan instrument works](https://news.ullswaterinvestments.com/2026/12/safe-explained-150-billion-eu-defence-loans/) (2026-12-05): Loans to Member States for joint defence procurement, a 65% European content rule and a door open to Ukraine and EEA/EFTA countries: the basics of SAFE.
 - [Ireland to seek a €600m SAFE defence loan, RTÉ reports](https://news.ullswaterinvestments.com/2026/12/ireland-600-million-safe-loan-application/) (2026-12-04): According to RTÉ, the Irish Government approved a non-binding expression of interest for €600 million in SAFE loans for maritime and critical infrastructure.
 - [Valencia wins €1m European Capital of Innovation 2027, Madrid second](https://news.ullswaterinvestments.com/2026/12/valencia-regensburg-european-capital-innovation-awards-2027/) (2026-12-03): Valencia and Regensburg take the 2027 iCapital awards, the Horizon Europe-funded EIC prize for innovative cities; Madrid is runner-up.
@@ -90,7 +91,6 @@ Key facts:
 - [Spain sets rules for Red.es quantum technology grants](https://news.ullswaterinvestments.com/2026/11/spain-quantum-technologies-aid-red-es-regulatory-bases/) (2026-11-28): A new ministerial order lays down the bases for Red.es grants backing quantum use cases, quantum labs and clean rooms, and test beds, co-financed through ERDF 2021-2027.
 - [Next EU budget: leaders progress on own resources, no deal yet](https://news.ullswaterinvestments.com/2026/11/special-european-council-mff-progress-no-deal-yet/) (2026-11-27): After the special European Council on the next MFF, von der Leyen said the latest negotiating box advances new own resources but much work remains to reach an agreement.
 - [EDF BATTLEVERSE cascade call draws 427 bids, Spain leads](https://news.ullswaterinvestments.com/2026/11/edf-battleverse-cascade-call-427-proposals-spain-leads/) (2026-11-27): The first open call of the EDF-funded BATTLEVERSE project received 427 proposals from 28 countries, with Spain submitting the most; evaluation is now under way.
-- [EU4Health 2026: 11 calls open, with AI and health data topics](https://news.ullswaterinvestments.com/2026/11/eu4health-2026-calls-11-topics-ai-health-data/) (2026-11-26): HaDEA has published the calls under the EU4Health 2026 work programme: 11 topics, from cardiovascular health to AI in primary care, open until 24 February 2027.
 
 ## Optional
 

@@ -1,5 +1,26 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## Cluster 5 info day replays online: 2027 climate, energy and mobility topics
+URL: https://news.ullswaterinvestments.com/2026/12/horizon-europe-cluster-5-info-day-recordings-2027-topics/
+Date: 2026-12-07 · Category: Climate & Energy · Source: European Commission – Research and Innovation community platform (CINEA) (https://research-innovation-community.ec.europa.eu/events/1BlOchF5f8ViHvC1DosGqo/overview)
+
+Recordings of the 19 November Horizon Europe Cluster 5 info day are available, covering the 2027 call topics, with an estimated budget of €873 million.
+
+- Event: Horizon Europe info day – Cluster 5: Climate, Energy and Mobility
+- Date: 19 November 2026 (hybrid: Charlemagne building, Brussels, and online)
+- Scope: 2027 call topics of the Work Programme 2026-2027
+- Estimated budget: €873 million
+- Organiser: CINEA, with a GREENET (Cluster 5 NCP network) brokerage event
+- Recordings: Session-by-session replays on the event's Programme page
+
+The European Climate, Infrastructure and Environment Executive Agency (CINEA) has made the recordings of the Horizon Europe Cluster 5 info day available online. The event, held on 19 November 2026 in Brussels and streamed on the Commission's research and innovation community platform, presented the 2027 call topics of the Work Programme 2026-2027, with an estimated budget of €873 million.
+Each session can be replayed separately from the Programme page. After an opening plenary on the policy context and guidance for preparing proposals, parallel sessions cover buildings and industry, the Clean Industrial Deal call, transport health, safety and multimodality, renewable energy, climate sciences, zero-emission road transport and connected and automated mobility, batteries, energy systems, grids and storage, carbon capture, utilisation and storage, aviation and zero-emission waterborne transport.
+The replays also include the pitching session of the brokerage event organised by GREENET, the network of Cluster 5 National Contact Points, where organisations presented project ideas to find partners. The event page also links to the Cluster 5 work programme, the Horizon Europe Programme Guide and material on lump sum funding.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: for anyone preparing a 2027 Cluster 5 proposal, the topic sessions are the closest thing to a briefing from the people who wrote the topics. It is worth watching the session for your area and the proposal-preparation guidance before drafting, and using the brokerage pitches to spot potential consortium partners early, since consortium building is usually the step that takes longest.
+
+---
+
 ## SAFE explained: how the EU's €150bn defence loan instrument works
 URL: https://news.ullswaterinvestments.com/2026/12/safe-explained-150-billion-eu-defence-loans/
 Date: 2026-12-05 · Category: EIC, Defence & Equity · Source: Council of the EU – Security Action for Europe (SAFE) (https://www.consilium.europa.eu/en/policies/safe/)
@@ -979,24 +1000,5 @@ Spain submitted the largest number of proposals (67), ahead of Germany (55) and 
 The call used financial support to third parties, known as cascade funding, which gives simpler access to EU defence funding while contributing directly to industry-led innovation. Evaluation will take place in the coming days, after which applicants will be told the results.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: cascade calls are one of the easiest entry points into EU defence funding for SMEs and start-ups that are not yet part of large EDF consortia. Spain's lead in applications shows strong national interest, but also means Spanish applicants face tough competition from each other. Companies working on AI, simulation or swarm technologies should watch for further open calls from EDF projects and use them to build a track record before bidding in main EDF calls.
-
----
-
-## EU4Health 2026: 11 calls open, with AI and health data topics
-URL: https://news.ullswaterinvestments.com/2026/11/eu4health-2026-calls-11-topics-ai-health-data/
-Date: 2026-11-26 · Category: Health & Health Data · Source: European Health and Digital Executive Agency (HaDEA) (https://hadea.ec.europa.eu/news/eu4health-2026-calls-proposals-2026-11-26_en)
-
-HaDEA has published the calls under the EU4Health 2026 work programme: 11 topics, from cardiovascular health to AI in primary care, open until 24 February 2027.
-
-- Programme: EU4Health – 2026 Work Programme
-- Topics: 11 calls, EU4H-2027-SANTE-01-PJ-01 to PJ-11
-- Deadline: 24 February 2027, 17:00 (Brussels time)
-- Info session: 9 December 2026
-
-The European Health and Digital Executive Agency (HaDEA) announced on 26 November 2026 that the Commission has published the calls for proposals under the EU4Health 2026 Work Programme. The eleven topics, coded EU4H-2027-SANTE-01-PJ-01 to PJ-11 all under DG SANTE, are listed on the EU Funding and Tenders Portal, and applications must be submitted by 24 February 2027 at 17:00 Brussels time.
-Several topics focus on digital health. One supports a European Health Data Space readiness package for the secondary use of health data, another uses artificial intelligence to help organisations comply with the EHDS, and others cover the local performance assessment of AI in healthcare, the use of emerging AI tools in primary care together with the workforce skills they require, and a multimodal AI ecosystem for the prevention and early detection of neurodegenerative diseases.
-The remaining calls address health inequalities in people with intellectual and developmental disabilities with a focus on cardiovascular health, an EU flagship programme on cardiovascular diseases, the broader effects of social media on the mental health of children and young people, the dissemination of the 5th edition of the European Code Against Cancer, the inter-specialty cancer training programme and support for organising conferences. HaDEA will hold a dedicated information session on 9 December.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: EU4Health funds national authorities, health organisations and other bodies, so hospitals, health data holders, research centres and health technology companies working with public partners should check eligibility for each topic early. The AI and EHDS topics are a natural fit for consortia already preparing for the secondary use of health data, and the info session is the best moment to clarify scope and partnership requirements before the February deadline.
 
 ---
