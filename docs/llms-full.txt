@@ -1,5 +1,27 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## Spain sets grant rules for Spanish Space Agency R&D calls
+URL: https://news.ullswaterinvestments.com/2026/12/spain-space-agency-rd-grant-rules-peicti/
+Date: 2026-12-07 · Category: Spain · Source: BOE – Order CNU/1345/2026 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25728)
+
+A new order sets the rules for State R&D Plan aid managed by the Spanish Space Agency: space R&D projects, industrial cooperation and PhD grants, with ERDF-backed advances.
+
+- Rules: Order CNU/1345/2026 of 27 November (BOE, 7 December 2026), in force the day after publication
+- Manager: Spanish Space Agency (Agencia Espacial Española), under the State Plan for Scientific, Technical and Innovation Research 2024-2027
+- Lines: Predoctoral training; space R&D projects for knowledge generation; bilateral and multilateral industrial R&D cooperation; collaborative industrial R&D projects
+- Beneficiaries: Universities, public research bodies, technology centres, non-profit R&D entities, companies with tax domicile in Spain and sectoral business associations
+- Funding: Grants or interest-free repayable advances (advances only for ERDF co-financed actions); ESF+ co-financing possible
+- Subcontracting: Up to 60% of the eligible budget
+
+Spain's Ministry of Science, Innovation and Universities has published in the Official State Gazette (BOE) of 7 December 2026 Order CNU/1345/2026, of 27 November, which sets the regulatory bases for the public aid that the Spanish Space Agency manages under the State Plan for Scientific, Technical and Innovation Research 2024-2027. A single order now covers all the Agency's actions under the plan, and the individual calls will set out the specific conditions of each type of aid.
+Four lines are covered: grants for predoctoral researcher training; space R&D projects aimed at generating knowledge; bilateral and multilateral industrial R&D cooperation projects, which fund Spanish participation in projects run under cooperation programmes or agreements with other countries or international organisations; and collaborative projects to boost industrial R&D in space, with effective collaboration between companies and relevant participation of research organisations.
+Aid can take the form of grants or repayable advances. Advances are limited to actions co-financed by the ERDF, bear no interest and are repaid by applying the corresponding ERDF aid; some actions may also be co-financed by the ESF+. Because space R&D often relies on test and qualification facilities, launch and operation services and other highly specialised services, subcontracting may reach 60% of the eligible budget, although the beneficiary must carry out the main activity itself.
+Aid may cover up to 100% of the costs of non-economic activities of research organisations; in other cases the maximum intensities follow Article 25 of the General Block Exemption Regulation, with the usual increases for SMEs, effective collaboration or wide dissemination where these apply. Calls may set their own ceilings per type of action or beneficiary.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this order does not open any call or set a budget, but it fixes the rules of the game for the Space Agency's future R&D calls, so companies and research groups in the space sector can start shaping projects now. The high subcontracting ceiling is a practical point for SMEs that need external test facilities or launch services. The cooperation line is also worth watching for Spanish organisations seeking national funding to join international space projects, and the collaborative line rewards consortia that pair industry with research organisations from the outset.
+
+---
+
 ## Cluster 5 info day replays online: 2027 climate, energy and mobility topics
 URL: https://news.ullswaterinvestments.com/2026/12/horizon-europe-cluster-5-info-day-recordings-2027-topics/
 Date: 2026-12-07 · Category: Climate & Energy · Source: European Commission – Research and Innovation community platform (CINEA) (https://research-innovation-community.ec.europa.eu/events/1BlOchF5f8ViHvC1DosGqo/overview)
@@ -60,6 +82,49 @@ RTÉ reports that the money would go to maritime and critical infrastructure, pr
 This is a press report and the figure has not yet been confirmed by the Irish Government or the European Commission. We will update the article when an official source is available.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: if confirmed, Ireland would be one of the few newcomers in the second SAFE round, and its focus on maritime surveillance and the protection of critical infrastructure such as subsea cables opens a niche beyond classic weapons systems. Suppliers of sensors, monitoring and data platforms should watch which partner country Ireland chooses for joint procurement.
+
+---
+
+## Innovation Fund opens €5.2bn IF26 calls, incl. new SME and maritime
+URL: https://news.ullswaterinvestments.com/2026/12/innovation-fund-if26-five-calls-5-2-billion/
+Date: 2026-12-04 · Category: Climate & Energy · Source: European Commission – Press release IP/26/2668 (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668)
+
+The Commission has opened five Innovation Fund calls funded by EU ETS revenues: €3.3bn for net-zero technologies, two auctions and new €200m SME and maritime calls.
+
+- Total budget: €5.2 billion from EU Emissions Trading System revenues, five calls
+- IF26 NZT: Net-Zero Technologies call: €3.3 billion
+- IF26 Heat auction: €1 billion (second industrial heat auction, Industrial Decarbonisation Bank)
+- IF26 Hydrogen auction: €500 million (fourth European Hydrogen Bank auction)
+- New calls: IF26 SME and IF26 Maritime: €200 million each
+- Auctions-as-a-service: Austria takes part again with up to €200 million for hydrogen projects
+
+On 4 December 2026 the European Commission opened five new Innovation Fund calls with a combined budget of €5.2 billion, financed by revenues from the EU Emissions Trading System. The largest is the 2026 Net-Zero Technologies call (IF26 NZT) with €3.3 billion, alongside renewed auctions for industrial process heat (€1 billion) and hydrogen (€500 million), and two first-time calls for SMEs and for the maritime sector with €200 million each.
+The NZT call keeps its broad scope, from renewable energy and energy storage to hydrogen production and carbon capture and storage, for projects of different sizes. A new element is the focus on critical raw materials: the call will back projects that help secure supply, and clean-tech manufacturing projects must source critical raw materials through domestic agreements with European producers or from reliable partner countries.
+The second industrial heat auction under the Industrial Decarbonisation Bank covers heat pumps, electric boilers, resistance and induction heating, direct renewable heat such as solar thermal or geothermal, and hybrid set-ups; the first auction led to 44 grant agreements with almost €272 million in support. The fourth European Hydrogen Bank auction again supports RFNBO and electrolytic low-carbon hydrogen. Through the auctions-as-a-service mechanism, available for both auctions, Member States can fund with national money competitive projects not selected by the Innovation Fund; Austria will allocate up to €200 million for hydrogen production projects.
+The new SME call offers a simplified, more accessible route for small-scale, SME-led projects in areas such as low-carbon technologies, carbon capture, utilisation and storage, clean-tech component manufacturing, hydrogen and aviation. The Maritime call targets energy efficiency, sustainable alternative fuels, electrification and zero-emission propulsion, and innovative maritime infrastructure. Projects that meet all evaluation criteria will receive the STEP Seal, including those not funded for lack of budget.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the two new calls change who the Innovation Fund is realistically open to. SMEs that found the large-scale NZT call out of reach now have a lighter route, and shipowners, ports and maritime technology suppliers have a dedicated pot instead of competing with heavy industry. For NZT applicants in clean-tech manufacturing, the critical raw materials sourcing condition needs to be built into supply contracts and the business plan early, not added at submission. Auction bidders should also check whether their country uses auctions-as-a-service, as it gives a second chance at national funding for projects that miss the EU cut.
+
+---
+
+## Digital Europe work programme adds counter-drone and open-source AI
+URL: https://news.ullswaterinvestments.com/2026/12/digital-europe-work-programme-third-amendment-counter-drone-open-source-ai/
+Date: 2026-12-04 · Category: Digital & AI · Source: European Commission – Shaping Europe's digital future (https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu)
+
+The Commission has amended the Digital Europe Work Programme 2025-2027, adding actions on cybersecurity, counter-drone capabilities, age verification and an open-source AI stack.
+
+- Programme: Digital Europe Programme (DIGITAL), Work Programme 2025-2027
+- Amended: 4 December 2026, Commission Implementing Decision C(2026) 8665
+- New actions: Cybersecurity, counter-drone capabilities, age verification to protect minors online
+- AI: Stronger support for trustworthy and sovereign AI, incl. a fully open-source European AI software stack
+- Digital identity: Further development of the European Digital Identity ecosystem
+- Earlier amendments: October 2025 and March 2026
+
+The European Commission amended the Work Programme 2025-2027 of the Digital Europe Programme (DIGITAL) on 4 December 2026, through Commission Implementing Decision C(2026) 8665, to bring it in line with changing EU digital priorities. The decision and its annex are available for download from the Commission's digital strategy website.
+The amendment adds new actions in three areas: cybersecurity, counter-drone capabilities, and age verification to better protect minors online. It also strengthens support for trustworthy and sovereign artificial intelligence, including work on a European, fully open-source AI software stack, and for the further development of the European Digital Identity ecosystem.
+This is the third change to the 2025-2027 work programme, after a first amendment adopted in October 2025 and a second in March 2026. The Commission's announcement does not give budget amounts for the new actions.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Digital Europe calls are written directly from the work programme, so an amendment is the earliest reliable signal of which topics will appear in the next calls. Counter-drone work in particular is a new entry point for dual-use technology companies into a civilian programme, and the open-source AI stack and age-verification actions point to opportunities for software firms and research organisations already active in these fields. Anyone planning a Digital Europe proposal should read the annex to the decision now and check how the new actions are to be implemented and when.
 
 ---
 
@@ -940,65 +1005,5 @@ The blueprint rests on three principles: AI should preserve human agency, delive
 Ten game-changing initiatives are proposed for the Commission and industry, each with a vision for 2030 and concrete steps within 12 months. They include raising Europe's compute capacity to 15% of global share, a stronger EU role in advanced semiconductors, AI for preventive healthcare and precision agriculture, and responsible defence systems. Four enablers are identified: simpler rules, more data sharing, certification of AI models and targeted financing. The Commission will review the recommendations, has opened a call for input and feedback, and will take stock of progress in March 2027.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the blueprint is not a funding call, but it signals where EU AI money is likely to concentrate in the coming work programmes. Companies and consortia working on AI in health, manufacturing, agri-food, robotics, transport or defence should align their project narratives with these sectors and with themes such as data sharing and model certification. The call for input is also a chance for industry to shape the initiatives before the March 2027 stocktake.
-
----
-
-## Spain sets rules for Red.es quantum technology grants
-URL: https://news.ullswaterinvestments.com/2026/11/spain-quantum-technologies-aid-red-es-regulatory-bases/
-Date: 2026-11-28 · Category: Spain · Source: Boletín Oficial del Estado (BOE) (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25080)
-
-A new ministerial order lays down the bases for Red.es grants backing quantum use cases, quantum labs and clean rooms, and test beds, co-financed through ERDF 2021-2027.
-
-- Instrument: Orden TDF/1278/2026 (regulatory bases)
-- Managed by: Red.es, certifiable under the ERDF 2021-2027 Multi-regional Programme
-- Eligible: Companies, universities, state technology centres, public research bodies and other public R&D centres
-- Format: Individual applications only, no consortia
-- Timing: Up to 3 months to apply after each call extract in the BOE; projects of up to 36 months
-
-Spain's Ministry for Digital Transformation and the Civil Service has published in the Official State Gazette (BOE) of 28 November 2026 the regulatory bases for grants to develop quantum technologies and the quantum ecosystem in Spain. The order, signed on 19 November, will be implemented by Red.es through competitive calls, and the agency may certify the spending under the ERDF 2021-2027 Multi-regional Programme for Spain. It enters into force the day after publication.
-Three types of project can be supported. The first covers experimental development projects implementing use cases in AI and quantum convergence, more accurate and efficient AI models, quantum and quantum-inspired algorithms, quantum metrology and sensing, post-quantum encryption for databases and key infrastructure, and cybersecurity. The second covers building or upgrading specialised laboratories for quantum sensing, metrology and communications and clean rooms for quantum components, reserved for public universities, public research bodies and other public R&D centres. The third covers test beds for quantum-based solutions.
-Companies, universities, state-level technology centres, public research bodies and other public R&D centres can apply, but only individually: proposals from consortia or other groupings will not be considered. Projects must be carried out in Spain and project data must be hosted in the EU. Aid intensities, minimum and maximum grant amounts and budgets will be set in each call within the limits of the EU General Block Exemption Regulation, and civil works, land and buildings will not be funded. Each call will allow at most three months to apply from the publication of its extract in the BOE, and projects may last up to 36 months.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: these bases do not open a call yet, but they tell quantum and AI companies what the Red.es calls will look like, so applicants can prepare now. Because consortia are excluded, partners who would normally apply together will need separate, self-standing projects. Companies must also show the incentive effect, which means not starting work before applying, and large firms will need a specific justification of it. Firms already involved in Horizon Europe or EuroHPC quantum activities should check how this national aid can be combined without exceeding state aid limits.
-
----
-
-## Next EU budget: leaders progress on own resources, no deal yet
-URL: https://news.ullswaterinvestments.com/2026/11/special-european-council-mff-progress-no-deal-yet/
-Date: 2026-11-27 · Category: EU Budget & Policy · Source: European Commission – Press Corner (https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2603)
-
-After the special European Council on the next MFF, von der Leyen said the latest negotiating box advances new own resources but much work remains to reach an agreement.
-
-- Meeting: Special European Council, November 2026
-- Topic: Next Multiannual Financial Framework (MFF)
-- Progress: New own resources; broad support for a digital services tax
-- Status: No agreement yet; "still a lot of work ahead"
-- Ukraine: Instrument for Coordinated Support to Ukraine: €45 billion in 2027
-
-EU leaders met at a special European Council in November 2026 to discuss the next Multiannual Financial Framework, the EU's long-term budget. In a statement with European Council President António Costa on 27 November 2026, Commission President Ursula von der Leyen said the discussions had been informative but that there is still a lot of work ahead before an agreement.
-She highlighted progress on new own resources as an achievement of the latest negotiating box, noting broad support for a digital services tax and good prospects for a solid package of new revenues. At the same time, she warned that the two previous negotiating boxes had already brought substantial cuts and called on leaders to stay true to the priorities they had agreed, while recognising the need for compromise.
-Von der Leyen stressed that an agreement is needed so that EU funding can flow from the first day of the next MFF. Leaders also discussed support for Ukraine, where the Commission's proposed Instrument for Coordinated Support to Ukraine would provide €45 billion in 2027 and is now in the Council's hands.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: until leaders agree the MFF, the final envelopes for the next EU research, innovation and competitiveness programmes remain open, and the Commission's warning about cuts suggests pressure on those amounts. A late deal can delay the first work programmes and calls of the new period. Companies and consortia should plan their near-term pipeline on current programmes and treat the size and timing of the first calls under the next MFF as uncertain.
-
----
-
-## EDF BATTLEVERSE cascade call draws 427 bids, Spain leads
-URL: https://news.ullswaterinvestments.com/2026/11/edf-battleverse-cascade-call-427-proposals-spain-leads/
-Date: 2026-11-27 · Category: EIC, Defence & Equity · Source: European Commission – DG Defence Industry and Space (https://defence-industry-space.ec.europa.eu/battleverses-first-open-cascade-call-attracts-over-400-proposals-across-europe-2026-11-27_en)
-
-The first open call of the EDF-funded BATTLEVERSE project received 427 proposals from 28 countries, with Spain submitting the most; evaluation is now under way.
-
-- Programme: European Defence Fund (EDF), cascade funding (FSTP)
-- Proposals: 427 from 28 countries
-- Closed: 16 November 2026
-- Top countries: Spain 67, Germany 55, Greece 50
-- Ukraine: 19 proposals
-
-The Commission's Directorate-General for Defence Industry and Space reported on 27 November 2026 that the first open cascade call run by BATTLEVERSE, a project funded by the European Defence Fund, closed on 16 November 2026 with 427 proposals from 28 countries. Applicants came from 26 EU Member States, Norway and Ukraine.
-Spain submitted the largest number of proposals (67), ahead of Germany (55) and Greece (50), while Ukrainian entities sent 19. BATTLEVERSE combines real and virtual battle environments for mission planning and execution, using digital twins, AI-driven scenarios and simulation. Its first call looked for solutions in AI-based decision support, multi-physics simulation and autonomous swarm operations.
-The call used financial support to third parties, known as cascade funding, which gives simpler access to EU defence funding while contributing directly to industry-led innovation. Evaluation will take place in the coming days, after which applicants will be told the results.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: cascade calls are one of the easiest entry points into EU defence funding for SMEs and start-ups that are not yet part of large EDF consortia. Spain's lead in applications shows strong national interest, but also means Spanish applicants face tough competition from each other. Companies working on AI, simulation or swarm technologies should watch for further open calls from EDF projects and use them to build a track record before bidding in main EDF calls.
 
 ---
