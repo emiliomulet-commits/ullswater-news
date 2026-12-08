@@ -64,6 +64,27 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## Ukraine Support Loan: €1.79bn for defence, about 70% for EU-made kit
+URL: https://news.ullswaterinvestments.com/2026/12/ukraine-support-loan-1-79-billion-defence-70-eu-made/
+Date: 2026-12-04 · Category: EIC, Defence & Equity · Source: European Commission – DG Defence Industry and Space (https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en)
+
+The Commission paid a ninth defence instalment of €1.79 billion to Ukraine for drones, ammunition and air defence, with about 70% going to contracts for EU-made products.
+
+- Payment: €1.79 billion, ninth disbursement under the defence leg of the €90 billion Ukraine Support Loan (4 December 2026)
+- Use: Drones, ammunition, and air and anti-missile defence, including SAMP/T NG and Piorun systems
+- EU industry share: Contracts and agreements for EU-manufactured products represent about 70% of the total disbursement
+- Defence leg to date: €19.9 billion disbursed
+- Still available in 2026: €13.9 billion, including around €12.2 billion under the Ukraine Support Loan (€8.4 billion for Ukraine's defence industrial capacity and €3.9 billion in budget support)
+- 2027: Commission proposals of 18 November 2026 would provide up to €45 billion in additional support
+
+The European Commission disbursed €1.79 billion to Ukraine on 4 December 2026 under the defence leg of the €90 billion Ukraine Support Loan, the ninth payment made under that strand. The money is earmarked for Ukraine's most pressing military needs: drones, ammunition, and air and anti-missile defence, including the SAMP/T NG and Piorun systems.
+European industry is a major recipient. According to the Commission, contracts and agreements for EU-manufactured products represent about 70% of the total disbursement, with procurement from both Ukrainian and European manufacturers. With this instalment, the defence leg has now paid out €19.9 billion.
+More money remains in the pipeline. For the rest of 2026, €13.9 billion in EU financial support is still available to Ukraine, including around €12.2 billion under the Ukraine Support Loan, split into €8.4 billion to support Ukraine's defence industrial capacity and €3.9 billion in budget support, plus almost €1.6 billion in budget support under the Ukraine Facility. Looking ahead, legislative proposals adopted by the Commission on 18 November 2026 would provide up to €45 billion in additional support to Ukraine in 2027.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is not a call for proposals, but it is one of the clearest signals of where European defence demand is heading. Because most of the money is flowing to contracts for EU-made equipment, suppliers in drones, munitions, air defence and their component and software supply chains should treat Ukraine-related procurement as a real market alongside SAFE and the European Defence Fund. Companies with dual-use technologies can use this demand to strengthen the market and impact sections of EDF, EIC or STEP-labelled applications, and to look for partners already delivering to these programmes.
+
+---
+
 ## Ireland to seek a €600m SAFE defence loan, RTÉ reports
 URL: https://news.ullswaterinvestments.com/2026/12/ireland-600-million-safe-loan-application/
 Date: 2026-12-04 · Category: EIC, Defence & Equity · Source: RTÉ News (press report) (https://www.rte.ie/news/2026/1204/1601735-defence-spending-loan/)
@@ -465,6 +486,27 @@ Spain's Ministry for the Ecological Transition has opened a public consultation 
 Beneficiaries must be public bodies or non-profit private entities. Each office must serve a municipality of at least 175,000 inhabitants; a district, association of municipalities, metropolitan area or island of at least 100,000; a province; or an autonomous community. National offices specialised in industry and in energy poverty are also eligible, with one beneficiary for each. Comments on the draft can be sent until 22 December 2026.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: these offices are the local entry point for citizens, SMEs and councils that want to set up energy communities, and they help them access EU and national funding. Local agencies and associations already active in community energy should check whether they meet the population thresholds.
+
+---
+
+## Spain's ATRAE 2026: €39.4m to bring 38 top researchers to Spain
+URL: https://news.ullswaterinvestments.com/2026/12/spain-atrae-2026-39-4-million-38-researchers/
+Date: 2026-12-02 · Category: Spain · Source: La Moncloa – Ministry of Science, Innovation and Universities (https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/ciencia-innovacion-universidades/Paginas/2026/021226-ciencia-investigadores-excelencia.aspx)
+
+The AEI's proposed resolution for ATRAE 2026 awards €39.4 million to hire 38 internationally recognised researchers, with up to €1.2 million each for those coming from the US.
+
+- Programme: ATRAE 2026 (State Research Agency, Ministry of Science, Innovation and Universities)
+- Stage: Proposed resolution published on 2 December 2026
+- Budget: €39.4 million for 38 researchers; up 1.3% on 2025 (€38.9 million) and 31.4% on 2024 (€30 million)
+- Per researcher: Up to €1 million, or up to €1.2 million for researchers coming from the United States
+- Hosts: Universities 36.8%, CSIC 23.7%, other R&D centres 39.5%
+- Applications: 219 evaluated
+
+Spain's Ministry of Science, Innovation and Universities, through the State Research Agency (AEI), published on 2 December 2026 the proposed resolution of the 2026 ATRAE programme, which helps Spanish centres recruit established research talent that has spent a significant period working abroad. The call allocates €39.4 million to hire 38 researchers of international standing, 1.3% more than in 2025 (€38.9 million) and 31.4% more than in 2024 (€30 million).
+Each researcher can receive up to €1 million, a ceiling that rises to €1.2 million for those coming from the United States. Of the beneficiaries, 57.9% are foreign nationals; by country of origin, the United States accounts for 28.9%, the United Kingdom for 26.3% and Germany for 18.4%. Physics is the field with the largest share of grants (18.4%), followed by biomedicine, biosciences and biotechnology (10.5%) and environmental sciences and technologies (7.9%).
+Universities host 36.8% of the grants, the CSIC 23.7% and other R&D centres 39.5%. By region, Catalonia leads with 29.5%, followed by the Community of Madrid (18.4%), Galicia (13.5%) and Andalusia (12.7%). The AEI evaluated 219 applications, 30.6% of them from women.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: ATRAE is aimed at research centres rather than companies, but it matters for anyone building Horizon Europe or ERC proposals from Spain. Senior researchers arriving with strong international networks often become the scientific anchor of new European consortia, so companies and technology centres should map who is joining which institution in their field and approach them early. For host institutions, a successful ATRAE hire is also a strong argument in the capacity and team sections of future EU applications.
 
 ---
 
@@ -965,45 +1007,5 @@ Spain's Council of Ministers approved on 1 December 2026 an agreement that raise
 The new call will be funded with annual instalments from 2027 to 2031 for a total of €156,814,440. The largest share falls in 2027, with €96,256,290, followed by €48,072,750 in 2028. Because the commitments from earlier calls also weigh on those years, the agreement lifts the 2027 commitment limit and authorises a 2031 instalment.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: early processing means the 2027 call can be prepared and published sooner, so hospitals, research institutes, universities and companies working with them should start planning proposals now. The multi-year profile shows that most funding is front-loaded into the first two years, which suits projects ready to start quickly. Teams also preparing EU health applications under Horizon Europe or EU4Health can use the national call to build preliminary results and partnerships.
-
----
-
-## Commission partly clears Spain's final €25.9bn recovery payment
-URL: https://news.ullswaterinvestments.com/2026/11/spain-final-recovery-payment-25-9-billion-partial-green-light/
-Date: 2026-11-30 · Category: Spain · Source: European Commission – Press corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2622)
-
-Brussels backs most of Spain's seventh and last NextGenerationEU payment request, flags seven unmet milestones and targets and confirms a €627 million cut.
-
-- Payment request: Seventh and final, €25.9 billion (gross) under the Recovery and Resilience Facility
-- Fulfilled: 93 of 97 milestones and 48 of 51 targets
-- Not fully met: 7 milestones and targets, including the Next Tech financial instrument
-- Confirmed reduction: €627 million (temporary employment reform in the civil service)
-- Next steps: EFC opinion within four weeks; Spain has two months to submit observations
-
-On 30 November 2026 the European Commission gave a partial green light to Spain's seventh and final payment request under the Recovery and Resilience Facility, worth €25.9 billion. Spain submitted the request on 30 September 2026. It rests on 148 milestones and targets, and the Commission found that 93 of the 97 milestones and 48 of the 51 targets have been satisfactorily fulfilled. The request covers reforms and investments in renewable energy, water efficiency, sustainable transport, semiconductor value chains, business competitiveness, social and affordable housing, the digital and energy transition of public administration, health, aerospace and social investment.
-Among the flagship measures are support for renewable hydrogen and industrial decarbonisation, the semiconductor and advanced technology ecosystem (R&D, clean-room infrastructure and dedicated financing facilities), new financing tools run by the national promotional bank ICO and the Regional Resilience Fund, and the National Health Data Space. Seven milestones and targets were judged not fully met. They concern green transition investments, social services, support for vulnerable groups, entrepreneurs and microenterprises, rare disease care and services for victims of sexual violence, a justice and anti-corruption reform, and the Next Tech financial instrument. Separately, the Commission definitively reduced Spain's allocation by €627 million, the amount suspended in July 2025 over the reversal of a milestone on temporary employment in the civil service.
-The preliminary assessment now goes to the Economic and Financial Committee, which has four weeks to give its opinion. Spain will have two months to present observations on the unmet milestones and targets; if the Commission maintains its view, it will proportionally reduce the €25.9 billion. Payment for the milestones and targets already cleared can follow the committee's positive opinion and a Commission payment decision. Spain's plan is backed by €80 billion in grants and €21 billion in loans, and the Facility closes at the end of 2026.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is the closing stage of Spain's recovery plan, so applicants should not expect new calls funded by the Facility; the remaining question is how much of the final tranche is paid. Companies that rely on instruments named in the assessment, such as ICO financing lines, the Regional Resilience Fund or Next Tech, should follow the final decision closely. For new R&D and innovation projects, the focus now shifts to national programmes, ERDF-funded regional calls and EU programmes such as Horizon Europe.
-
----
-
-## Industrial AI blueprint sets ten game changers for Europe
-URL: https://news.ullswaterinvestments.com/2026/11/industrial-ai-blueprint-snabe-ten-game-changers/
-Date: 2026-11-30 · Category: Digital & AI · Source: European Commission – Press corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617)
-
-Special Envoy Jim Hagemann Snabe hands von der Leyen a blueprint naming six priority sectors and ten initiatives to speed up industrial AI adoption in Europe.
-
-- Author: Jim Hagemann Snabe, Special Envoy for Industrial AI
-- Priority sectors: Health, transport, agri-food, defence and space, advanced manufacturing, robotics
-- Initiatives: 10 game changers, each with a 2030 vision and 12-month steps
-- Compute goal: Boost Europe's compute capacity to 15% of global share
-- Next step: Commission to take stock of progress in March 2027
-
-On 30 November 2026 Commission President Ursula von der Leyen received a blueprint on industrial artificial intelligence from Jim Hagemann Snabe, whom the Commission appointed Special Envoy for Industrial AI on 3 June 2026. The report was originally planned for March, but was brought forward as a blueprint with initial recommendations because of the speed of AI progress.
-The blueprint rests on three principles: AI should preserve human agency, deliver real value and shared prosperity, and serve people. It singles out six sectors where AI could be transformative for Europe (health, transport, agri-food, defence and space, advanced manufacturing and robotics) and reviews four layers of the industrial AI stack: AI models, governance, energy and compute, and semiconductors. It warns that Europe risks falling further behind without immediate action.
-Ten game-changing initiatives are proposed for the Commission and industry, each with a vision for 2030 and concrete steps within 12 months. They include raising Europe's compute capacity to 15% of global share, a stronger EU role in advanced semiconductors, AI for preventive healthcare and precision agriculture, and responsible defence systems. Four enablers are identified: simpler rules, more data sharing, certification of AI models and targeted financing. The Commission will review the recommendations, has opened a call for input and feedback, and will take stock of progress in March 2027.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the blueprint is not a funding call, but it signals where EU AI money is likely to concentrate in the coming work programmes. Companies and consortia working on AI in health, manufacturing, agri-food, robotics, transport or defence should align their project narratives with these sectors and with themes such as data sharing and model certification. The call for input is also a chance for industry to shape the initiatives before the March 2027 stocktake.
 
 ---
