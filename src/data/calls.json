@@ -789,7 +789,7 @@
    "first_seen": "2026-11-04",
    "keywords": [],
    "last_seen": "2026-12-08",
-   "listed": true,
+   "listed": false,
    "opens": "2026-07-07",
    "status": "open",
    "title": "International collaboration EU and Japan on semiconductors",
@@ -2074,7 +2074,7 @@
   "EUBA-EFSA-2026-PLANTS-02": {
    "budget": "€500k (topic total)",
    "code": "EUBA-EFSA-2026-PLANTS-02",
-   "deadline": "2026-12-09",
+   "deadline": "2026-12-22",
    "first_seen": "2026-11-04",
    "keywords": [],
    "last_seen": "2026-12-08",
@@ -7115,7 +7115,7 @@
    "last_seen": "2026-12-08",
    "listed": true,
    "opens": "2026-12-08",
-   "status": "forthcoming",
+   "status": "open",
    "title": "MSCA COFUND 2027",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-cofund-01-01"
   },
@@ -8260,5 +8260,5 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/socpl-2026-info-repr"
   }
  },
- "feed_updated": "2026-12-08T06:51:03.977Z"
+ "feed_updated": "2026-12-08T16:43:53.049Z"
 }

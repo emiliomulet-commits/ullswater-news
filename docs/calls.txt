@@ -1,12 +1,11 @@
 # Open and forthcoming EU funding calls · EU Funding News · Ullswater Investments
 # Checked 2026-12-08 from the EU Funding & Tenders Portal. Columns: identifier | title | status | opens | deadline | budget | page
 
-DIGITAL-JU-CHIPS-2026-SG-JAPAN | International collaboration EU and Japan on semiconductors | Open | 2026-07-07 | 2026-12-08 | ≈ €3M–€5M / project | https://calls.ullswaterinvestments.com/theme/digital-europe-defence/
-EUBA-EFSA-2026-PLANTS-02 | Database on alternatives to pesticides (emergency authorisations) | Open | 2026-10-06 | 2026-12-09 | €500k (topic total) | https://calls.ullswaterinvestments.com/call/euba-efsa-2026-plants-02/
 EUBA-EFSA-2026-BIOHAW-01 | Support to EFSA in the risk assessment of alternative methods for the use and disposal of animal by-products and derived products | Open | 2026-10-08 | 2026-12-10 | €300k (topic total) | https://calls.ullswaterinvestments.com/call/euba-efsa-2026-biohaw-01/
 EDF-EDIP-P-2026-FNLC-CSA-PREP | Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap | Open | 2026-10-15 | 2026-12-15 | - | https://calls.ullswaterinvestments.com/call/edf-edip-p-2026-fnlc-csa-prep/
 ISF-2026-TF2-AG-CYBER-DIGITAL | Digital Investigations | Open | 2026-09-15 | 2026-12-15 | €6.2M (topic total) | https://calls.ullswaterinvestments.com/call/isf-2026-tf2-ag-cyber-digital/
 ISF-2026-TF2-AG-CYBER-STANDARD | Standardisation | Open | 2026-09-15 | 2026-12-15 | €6.2M (topic total) | https://calls.ullswaterinvestments.com/call/isf-2026-tf2-ag-cyber-standard/
+EUBA-EFSA-2026-PLANTS-02 | Database on alternatives to pesticides (emergency authorisations) | Open | 2026-10-06 | 2026-12-22 | €500k (topic total) | https://calls.ullswaterinvestments.com/call/euba-efsa-2026-plants-02/
 HORIZON-EIE-2027-02-CONNECT-01 | European Startup and Scaleup Hubs pilot | Open | 2026-10-06 | 2027-01-05 | ≈ €20M / project | https://calls.ullswaterinvestments.com/call/horizon-eie-2027-02-connect-01/
 ED-2026-CZECHIA-FPA | Selection of partners to carry out EUROPE DIRECT activities in CZECHIA (2027-2030) | Open | 2026-11-10 | 2027-01-07 | €444k (topic total) | https://calls.ullswaterinvestments.com/call/ed-2026-czechia-fpa/
 PPPA-SPORT-2026-EMERGENCY-YOUTH | Sport Supports - emergency sport actions for youth | Open | 2026-11-10 | 2027-01-07 | ≈ €400k / project | https://calls.ullswaterinvestments.com/call/pppa-sport-2026-emergency-youth/
@@ -209,7 +208,7 @@ HORIZON-CL5-2027-02-D3-33 | Support to the SET Plan stakeholders’ groups in ge
 HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA | Design Ecosystem and Enabling Quantum Design Tools Innovation | Open | 2026-12-01 | 2027-03-31 | ≈ €1M–€20M / project | https://calls.ullswaterinvestments.com/call/horizon-ju-chips-2026-quantum-1-ria/
 HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA | Quantum Chips: Enabling Technologies | Open | 2026-12-01 | 2027-03-31 | ≈ €1M–€10M / project | https://calls.ullswaterinvestments.com/call/horizon-ju-chips-2026-quantum-2-ria/
 HORIZON-JU-EUROHPC-2026-AIFSW-15 | Development of the Artificial Intelligence Factories software stack | Open | 2026-12-02 | 2027-04-06 | ≈ €5M–€20M / project | https://calls.ullswaterinvestments.com/call/horizon-ju-eurohpc-2026-aifsw-15/
-HORIZON-MSCA-2027-COFUND-01-01 | MSCA COFUND 2027 | Forthcoming | 2026-12-08 | 2027-04-06 | €51.3M (topic total) | https://calls.ullswaterinvestments.com/call/horizon-msca-2027-cofund-01-01/
+HORIZON-MSCA-2027-COFUND-01-01 | MSCA COFUND 2027 | Open | 2026-12-08 | 2027-04-06 | €51.3M (topic total) | https://calls.ullswaterinvestments.com/call/horizon-msca-2027-cofund-01-01/
 HORIZON-MSCA-2027-COFUND-02-01 | MSCA Choose Europe for Science 2027 | Forthcoming | 2026-12-08 | 2027-04-06 | €51.3M (topic total) | https://calls.ullswaterinvestments.com/call/horizon-msca-2027-cofund-02-01/
 CREA-MEDIA-2027-FILMDIST | European Film Distribution | Open | 2026-12-03 | 2027-04-08 | €38M (topic total) | https://calls.ullswaterinvestments.com/call/crea-media-2027-filmdist/
 HORIZON-CL6-2027-01-CIRCBIO-01-two-stage | Deploying circular systemic solutions through living labs in cities and regions (Circular Cities and Regions Initiative topic) | Forthcoming | 2027-02-04 | 2027-04-08 | ≈ €5M / project | https://calls.ullswaterinvestments.com/call/horizon-cl6-2027-01-circbio-01-two-stage/
