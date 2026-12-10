@@ -1,7 +1,6 @@
 # Open and forthcoming EU funding calls · EU Funding News · Ullswater Investments
 # Checked 2026-12-10 from the EU Funding & Tenders Portal. Columns: identifier | title | status | opens | deadline | budget | page
 
-EUBA-EFSA-2026-BIOHAW-01 | Support to EFSA in the risk assessment of alternative methods for the use and disposal of animal by-products and derived products | Open | 2026-10-08 | 2026-12-10 | €300k (topic total) | https://calls.ullswaterinvestments.com/
 EDF-EDIP-P-2026-FNLC-CSA-PREP | Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap | Open | 2026-10-15 | 2026-12-15 | - | https://calls.ullswaterinvestments.com/call/edf-edip-p-2026-fnlc-csa-prep/
 ISF-2026-TF2-AG-CYBER-DIGITAL | Digital Investigations | Open | 2026-09-15 | 2026-12-15 | €6.2M (topic total) | https://calls.ullswaterinvestments.com/call/isf-2026-tf2-ag-cyber-digital/
 ISF-2026-TF2-AG-CYBER-STANDARD | Standardisation | Open | 2026-09-15 | 2026-12-15 | €6.2M (topic total) | https://calls.ullswaterinvestments.com/call/isf-2026-tf2-ag-cyber-standard/
