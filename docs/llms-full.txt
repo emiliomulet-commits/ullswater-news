@@ -1,5 +1,26 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## ERC adds €530m to its 2027 Plus, Starting and Consolidator calls
+URL: https://news.ullswaterinvestments.com/2026/12/erc-530-million-plus-starting-consolidator-2027/
+Date: 2026-12-09 · Category: Horizon Europe · Source: European Research Council (ERC) (https://erc.europa.eu/news-events/news/additional-eu700-million-funding-three-erc-2027-grant-competitions)
+
+The ERC Scientific Council has assigned €530 million of the new €700 million Choose Europe top-up to three 2027 grant competitions; €170 million is still to be allocated.
+
+- Allocated now: €530 million of the €700 million announced under Choose Europe for Science
+- ERC Plus Grants: +€210 million: from €210 million to €420 million
+- Starting Grants: +€240 million: from €594 million to €834 million
+- Consolidator Grants: +€80 million: from €618 million to €698 million
+- Still to allocate: €170 million, after reviewing applicant numbers and first evaluation results
+- Condition: Subject to the Commission's formal adoption of an amendment to the ERC Work Programme 2027
+
+The European Research Council (ERC) announced on 9 December 2026 that its Scientific Council has decided how to use most of the extra ERC funding announced by Commission President Ursula von der Leyen in Munich on 3 December under the Choose Europe for Science initiative. Of the €700 million top-up, €530 million will go to three 2027 competitions: ERC Plus, Starting and Consolidator Grants.
+The biggest relative change is for ERC Plus Grants, whose budget doubles from €210 million to €420 million. Starting Grants rise by €240 million to €834 million, and Consolidator Grants by €80 million to €698 million. The new amounts still depend on the European Commission formally adopting an amendment to the ERC Work Programme 2027.
+The remaining €170 million has not yet been assigned. The Scientific Council will first look at how many researchers apply and at the initial results of the evaluations across the competitions, and further funds will be earmarked for researchers who relocate to Europe. ERC President Maria Leptin said the additional money will improve success rates in competitions that are already under way.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: because the extra money goes to competitions that are already running, it raises the chances of researchers who are preparing or have submitted proposals rather than opening new opportunities. The clearest signal is for ERC Plus, where the budget doubles, and for Starting Grants. Host institutions and researchers considering a move to Europe should follow how the remaining €170 million is assigned, as part of it is expected to support relocation, and should confirm the final budgets once the work programme amendment is formally adopted.
+
+---
+
 ## MSCA Choose Europe for Science 2027 call opens with €51.32m
 URL: https://news.ullswaterinvestments.com/2026/12/msca-choose-europe-for-science-2027-call-open-51-million/
 Date: 2026-12-08 · Category: Horizon Europe · Source: European Research Executive Agency (REA) – European Commission (https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-curie-actions/msca-choose-europe-science_en)
@@ -989,25 +1010,5 @@ Spain's State Research Agency (AEI) has published the resolution of its 2025 Kno
 Madrid (793 grants) and Catalonia (791) lead the regional ranking, followed by Andalusia (514), the Valencian Community (327) and Galicia (190). Biomedicine is the largest area with 402 grants, ahead of environmental science and technology (304), agricultural and food sciences (276) and physical sciences (276). CSIC is the top beneficiary with 557 grants. Almost half of the funded projects (49.5%) have at least one woman as principal investigator.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: a national success rate above 40% makes PID one of the most accessible competitive research schemes in Europe. Funded teams now have a three- or four-year base that they can use to lead or join Horizon Europe consortia, where a running national project is a strong credential.
-
----
-
-## AEI's Europa Excelencia 2026 funds 35 ERC proposals left out for lack of budget
-URL: https://news.ullswaterinvestments.com/2026/12/aei-europa-excelencia-2026-35-erc-projects/
-Date: 2026-12-02 · Category: Research Policy · Source: Agencia Estatal de Investigación (AEI) (https://www.aei.gob.es/noticias/convocatoria-proyectos-europa-excelencia-2026-financiara-35-investigaciones-proximos-dos)
-
-Spain's State Research Agency awards €2.49 million to 35 two-year projects whose ERC Starting, Consolidator and Advanced Grant proposals were rated fundable but not funded.
-
-- Call: Europa Excelencia 2026 (Plan Estatal)
-- Funding: €2.49 million
-- Projects: 35, lasting two years
-- ERC schemes: Starting (10), Consolidator (12), Advanced (13)
-- Eligibility: Proposals evaluated positively and eligible by the ERC but not funded for budget reasons
-- Announced: 20 November 2026
-
-Spain's State Research Agency (AEI) has resolved its Europa Excelencia 2026 call, awarding €2.49 million to 35 research projects over the next two years. The scheme funds researchers in Spain whose European Research Council proposals were evaluated positively and found eligible but could not be funded because of the ERC budget.
-The projects come from ten Starting Grant, twelve Consolidator Grant and thirteen Advanced Grant proposals. According to the AEI, 20% of the grants went to women and 37.1% to researchers of foreign nationality.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Europa Excelencia keeps strong ERC applicants working in Spain and gives them two years to strengthen a resubmission. Host institutions should help these researchers plan the next ERC deadline from the start of the grant.
 
 ---
