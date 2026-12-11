@@ -1,5 +1,46 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## EIB brings its €500m Space TechEU envelope to Spanish banks
+URL: https://news.ullswaterinvestments.com/2026/12/eib-space-techeu-500-million-envelope-spanish-banks/
+Date: 2026-12-10 · Category: Spain · Source: European Investment Bank (EIB) (https://www.eib.org/en/press/all/2026-490-eib-brings-together-european-institutions-and-spanish-banks-to-unlock-new-financing-for-the-space-sector)
+
+At a Madrid session with the Commission, ESA, the Spanish Space Agency and five banks, the EIB presented its first dedicated space financing line, aimed at SMEs and mid-caps.
+
+- Instrument: Space TechEU Lending Envelope, the EIB's first dedicated financing programme for the space sector
+- Size: €500 million, expected to mobilise about €1.4 billion of new investment in Europe
+- Target: SMEs and mid-caps across the space value chain
+- How it works: EIB credit lines, guarantees and other risk-sharing tools through eligible financial intermediaries
+- Spanish banks at the session: BBVA, Banco Sabadell, Banco Santander, CaixaBank and Banca March
+- First deal: Signed with Intesa Sanpaolo in July
+
+The European Investment Bank (EIB) gathered the European Commission, the European Space Agency (ESA), the Spanish Space Agency and five Spanish commercial banks in Madrid on 10 December 2026 to discuss how to bring more private finance into Europe's space industry. The meeting centred on the €500 million Space TechEU Lending Envelope, the EIB's first financing programme dedicated to space and part of its wider TechEU initiative.
+The envelope is designed to reach smaller suppliers that often find it hard to obtain ordinary bank loans: SMEs and mid-caps making components, equipment and technologies along the whole space value chain. Money is channelled through eligible financial intermediaries in the form of EIB credit lines, guarantees and other risk-sharing instruments, and ESA contributes technical expertise so that banks can better assess space companies and projects. Together with commercial banks, the EIB expects it to mobilise about €1.4 billion of new investment across Europe.
+The envelope can support companies ranging from satellite and launcher manufacturers, ground infrastructure, power systems, components and electronics to space-enabled applications such as telecommunications, data services and maritime navigation. The first operation under the envelope was signed with Intesa Sanpaolo in July. In Spain, the EIB already finances PLD Space and Sateliot directly, and a Commission representative noted that the envelope complements its CASSINI initiative.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: for Spanish space SMEs and mid-caps, this envelope will reach them through their usual bank rather than through a direct EIB application, so the practical step is to ask their bank whether it plans to sign up as an intermediary. Companies already holding public grants or ESA contracts are in a good position, because ESA's technical input should help banks understand the risk. It is a debt instrument, so it complements rather than replaces grant funding from CASSINI, Horizon Europe or national programmes.
+
+---
+
+## EIB approves €12.5bn, with up to €300m for the Scaleup Europe Fund
+URL: https://news.ullswaterinvestments.com/2026/12/eib-12-5-billion-scaleup-europe-fund-venture-debt-tech-champions/
+Date: 2026-12-10 · Category: Digital & AI · Source: European Investment Bank (EIB) (https://www.eib.org/en/press/all/2026-489-eib-group-approves-first-investment-under-expanded-european-tech-champions-initiative-as-part-of-eur12-5-billion-financing-package)
+
+The EIB Group's December package puts €4 billion under TechEU, adds €1.5 billion of InvestEU-backed venture debt and makes the first investment of the expanded Tech Champions initiative.
+
+- Total approved: €12.5 billion in new financing by the EIB Group, including the EIF
+- Under TechEU: €4 billion
+- Scaleup Europe Fund: Support of up to €300 million for the European Commission's fund
+- Venture debt: A further €1.5 billion, backed by InvestEU, for high-growth companies in strategic tech sectors
+- European Tech Champions Initiative: First transaction of the expanded initiative: Innovation Industries IV (semiconductors, photonics, advanced compute)
+
+The Boards of Directors of the European Investment Bank (EIB) Group, which includes the European Investment Fund (EIF), approved €12.5 billion of new financing at their meetings in Luxembourg, the bank announced on 10 December 2026. Of that total, €4 billion falls under TechEU, the group's programme for technology and innovation.
+The tech part of the package includes support of up to €300 million for the Scaleup Europe Fund, the European Commission's fund meant to draw public and private money into fast-growing companies in AI, quantum, semiconductors, robotics, energy, space and biotechnology. The group also approved a further €1.5 billion of venture debt, backed by the EU's InvestEU programme, for high-growth companies in those strategic technology sectors, and the first deal under the expanded European Tech Champions Initiative: an investment in Innovation Industries IV, a pan-European fund focused on semiconductors, photonics and advanced compute.
+Other approved operations cover research on next-generation mobile network equipment (5G Advanced and early 6G), better access to finance for innovators, energy efficiency, electricity grids, schools, hospitals, affordable housing in Austria and Spain, climate adaptation and business competitiveness in several Member States, as well as Global Gateway projects outside the EU.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: for deep-tech companies, the message is that late-stage EU financing is shifting from grants to equity and debt. EIB venture debt and the Scaleup Europe Fund are aimed at companies that already have traction and investors, so EIC Accelerator beneficiaries and other grant-funded start-ups should plan their next funding round with these instruments in mind. Fund managers active in semiconductors, photonics and compute should also note that the expanded Tech Champions initiative is now investing.
+
+---
+
 ## ERC adds €530m to its 2027 Plus, Starting and Consolidator calls
 URL: https://news.ullswaterinvestments.com/2026/12/erc-530-million-plus-starting-consolidator-2027/
 Date: 2026-12-09 · Category: Horizon Europe · Source: European Research Council (ERC) (https://erc.europa.eu/news-events/news/additional-eu700-million-funding-three-erc-2027-grant-competitions)
@@ -970,45 +1011,5 @@ Basque industrial companies have proposed cybersecurity projects worth about €
 The programme supports companies in protecting their industrial systems and operational technology against cyber threats. SPRI published the results around International Cybersecurity Day on 30 November; the next call has not yet been announced.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the high demand shows that cybersecurity is now a mainstream investment for industrial SMEs, helped by NIS2 and supply-chain requirements. Companies that missed this round should prepare a risk assessment and project plan so they can apply quickly when the 2027 call opens.
-
----
-
-## Basque Government scales BidaIA: €16m in 2027 for AI adoption in industrial SMEs
-URL: https://news.ullswaterinvestments.com/2026/12/basque-bidaia-16-million-ai-adoption-industrial-smes/
-Date: 2026-12-02 · Category: Digital & AI · Source: SPRI – Basque Business Development Agency (https://www.spri.eus/es/blog/inteligencia-artificial/el-gobierno-vasco-escala-bidaia-para-que-4-000-pymes-industriales-aceleren-su-adopcion-de-la-ia-hasta-el-ano-2030/)
-
-After a pilot with 121 companies, the Basque AI itinerary aims to help 4,000 industrial SMEs adopt artificial intelligence by 2030.
-
-- Programme: BidaIA (Basque Government Industry Department, with SPRI and BAIC)
-- 2027 budget: €16 million for the AI programme
-- Target: 4,000 industrial SMEs by 2030
-- Pilot: 121 industrial SMEs in 2026 (about eight months)
-- Support: Diagnosis, opportunities, priorities and an adoption roadmap; link to SPRI's 'IA Aplicada' grants
-- Announced: 26 November 2026
-
-The Basque Government is scaling up BidaIA, its programme to help small and medium industrial companies adopt artificial intelligence, after a pilot that supported 121 SMEs in 2026. It has allocated €16 million to its AI programme for 2027 and set a target of reaching 4,000 industrial SMEs by 2030. The Industry Department runs it with the SPRI agency, the Basque AI Center (BAIC), technology providers, clusters and other industrial players.
-BidaIA starts from each company's needs rather than from the technology. It helps firms assess their starting point, identify AI opportunities, set priorities and define their own adoption path, and it prepares projects for SPRI's 'IA Aplicada' grants, which companies can request without completing the itinerary. The government cites a large gap in AI adoption: 47.5% of large industrial companies against 8.7% of small ones.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: regional AI adoption programmes are becoming the entry point for SMEs into EU-funded AI support such as EDIH services and testing facilities. Basque industrial SMEs should complete the BidaIA diagnosis, because it also shortens the path to the regional AI grants.
-
----
-
-## AEI awards €699.5m to 3,430 Knowledge Generation projects and contracts
-URL: https://news.ullswaterinvestments.com/2026/12/aei-knowledge-generation-projects-2025-699-million/
-Date: 2026-12-02 · Category: Research Policy · Source: Agencia Estatal de Investigación (AEI) (https://www.aei.gob.es/noticias/convocatoria-proyectos-generacion-conocimiento-2025-beneficiara-6995-millones-euros-total)
-
-Spain's State Research Agency resolves its largest call of the year: €544 million for research projects and €155.5 million for predoctoral contracts, with a 43% success rate.
-
-- Call: Proyectos de Generación de Conocimiento 2025 (PID2025), Plan Estatal 2024–2027
-- Total: €699.5 million
-- Split: €544m for projects (77.8%); €155.5m for 1,155 predoctoral contracts (22.2%)
-- Grants: 3,430
-- Applications: 7,905 (success rate 43.39%)
-- Published: 30 November 2026
-
-Spain's State Research Agency (AEI) has published the resolution of its 2025 Knowledge Generation Projects call, its main call by budget and number of grants. It awards €699.5 million: €544 million for basic and applied research projects and €155.5 million for 1,155 predoctoral training contracts linked to them. The agency received 7,905 applications, giving a success rate of 43.39%.
-Madrid (793 grants) and Catalonia (791) lead the regional ranking, followed by Andalusia (514), the Valencian Community (327) and Galicia (190). Biomedicine is the largest area with 402 grants, ahead of environmental science and technology (304), agricultural and food sciences (276) and physical sciences (276). CSIC is the top beneficiary with 557 grants. Almost half of the funded projects (49.5%) have at least one woman as principal investigator.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: a national success rate above 40% makes PID one of the most accessible competitive research schemes in Europe. Funded teams now have a three- or four-year base that they can use to lead or join Horizon Europe consortia, where a running national project is a strong credential.
 
 ---
