@@ -972,6 +972,39 @@
    "title": "European Degree Exploratory Action",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued"
   },
+  "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA": {
+   "budget": "€6M (topic total)",
+   "code": "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
+   "deadline": "2027-07-15",
+   "first_seen": "2026-12-11",
+   "keywords": [
+    "Bologna process",
+    "EHEA",
+    "European Higher Education Area"
+   ],
+   "last_seen": "2026-12-11",
+   "listed": true,
+   "opens": "2026-12-16",
+   "status": "forthcoming",
+   "title": "European Higher Education Area (EHEA)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-naric-ehea-topic-ehea"
+  },
+  "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC": {
+   "budget": "€3M (topic total)",
+   "code": "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC",
+   "deadline": "2027-07-15",
+   "first_seen": "2026-12-11",
+   "keywords": [
+    "NARIC",
+    "National Academic Recognition Information Centres"
+   ],
+   "last_seen": "2026-12-11",
+   "listed": true,
+   "opens": "2026-12-16",
+   "status": "forthcoming",
+   "title": "National Academic Recognition Information Centres (NARIC)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-naric-ehea-topic-naric"
+  },
   "ERASMUS-EDU-2027-CB-VET-CA": {
    "budget": "€500k (topic total)",
    "code": "ERASMUS-EDU-2027-CB-VET-CA",
@@ -7128,7 +7161,7 @@
    "last_seen": "2026-12-11",
    "listed": true,
    "opens": "2026-12-08",
-   "status": "forthcoming",
+   "status": "open",
    "title": "MSCA Choose Europe for Science 2027",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-cofund-02-01"
   },
@@ -8260,5 +8293,5 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/socpl-2026-info-repr"
   }
  },
- "feed_updated": "2026-12-11T06:50:26.991Z"
+ "feed_updated": "2026-12-11T21:58:48.249Z"
 }
