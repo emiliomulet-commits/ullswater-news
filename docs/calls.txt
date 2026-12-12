@@ -1,5 +1,5 @@
 # Open and forthcoming EU funding calls · EU Funding News · Ullswater Investments
-# Checked 2026-12-11 from the EU Funding & Tenders Portal. Columns: identifier | title | status | opens | deadline | budget | page
+# Checked 2026-12-12 from the EU Funding & Tenders Portal. Columns: identifier | title | status | opens | deadline | budget | page
 
 EDF-EDIP-P-2026-FNLC-CSA-PREP | Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap | Open | 2026-10-15 | 2026-12-15 | - | https://calls.ullswaterinvestments.com/call/edf-edip-p-2026-fnlc-csa-prep/
 ISF-2026-TF2-AG-CYBER-DIGITAL | Digital Investigations | Open | 2026-09-15 | 2026-12-15 | €6.2M (topic total) | https://calls.ullswaterinvestments.com/call/isf-2026-tf2-ag-cyber-digital/
@@ -278,8 +278,8 @@ HORIZON-INFRA-2027-TECH-01-01 | Testing and optimising models of co-creation of 
 HORIZON-INFRA-2027-TECH-01-02 | Pioneering Destination Earth for a Sustainable Future: Large-Scale Pilots and Demonstrators | Forthcoming | 2027-03-09 | 2027-06-15 | ≈ €7M–€12M / project | https://calls.ullswaterinvestments.com/call/horizon-infra-2027-tech-01-02/
 CREA-MEDIA-2027-FILMSALES | European Film sales agent | Forthcoming | 2027-04-29 | 2027-06-17 | €6M (topic total) | https://calls.ullswaterinvestments.com/call/crea-media-2027-filmsales/
 CREA-MEDIA-2027-CINNET | Networks of European Cinemas | Forthcoming | 2027-04-07 | 2027-07-08 | €20M (topic total) | https://calls.ullswaterinvestments.com/call/crea-media-2027-cinnet/
-ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA | European Higher Education Area (EHEA) | Forthcoming | 2026-12-16 | 2027-07-15 | €6M (topic total) | https://calls.ullswaterinvestments.com/
-ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC | National Academic Recognition Information Centres (NARIC) | Forthcoming | 2026-12-16 | 2027-07-15 | €3M (topic total) | https://calls.ullswaterinvestments.com/
+ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA | European Higher Education Area (EHEA) | Forthcoming | 2026-12-16 | 2027-07-15 | €6M (topic total) | https://calls.ullswaterinvestments.com/call/erasmus-edu-2026-naric-ehea-topic-ehea/
+ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC | National Academic Recognition Information Centres (NARIC) | Forthcoming | 2026-12-16 | 2027-07-15 | €3M (topic total) | https://calls.ullswaterinvestments.com/call/erasmus-edu-2026-naric-ehea-topic-naric/
 HORIZON-CL4-2027-SPACE-03-12 | Digital solutions for autonomy for space transportation systems, design and simulation tools - Digital enablers and building blocks (Space Partnership) | Forthcoming | 2027-03-09 | 2027-09-02 | ≈ €2M–€3M / project | https://calls.ullswaterinvestments.com/call/horizon-cl4-2027-space-03-12/
 HORIZON-CL4-2027-SPACE-03-21 | ISOS4I Pilot Mission Integrated Ground Test and consolidation of space-compatible USI solutions | Forthcoming | 2027-03-09 | 2027-09-02 | ≈ €3.5M–€3.9M / project | https://calls.ullswaterinvestments.com/call/horizon-cl4-2027-space-03-21/
 HORIZON-CL4-2027-SPACE-03-33 | Digital enablers and building blocks for collaborative Earth Observation and Satellite telecommunications for Space solutions (Space Partnership) | Forthcoming | 2027-03-09 | 2027-09-02 | ≈ €1.5M–€3M / project | https://calls.ullswaterinvestments.com/call/horizon-cl4-2027-space-03-33/
