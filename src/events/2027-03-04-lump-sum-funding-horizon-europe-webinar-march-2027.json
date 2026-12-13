@@ -1,0 +1,42 @@
+{
+  "slug": "lump-sum-funding-horizon-europe-webinar-march-2027",
+  "title": "Lump Sum Funding in Horizon Europe: How does it work? How to write a proposal? (March 2027)",
+  "start": "2027-03-04",
+  "end": "2027-03-04",
+  "type": "webinar",
+  "programme": "horizon-europe",
+  "mode": "online",
+  "city": "",
+  "location": "Online",
+  "organiser": "European Commission",
+  "summary": "A two-hour Commission webinar on how lump sum grants work in Horizon Europe and how to write a lump sum proposal, streamed live with questions via Slido.",
+  "details": [
+    "It runs from 10:00 to 12:00 CET. After a presentation by the Commission's research directorate on how lump sums work and how to write a proposal, a panel discusses practical experience with lump sum grants, followed by a Q&A. The session is streamed on YouTube and questions are taken through Slido with the code LUMPSUM."
+  ],
+  "why": "Lump sums change how the budget and work plan must be built. Teams preparing proposals under lump sum topics can use it to check their budget logic before submitting.",
+  "tags": [
+    "Horizon Europe",
+    "Lump sum",
+    "Proposal writing",
+    "Budget"
+  ],
+  "registration_url": "https://ec.europa.eu/research/participants/docs/h2020-funding-guide/other/event270304.htm",
+  "source_name": "European Commission, Funding & Tenders Portal",
+  "source_url": "https://ec.europa.eu/research/participants/docs/h2020-funding-guide/other/event270304.htm",
+  "status": "scheduled",
+  "es": {
+    "title": "Financiación a tanto alzado (lump sum) en Horizonte Europa: cómo funciona y cómo redactar una propuesta (marzo de 2027)",
+    "summary": "Webinario de dos horas de la Comisión sobre cómo funcionan las subvenciones a tanto alzado en Horizonte Europa y cómo redactar una propuesta de este tipo, retransmitido en directo con preguntas por Slido.",
+    "details": [
+      "Es de 10:00 a 12:00 CET. Tras una presentación de la dirección general de investigación de la Comisión sobre cómo funcionan las cantidades fijas y cómo redactar una propuesta, un panel debate la experiencia práctica con estas subvenciones, y después hay turno de preguntas. La sesión se emite por YouTube y las preguntas se recogen en Slido con el código LUMPSUM."
+    ],
+    "why": "Las cantidades fijas cambian la forma de construir el presupuesto y el plan de trabajo. Los equipos que preparan propuestas en temas a tanto alzado pueden usarlo para revisar la lógica de su presupuesto antes de presentar.",
+    "tags": [
+      "Horizonte Europa",
+      "Lump sum",
+      "Redacción de propuestas",
+      "Presupuesto"
+    ],
+    "location": "En línea"
+  }
+}

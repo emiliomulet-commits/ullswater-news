@@ -1,0 +1,46 @@
+{
+  "slug": "ecs-brokerage-event-2027-chips-ju",
+  "title": "ECS Brokerage Event 2027 (Chips JU calls)",
+  "start": "2027-02-17",
+  "end": "2027-02-18",
+  "type": "brokerage",
+  "programme": "other",
+  "mode": "onsite",
+  "city": "Brussels",
+  "location": "The Egg, Rue Bara 175, Brussels",
+  "organiser": "AENEAS, EPoSS and INSIDE Industry Association",
+  "summary": "A two-day networking event in Brussels for building project proposals for the 2027 calls of the Chips Joint Undertaking, run jointly by the three electronic components and systems industry associations.",
+  "details": [
+    "Day one, 17 February 2027, focuses on the Chips JU 2027 calls for electronic components and systems, and day two, 18 February, on the Chips for Europe calls, with SME pitches. The programme includes interactive workshops, meeting spaces for consortium building and first-hand information on the calls.",
+    "Participation is paid for members, SMEs and non-members, and registration is by application, so travel should only be booked after confirmation. Project ideas can be submitted through the ECS Collaboration Tool for a poster or a five-minute plenary pitch, with final files due by 22 January 2027."
+  ],
+  "why": "Chips JU consortia are usually built around the industry associations' communities. A pitch or poster here puts a project idea in front of the large industrial partners that tend to lead these proposals.",
+  "tags": [
+    "Chips JU",
+    "Chips for Europe",
+    "Semiconductors",
+    "Partner search",
+    "Brokerage"
+  ],
+  "registration_url": "https://ecs-brokerage-event.eu/",
+  "source_name": "ECS Brokerage Event",
+  "source_url": "https://ecs-brokerage-event.eu/",
+  "status": "scheduled",
+  "es": {
+    "title": "ECS Brokerage Event 2027 (convocatorias de Chips JU)",
+    "summary": "Evento de dos días en Bruselas para formar propuestas de proyecto a las convocatorias 2027 de la Empresa Común Chips (Chips JU), organizado conjuntamente por las tres asociaciones industriales de componentes y sistemas electrónicos.",
+    "details": [
+      "El primer día, 17 de febrero de 2027, se centra en las convocatorias 2027 de Chips JU de componentes y sistemas electrónicos, y el segundo, 18 de febrero, en las convocatorias Chips for Europe, con presentaciones de pymes. El programa incluye talleres interactivos, espacios de reunión para formar consorcios e información de primera mano sobre las convocatorias.",
+      "La participación es de pago para miembros, pymes y no miembros, y la inscripción se hace por solicitud, por lo que conviene reservar el viaje solo tras la confirmación. Las ideas de proyecto pueden enviarse a través de la ECS Collaboration Tool para un póster o una presentación plenaria de cinco minutos, con los archivos finales antes del 22 de enero de 2027."
+    ],
+    "why": "Los consorcios de Chips JU suelen formarse en torno a las comunidades de estas asociaciones industriales. Un pitch o un póster aquí pone una idea de proyecto ante los grandes socios industriales que suelen liderar estas propuestas.",
+    "tags": [
+      "Chips JU",
+      "Chips for Europe",
+      "Semiconductores",
+      "Búsqueda de socios",
+      "Brokerage"
+    ],
+    "location": "The Egg, Rue Bara 175, Bruselas"
+  }
+}

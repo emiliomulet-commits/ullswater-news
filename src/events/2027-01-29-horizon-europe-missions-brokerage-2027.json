@@ -1,0 +1,44 @@
+{
+  "slug": "horizon-europe-missions-brokerage-2027",
+  "title": "Horizon Europe Missions Brokerage Event 2027",
+  "start": "2027-01-29",
+  "end": "2027-01-29",
+  "type": "brokerage",
+  "programme": "horizon-europe",
+  "mode": "online",
+  "city": "",
+  "location": "Online",
+  "organiser": "NCP4Missions",
+  "summary": "An online international matchmaking event for the 2027 calls of the Horizon Europe Missions, organised by the Missions National Contact Points network with the European Commission.",
+  "details": [
+    "It covers the Adaptation to Climate Change, Cancer, Climate-neutral and Smart Cities, Soil Deal for Europe and Restore our Ocean and Waters Missions, plus cross-cutting activities. A plenary session runs from 10:00 to 11:00 CET, followed by bilateral meetings from 12:00 to 19:00 CET.",
+    "Meetings can be scheduled from 15 December 2026, and registration on b2match closes on 25 January 2027 at 23:45. It is open to any organisation eligible for Horizon Europe, including companies, universities, research organisations, the public sector and NGOs."
+  ],
+  "why": "Missions consortia often need partners such as cities, regions or end users that are hard to find through usual networks. Booking meetings early, right after the info days, gives the most time to close the consortium.",
+  "tags": [
+    "Horizon Europe",
+    "EU Missions",
+    "Partner search",
+    "Brokerage"
+  ],
+  "registration_url": "https://www.b2match.com/e/ncp4missions-brokerage",
+  "source_name": "NCP4Missions (b2match)",
+  "source_url": "https://www.b2match.com/e/ncp4missions-brokerage",
+  "status": "scheduled",
+  "es": {
+    "title": "Evento de brokerage de las Misiones de Horizonte Europa 2027",
+    "summary": "Evento internacional de búsqueda de socios en línea para las convocatorias 2027 de las Misiones de Horizonte Europa, organizado por la red de Puntos Nacionales de Contacto de Misiones con la Comisión Europea.",
+    "details": [
+      "Abarca las Misiones de Adaptación al Cambio Climático, Cáncer, Ciudades Climáticamente Neutras e Inteligentes, Pacto por el Suelo para Europa y Restaurar nuestros Océanos y Aguas, además de actividades transversales. Hay una sesión plenaria de 10:00 a 11:00 CET y después reuniones bilaterales de 12:00 a 19:00 CET.",
+      "Las reuniones pueden programarse desde el 15 de diciembre de 2026 y la inscripción en b2match se cierra el 25 de enero de 2027 a las 23:45. Está abierto a cualquier entidad elegible en Horizonte Europa, como empresas, universidades, organismos de investigación, sector público y ONG."
+    ],
+    "why": "Los consorcios de Misiones suelen necesitar socios como ciudades, regiones o usuarios finales que son difíciles de encontrar por las redes habituales. Reservar reuniones pronto, justo después de las jornadas informativas, da más tiempo para cerrar el consorcio.",
+    "tags": [
+      "Horizonte Europa",
+      "Misiones de la UE",
+      "Búsqueda de socios",
+      "Brokerage"
+    ],
+    "location": "En línea"
+  }
+}
