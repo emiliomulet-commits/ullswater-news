@@ -1,0 +1,42 @@
+{
+  "slug": "horizon-europe-info-days-eu-missions-2027",
+  "title": "Horizon Europe info days: EU Missions 2027 calls",
+  "start": "2027-01-27",
+  "end": "2027-01-28",
+  "type": "info-day",
+  "programme": "horizon-europe",
+  "mode": "online",
+  "city": "",
+  "location": "Online",
+  "organiser": "European Commission",
+  "summary": "Two days of online sessions in which the European Commission presents the 2027 call topics and funding opportunities of the Horizon Europe Missions.",
+  "details": [
+    "The sessions can be followed live online. They are followed on 29 January 2027 by an online international brokerage event organised by the NCP4Missions network."
+  ],
+  "why": "The Missions calls mix research, local authorities and businesses, so hearing the Commission's explanation of each topic first helps decide which Mission fits a project and what kind of consortium it needs.",
+  "tags": [
+    "Horizon Europe",
+    "EU Missions",
+    "Info day",
+    "2027 calls"
+  ],
+  "registration_url": "https://research-innovation-community.ec.europa.eu/events/4PhIAq3hqGWXVmQGgwUOXf/overview",
+  "source_name": "Horizon Europe NCP Türkiye (TÜBİTAK)",
+  "source_url": "https://ufukavrupa.org.tr/en/news/horizon-europe-missions-2027-info-days-and-brokerage-event",
+  "status": "scheduled",
+  "es": {
+    "title": "Jornadas informativas de Horizonte Europa: convocatorias 2027 de las Misiones de la UE",
+    "summary": "Dos días de sesiones en línea en las que la Comisión Europea presenta los temas de las convocatorias 2027 y las oportunidades de financiación de las Misiones de Horizonte Europa.",
+    "details": [
+      "Las sesiones pueden seguirse en directo en línea. El 29 de enero de 2027 les sigue un evento internacional de brokerage en línea organizado por la red NCP4Missions."
+    ],
+    "why": "Las convocatorias de Misiones combinan investigación, autoridades locales y empresas, así que escuchar primero la explicación de la Comisión sobre cada tema ayuda a decidir qué Misión encaja con un proyecto y qué consorcio necesita.",
+    "tags": [
+      "Horizonte Europa",
+      "Misiones de la UE",
+      "Jornada informativa",
+      "Convocatorias 2027"
+    ],
+    "location": "En línea"
+  }
+}

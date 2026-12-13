@@ -1,0 +1,46 @@
+{
+  "slug": "smi2g-2027-security-mission-brokerage-paris",
+  "title": "SMI2G 2027: Security Mission Information & Innovation Group event",
+  "start": "2027-03-10",
+  "end": "2027-03-11",
+  "type": "brokerage",
+  "programme": "cluster-3",
+  "mode": "onsite",
+  "city": "Paris",
+  "location": "Conseil Régional d'Île-de-France, 8 Bd Victor Hugo, Saint-Ouen-sur-Seine (Paris)",
+  "organiser": "EARTO WG Security and Defence research, SEREN6, CMINE, EOS, ECSO, IMG-S, French Ministry of Higher Education and Research and Île-de-France Region",
+  "summary": "A two-day brokerage event in Paris around the Horizon Europe Cluster 3 Civil Security for Society calls, with keynotes, panels and pitch sessions for consortium building.",
+  "details": [
+    "It runs from 09:00 on 10 March to 17:00 on 11 March 2027 at the Île-de-France Regional Council. In-person tickets cost €60.",
+    "Participants can submit pitches for project proposals using the official templates, and practitioner organisations can give a broader pitch on their interests in a destination. The deadline for pitches is 27 January 2027. Projects, networks and organisations can also present their work in a marketplace."
+  ],
+  "why": "SMI2G is a long-standing meeting point for security research consortia. Pitching here helps companies and practitioners find coordinators for Cluster 3 topics well before the call deadlines.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 3",
+    "Civil security",
+    "Partner search",
+    "Brokerage"
+  ],
+  "registration_url": "https://www.cmine.eu/networks/events/229320",
+  "source_name": "CMINE",
+  "source_url": "https://www.cmine.eu/networks/events/229320",
+  "status": "scheduled",
+  "es": {
+    "title": "SMI2G 2027: evento del Security Mission Information & Innovation Group",
+    "summary": "Evento de brokerage de dos días en París en torno a las convocatorias del Clúster 3 Seguridad Civil para la Sociedad de Horizonte Europa, con ponencias, paneles y sesiones de pitch para formar consorcios.",
+    "details": [
+      "Se celebra desde las 09:00 del 10 de marzo hasta las 17:00 del 11 de marzo de 2027 en el Consejo Regional de Île-de-France. La entrada presencial cuesta 60 €.",
+      "Los participantes pueden enviar pitches de propuestas de proyecto con las plantillas oficiales, y las organizaciones de usuarios finales pueden presentar de forma más general sus intereses en un destino. El plazo para los pitches es el 27 de enero de 2027. Proyectos, redes y organizaciones también pueden presentar su trabajo en un espacio de exposición."
+    ],
+    "why": "SMI2G es un punto de encuentro veterano de los consorcios de investigación en seguridad. Presentar un pitch aquí ayuda a empresas y usuarios finales a encontrar coordinadores para temas del Clúster 3 con margen antes de los plazos de las convocatorias.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 3",
+      "Seguridad civil",
+      "Búsqueda de socios",
+      "Brokerage"
+    ],
+    "location": "Consejo Regional de Île-de-France, 8 Bd Victor Hugo, Saint-Ouen-sur-Seine (París)"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "agroecology-partnership-call-4-spain-webinar",
+  "title": "Agroecology Partnership 4th call: national funding conditions in Spain",
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "type": "webinar",
+  "programme": "cluster-6",
+  "mode": "online",
+  "city": "",
+  "location": "Online",
+  "organiser": "CDTI",
+  "summary": "A two-hour online session where the Spanish funders taking part in the European Agroecology Partnership explain how Spanish organisations can get funding under its fourth call for research and innovation projects.",
+  "details": [
+    "The webinar runs from 9:00 to 11:00 on Microsoft Teams. The Agroecology Partnership, a co-funded European partnership, aims to speed up the move to more sustainable and resilient farming and food systems, and its calls fund international R&I projects in which public and private organisations can take part.",
+    "The three Spanish funders in the partnership, the State Research Agency (AEI), CDTI and the Regional Government of Extremadura, will present their eligibility criteria, application procedures and funding terms. FECYT will set out the context of the call, and CICYTEX will present the ALL-FACTs project as a success case."
+  ],
+  "why": "Spanish companies and research groups joining a consortium under this call must also meet the rules of their national funder. Hearing all three Spanish agencies in one session helps choose the right funder before the consortium is closed.",
+  "tags": [
+    "Agroecology",
+    "European partnerships",
+    "Cluster 6",
+    "CDTI",
+    "AEI"
+  ],
+  "registration_url": "https://eventos.cdti.es/agenda/AgroecologyCall4",
+  "source_name": "CDTI events",
+  "source_url": "https://eventos.cdti.es/agenda/AgroecologyCall4",
+  "status": "scheduled",
+  "es": {
+    "title": "4ª convocatoria del partenariado Agroecology: condiciones nacionales de financiación en España",
+    "summary": "Sesión en línea de dos horas en la que los financiadores españoles del partenariado europeo Agroecology explican cómo pueden obtener financiación las entidades españolas en su cuarta convocatoria de proyectos de I+I.",
+    "details": [
+      "El webinario es de 9:00 a 11:00 en Microsoft Teams. El partenariado Agroecology, un partenariado europeo cofinanciado, busca acelerar la transición hacia sistemas agrícolas y alimentarios más sostenibles y resilientes, y sus convocatorias financian proyectos internacionales de I+I en los que pueden participar entidades públicas y privadas.",
+      "Las tres agencias financiadoras españolas del partenariado, la Agencia Estatal de Investigación (AEI), el CDTI y la Junta de Extremadura, presentarán sus criterios de elegibilidad, procedimientos de solicitud y modalidades de financiación. La FECYT expondrá el contexto de la convocatoria y el CICYTEX presentará el proyecto ALL-FACTs como caso de éxito."
+    ],
+    "why": "Las empresas y grupos de investigación españoles que se unan a un consorcio de esta convocatoria deben cumplir además las reglas de su financiador nacional. Escuchar a las tres agencias españolas en una misma sesión ayuda a elegir el financiador adecuado antes de cerrar el consorcio.",
+    "tags": [
+      "Agroecology",
+      "Partenariados europeos",
+      "Clúster 6",
+      "CDTI",
+      "AEI"
+    ],
+    "location": "En línea"
+  }
+}

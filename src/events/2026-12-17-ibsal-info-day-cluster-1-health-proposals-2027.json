@@ -1,0 +1,44 @@
+{
+  "slug": "ibsal-info-day-cluster-1-health-proposals-2027",
+  "title": "IBSAL info day: keys to preparing Horizon Europe Cluster 1 Health proposals",
+  "start": "2026-12-17",
+  "end": "2026-12-17",
+  "type": "info-day",
+  "programme": "cluster-1",
+  "mode": "onsite",
+  "city": "Salamanca",
+  "location": "Complejo Asistencial Universitario de Salamanca, Salamanca",
+  "organiser": "Institute for Biomedical Research of Salamanca (IBSAL)",
+  "summary": "An info day organised by the Salamanca biomedical research institute on European funding opportunities for 2027 in the Horizon Europe health cluster.",
+  "details": [
+    "The session starts at 12:00 at the Complejo Asistencial Universitario de Salamanca. It will cover which 2027 options exist, what is new, what requirements apply and practical advice for preparing proposals. Registration is through an online form linked from the event page, where the agenda is also available."
+  ],
+  "why": "Useful for hospitals, research groups and health companies in Castilla y León planning a 2027 Cluster 1 proposal and wanting practical, local guidance close to the call openings.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 1",
+    "Health",
+    "Proposal writing",
+    "IBSAL"
+  ],
+  "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSeUSKNqKTZi4Wa-qB_AnzJyjs6vY2COLjQDawfmdx1DJfJe2A/viewform",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/infoday-ibsal-claves-para-la-preparacion-de-propuestas-horizonte-europa-cluster-1-salud",
+  "status": "scheduled",
+  "es": {
+    "title": "Infoday IBSAL: claves para preparar propuestas del Clúster 1 Salud de Horizonte Europa",
+    "summary": "Jornada informativa del Instituto de Investigación Biomédica de Salamanca sobre las oportunidades de financiación europea de 2027 en el clúster de salud de Horizonte Europa.",
+    "details": [
+      "La sesión comienza a las 12:00 en el Complejo Asistencial Universitario de Salamanca. Tratará qué opciones hay en 2027, cuáles son las novedades, qué requisitos se piden y consejos prácticos para preparar las propuestas. La inscripción se hace mediante un formulario en línea enlazado desde la página del evento, donde también está la agenda."
+    ],
+    "why": "Útil para hospitales, grupos de investigación y empresas de salud de Castilla y León que preparan una propuesta del Clúster 1 en 2027 y quieren orientación práctica y cercana antes de la apertura de las convocatorias.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 1",
+      "Salud",
+      "Redacción de propuestas",
+      "IBSAL"
+    ],
+    "location": "Complejo Asistencial Universitario de Salamanca, Salamanca"
+  }
+}
