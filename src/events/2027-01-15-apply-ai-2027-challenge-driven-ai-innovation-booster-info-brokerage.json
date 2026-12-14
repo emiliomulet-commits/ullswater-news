@@ -1,0 +1,47 @@
+{
+  "slug": "apply-ai-2027-challenge-driven-ai-innovation-booster-info-brokerage",
+  "title": "Apply AI info and brokerage session 2027: Challenge-Driven AI Innovation Booster",
+  "start": "2027-01-15",
+  "end": "2027-01-15",
+  "type": "brokerage",
+  "programme": "cluster-4",
+  "mode": "online",
+  "city": "",
+  "location": "Online",
+  "organiser": "AI Office and Adra, supported by Ideal-ist",
+  "status": "scheduled",
+  "series": "apply-ai-info-brokerage-2027",
+  "series_title": "Apply AI info and brokerage sessions 2027",
+  "summary": "An online afternoon session on the Horizon Europe Cluster 4 2027 topic Challenge-Driven AI Innovation Booster in the Apply AI prioritised sectors.",
+  "details": [
+    "From 14:00 to 16:00, the topic is presented in detail and participants can pitch their organisation or project idea, followed by optional online networking and matchmaking through the Ideal-ist platform on b2match."
+  ],
+  "why": "Companies applying AI in one of the priority sectors can use the pitch slot to find partners and check how well their use case matches the topic.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 4",
+    "Apply AI",
+    "Artificial intelligence",
+    "Partner search"
+  ],
+  "registration_url": "https://adr-association.eu/events/info-and-brokerage-event-2027-apply-ai-challenge-driven-ai-innovation-booster-apply-ai",
+  "source_name": "Ideal-ist",
+  "source_url": "https://www.ideal-ist.eu/event/info-and-brokerage-event-2027-apply-ai-challenge-driven-ai-innovation-booster-apply-ai",
+  "es": {
+    "title": "Sesión informativa y de brokerage Apply AI 2027: Challenge-Driven AI Innovation Booster",
+    "series_title": "Sesiones informativas y de brokerage Apply AI 2027",
+    "summary": "Sesión vespertina en línea sobre el tema de 2027 del Clúster 4 de Horizonte Europa Challenge-Driven AI Innovation Booster en los sectores prioritarios de Apply AI.",
+    "details": [
+      "De 14:00 a 16:00 se presenta el tema en detalle y los participantes pueden presentar su organización o su idea de proyecto; después hay networking y reuniones en línea opcionales a través de la plataforma de Ideal-ist en b2match."
+    ],
+    "why": "Las empresas que aplican IA en alguno de los sectores prioritarios pueden usar el turno de presentación para encontrar socios y comprobar si su caso de uso encaja en el tema.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 4",
+      "Apply AI",
+      "Inteligencia artificial",
+      "Búsqueda de socios"
+    ],
+    "location": "En línea"
+  }
+}

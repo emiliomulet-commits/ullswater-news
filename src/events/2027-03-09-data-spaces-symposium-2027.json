@@ -1,0 +1,44 @@
+{
+  "slug": "data-spaces-symposium-2027",
+  "title": "Data Spaces Symposium 2027",
+  "start": "2027-03-09",
+  "end": "2027-03-10",
+  "type": "conference",
+  "programme": "digital-europe",
+  "mode": "onsite",
+  "city": "Brussels",
+  "location": "Brussels",
+  "organiser": "Data Spaces Support Centre, with BDVA, Gaia-X, IDSA and partners",
+  "status": "scheduled",
+  "summary": "The fifth Data Spaces Symposium, a two-day gathering in Brussels for businesses, policymakers and organisations that build or run data spaces.",
+  "details": [
+    "The programme looks at how data spaces can create value as they scale, covering their business value, long-term sustainability and role in trustworthy industrial AI. The European Data Space Awards are also presented."
+  ],
+  "why": "Most Digital Europe data-space consortia meet at this event, so it is a good place to find sector partners and see where the funding priorities are heading.",
+  "tags": [
+    "Data spaces",
+    "Digital Europe",
+    "Artificial intelligence",
+    "Gaia-X",
+    "IDSA"
+  ],
+  "registration_url": "https://data.europa.eu/en/news-events/events/data-spaces-symposium-2027",
+  "source_name": "data.europa.eu",
+  "source_url": "https://data.europa.eu/en/news-events/events/data-spaces-symposium-2027",
+  "es": {
+    "title": "Data Spaces Symposium 2027",
+    "summary": "Quinta edición del Data Spaces Symposium, un encuentro de dos días en Bruselas para empresas, responsables políticos y organizaciones que crean o gestionan espacios de datos.",
+    "details": [
+      "El programa analiza cómo pueden los espacios de datos generar valor a medida que crecen, y trata su valor de negocio, su sostenibilidad a largo plazo y su papel en una IA industrial fiable. También se entregan los European Data Space Awards."
+    ],
+    "why": "La mayoría de los consorcios de espacios de datos de Digital Europe coinciden en este evento, así que es un buen sitio para encontrar socios sectoriales y ver hacia dónde van las prioridades de financiación.",
+    "tags": [
+      "Espacios de datos",
+      "Digital Europe",
+      "Inteligencia artificial",
+      "Gaia-X",
+      "IDSA"
+    ],
+    "location": "Bruselas"
+  }
+}

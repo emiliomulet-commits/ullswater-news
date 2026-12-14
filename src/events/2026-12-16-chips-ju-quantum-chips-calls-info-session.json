@@ -1,0 +1,42 @@
+{
+  "slug": "chips-ju-quantum-chips-calls-info-session",
+  "title": "Chips JU info session: quantum chips design and enabling technologies calls",
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "type": "webinar",
+  "programme": "other",
+  "mode": "online",
+  "city": "",
+  "location": "Online",
+  "organiser": "Chips JU",
+  "status": "scheduled",
+  "summary": "A 90-minute online briefing by the Chips Joint Undertaking on its two open quantum calls, one on quantum chip design and one on enabling technologies.",
+  "details": [
+    "The session runs from 13:00 to 14:30 and covers HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA (Quantum Chips Design) and HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA (Quantum Chips: Enabling Technologies). Speakers from the European Commission and the Chips JU present the policy context, objectives and scope of each call, with a question and answer slot after each presentation."
+  ],
+  "why": "Companies in the quantum supply chain can use the Q&A slots to test whether their idea fits one of the two scopes before committing to a consortium.",
+  "tags": [
+    "Chips JU",
+    "Quantum",
+    "Semiconductors",
+    "Horizon Europe"
+  ],
+  "registration_url": "https://events.teams.microsoft.com/event/30b97493-2492-4e13-9d89-1b9d8bf2daa1@be8afad1-3321-43dd-8725-3473d1c6a59e",
+  "source_name": "Digital Skills and Jobs Platform (European Commission)",
+  "source_url": "https://digital-skills-jobs.europa.eu/en/latest/events/info-session-two-open-quantum-calls-design-and-enabling-technologies",
+  "es": {
+    "title": "Sesión informativa de Chips JU: convocatorias de diseño de chips cuánticos y tecnologías habilitadoras",
+    "summary": "Sesión en línea de 90 minutos de la Empresa Común Chips (Chips JU) sobre sus dos convocatorias cuánticas abiertas, una sobre diseño de chips cuánticos y otra sobre tecnologías habilitadoras.",
+    "details": [
+      "La sesión se celebra de 13:00 a 14:30 y trata HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA (Quantum Chips Design) y HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA (Quantum Chips: Enabling Technologies). Ponentes de la Comisión Europea y de Chips JU presentan el contexto político, los objetivos y el alcance de cada convocatoria, con un turno de preguntas tras cada presentación."
+    ],
+    "why": "Las empresas de la cadena de suministro cuántica pueden aprovechar los turnos de preguntas para comprobar si su idea encaja en alguno de los dos alcances antes de comprometerse con un consorcio.",
+    "tags": [
+      "Chips JU",
+      "Cuántica",
+      "Semiconductores",
+      "Horizonte Europa"
+    ],
+    "location": "En línea"
+  }
+}
