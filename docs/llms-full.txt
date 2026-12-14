@@ -1,5 +1,68 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## RENEWFM selects eight solar projects with €38.2m in EU grants
+URL: https://news.ullswaterinvestments.com/2026/12/renewfm-eight-solar-projects-38-million-finland-bulgaria/
+Date: 2026-12-11 · Category: Climate & Energy · Source: European Climate, Infrastructure and Environment Executive Agency (CINEA) (https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en)
+
+The 2026 call of the EU Renewable Energy Financing Mechanism funds 500 MW of solar PV in Finland and Bulgaria, including its first project co-located with storage.
+
+- Mechanism: EU Renewable Energy Financing Mechanism (RENEWFM), 2026 call
+- Allocated: €38,182,795.76 to eight solar PV projects
+- Capacity: 500 MW: 400 MW in Finland and 100 MW in Bulgaria
+- Countries: Luxembourg contributing country; Finland and Bulgaria host countries
+- Largest grant: €11.5 million for a 100 MWp plant in Pernik Province (Bulgaria) with a 35 MW / 140 MWh battery
+- Call budget: €54.9 million, launched in March 2026
+
+The European Commission has selected eight solar photovoltaic projects under the 2026 call of the EU Renewable Energy Financing Mechanism (RENEWFM), CINEA announced on 11 December 2026. The projects share €38,182,795.76 in investment grants and together add 500 MW of renewable generation capacity, 400 MW in Finland and 100 MW in Bulgaria. For the first time, the mechanism will also finance renewable installations co-located with energy storage.
+Seven of the projects are in Finland, with grants between €2 million and €8.19 million. They include agrivoltaic plants in Siikajoki and Hartola, which combine power generation with farming, utility-scale and ground-mounted parks in Pyhäjärvi, Siikainen, Imatra and Kajaani, and a 34.7 MW park built on a former car park in Hanko. The single Bulgarian project receives €11.5 million for a 100 MWp ground-mounted installation in Pernik Province paired with a 35 MW / 140 MWh battery able to supply power for four hours.
+RENEWFM was set up by the Commission in 2020 so that Member States can finance renewable projects jointly: contributing countries pay for projects located in host countries. In the 2026 round Luxembourg was the contributing country and Finland and Bulgaria were the hosts. The call opened in March 2026 with €54.9 million for investment grants for ground-mounted solar PV.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: RENEWFM only funds projects in the host countries of each round, so it matters for developers active in those markets rather than for every renewable promoter. The novelty of supporting PV co-located with storage is a useful signal for future rounds: hybrid projects with batteries now fit the mechanism. Developers should follow which countries volunteer as hosts in the next calls, because that decides where projects can apply.
+
+---
+
+## EU launches €15m Grand Challenge on AI-driven vulnerability fixes
+URL: https://news.ullswaterinvestments.com/2026/12/eu-grand-challenge-ai-cybersecurity-vulnerability-remediation-15-million/
+Date: 2026-12-11 · Category: Digital & AI · Source: European Cybersecurity Competence Centre (ECCC) (https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en)
+
+Funded by Digital Europe through the ECCC, the competition will test European AI tools that analyse and fix software vulnerabilities, with support for teams and final prizes.
+
+- Budget: EUR 15 million
+- Programme: Digital Europe Cybersecurity Work Programme 2025-2027, Amendment 4 (version 4.1)
+- Managed by: European Cybersecurity Competence Centre (ECCC)
+- Implementing entities: ECSC Association NGO, Mistral AI, AIT Austrian Institute of Technology and KTH Royal Institute of Technology
+- Support: European Commission technical specifications, with ECCC, ENISA and the Joint Research Centre (JRC)
+- For participants: Selected teams may receive financial support during the competition; prizes for the most successful solutions
+
+The European Cybersecurity Competence Centre (ECCC) announced on 11 December 2026 an EU Grand Challenge on AI-assisted vulnerability analysis and remediation. The EUR 15 million initiative is funded under the Digital Europe Cybersecurity Work Programme and is one of the key actions of the EU Action Plan on Cybersecurity and Artificial Intelligence. Its starting point is a widening gap: AI tools are finding software vulnerabilities faster and faster, while the ability to analyse them, write fixes and roll those fixes out is not keeping up.
+The Grand Challenge will run as an industrial exercise tied to real operational scenarios. Teams, which can combine companies, research organisations, universities and other stakeholders, will tackle demanding cybersecurity tasks, and their solutions will be tested and compared against common benchmarks. They will be expected to show a credible route to deployment, industrialisation and market uptake. Selected teams may receive financial support to develop their solutions during the competition, and the best ones will receive prizes at the end.
+The technical specifications are set by the European Commission, with support from the ECCC, the EU Agency for Cybersecurity (ENISA) and the Joint Research Centre (JRC). The organisation of the competition has been entrusted to the ECSC Association NGO, which leads the European Cybersecurity Challenge, together with Mistral AI, AIT Austrian Institute of Technology and KTH Royal Institute of Technology. The action is set out in Amendment 4 (version 4.1) of the 2025-2027 cybersecurity work programme, adopted by the ECCC Governing Board in October 2026 and revised before publication in December 2026.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is not a classic call for proposals but a competition run by a pre-identified organising consortium, so the opportunity for European cybersecurity and AI companies, start-ups and research teams is to enter as participating teams once the rules are published. The emphasis on industrialisation and market uptake favours teams that already have a working prototype and access to realistic test environments. Results and benchmarks from the challenge are also likely to shape the priorities of future Digital Europe and Horizon Europe cybersecurity calls, so it is worth following even for those who do not compete.
+
+---
+
+## EIB Group and CaixaBank unlock €1.34bn for Spanish SMEs and midcaps
+URL: https://news.ullswaterinvestments.com/2026/12/eib-caixabank-securitisation-1-34-billion-smes-midcaps-spain/
+Date: 2026-12-11 · Category: Spain · Source: European Investment Bank (EIB) (https://www.eib.org/en/press/all/2026-495-eib-group-and-caixabank-mobilise-eur1-34-billion-in-new-financing-to-support-smes-and-midcaps-in-spain)
+
+The EIB and EIF invested €691 million in a CaixaBank securitisation, letting the bank lend around €1.34 billion to SMEs and midcaps, about half in cohesion regions.
+
+- EIB Group investment: €691 million in a CaixaBank securitisation transaction
+- Financing mobilised: Around €1.34 billion, mainly for SMEs and midcaps
+- Cohesion regions: Around 50% of the funds expected
+- EIB role: Anchor investor: around 25% of the total structure and about 43% of the non-retained tranches
+- EIF role: Guarantee embedded in the Class A1 notes, the second such securitisation in Spain
+- Structure: Seven classes of notes and a 14-month replenishment period
+
+The EIB Group, made up of the European Investment Bank (EIB) and the European Investment Fund (EIF), announced on 11 December 2026 that it has invested €691 million in a securitisation transaction by CaixaBank. The deal frees up balance sheet capacity so that the Spanish bank can provide around €1.34 billion in new financing, chiefly to small and medium-sized enterprises and midcaps. About half of the funds are expected to go to companies in cohesion regions.
+The money is meant to cover working capital and liquidity needs and to help firms carry out investment plans that might otherwise be postponed because of higher interest rates. The EIB acts as anchor investor, with an expected share of around 25% of the whole structure and roughly 43% of the tranches that CaixaBank does not retain, which helps place the rest with private investors. The EIF's contribution takes the form of a guarantee embedded directly in the Class A1 notes, making this the second securitisation programme in Spain with that feature.
+The transaction has seven classes of notes, excess spread, pro rata amortisation subject to portfolio performance and a 14-month replenishment period. The EIB Group presents it as support for the EU Savings and Investments Union and for economic, social and territorial cohesion, two of its strategic priorities.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is not a programme companies apply to directly; the extra lending capacity reaches SMEs and midcaps through CaixaBank's ordinary credit channels. Firms with investment plans, especially in cohesion regions, can ask their branch whether new loans are backed by this operation. For innovative companies co-financing grant-funded projects, more bank credit on reasonable terms can help cover the share that public aid does not.
+
+---
+
 ## EIB brings its €500m Space TechEU envelope to Spanish banks
 URL: https://news.ullswaterinvestments.com/2026/12/eib-space-techeu-500-million-envelope-spanish-banks/
 Date: 2026-12-10 · Category: Spain · Source: European Investment Bank (EIB) (https://www.eib.org/en/press/all/2026-490-eib-brings-together-european-institutions-and-spanish-banks-to-unlock-new-financing-for-the-space-sector)
@@ -951,65 +1014,5 @@ CDTI Innovación and the Korea Institute of Energy Technology Evaluation and Pla
 Each country funds its own participants. Spanish companies are funded through CDTI's international collaborative R&D tools, and Spanish non-business entities can take part as subcontractors or with their own resources. The joint application, with an English application form and a signed consortium agreement, must be submitted by 2 February 2027, and each Spanish company must also file its national aid application by 9 February 2027.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Korea is one of the world's leading markets for grid and hydrogen technologies. Bilateral calls like KSEI give Spanish companies CDTI funding on favourable terms while opening that market, but partners must be found early: CDTI recommends contacting the agencies as soon as possible.
-
----
-
-## CDTI awards €7.5m in ERDF grants to 19 interregional knowledge-transfer networks
-URL: https://news.ullswaterinvestments.com/2026/12/cdti-innovation-transfer-ecosystems-2025-7-5-million-19-networks/
-Date: 2026-12-02 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/el-cdti-innovacion-destina-75-millones-19-redes-interregionales-de-transferencia-de)
-
-The Ecosistemas de Innovación y Transferencia 2025 call funds 19 of 65 proposals across 15 regions, with Andalusia receiving the largest share.
-
-- Call: Ecosistemas de Innovación y Transferencia 2025 (CDTI Innovación)
-- Grants: €7.5 million for 19 interregional actions (call budget €11.4 million)
-- Selection: 19 of 65 proposals
-- Fund: ERDF; Complementary Knowledge Transfer Plan, State Plan 2024–2027
-- Regions: 15; Andalusia 37.8% (about €2.85m), Castilla-La Mancha 11.3%, Extremadura 10.6%
-- Resolved: 30 November 2026
-
-CDTI Innovación has published the final resolution of its 2025 Innovation and Transfer Ecosystems call, awarding €7.5 million in ERDF-co-funded grants to 19 interregional actions selected from 65 proposals. The call, with a total budget of €11.4 million, is part of the Complementary Knowledge Transfer Plan under Spain's State Research Plan 2024–2027.
-The networks connect regional innovation ecosystems so that knowledge is transferred and put to use across regions, with attention to social and territorial cohesion. Aid reaches 15 autonomous communities. Andalusia receives the largest share (37.79%, about €2.85 million) and the most participations, followed by Castilla-La Mancha (11.28%), Extremadura (10.58%) and Catalonia (7.25%). The just ecological transition of the agri-food system takes 43.7% of the aid, across seven projects.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: interregional transfer networks are a training ground for the kind of multi-actor consortia that Horizon Europe and Interreg reward. Universities, technology centres and companies in these networks should use them to prepare joint EU proposals.
-
----
-
-## CDTI approves €41m for 64 business R&D projects, 27 co-funded by the ERDF
-URL: https://news.ullswaterinvestments.com/2026/12/cdti-council-november-2026-41-million-64-projects/
-Date: 2026-12-02 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/consejo-cdti-innovacion-destina-41-millones-euros-64-proyectos-idi-empresarial)
-
-CDTI Innovación's November council backs 64 company projects worth €51.4 million, with an €8.09 million non-refundable tranche and 41 SMEs among the beneficiaries.
-
-- Approved by: CDTI Innovación Governing Council (November 2026)
-- CDTI contribution: €41.09 million (about 80% of €51.35m budgets)
-- Non-refundable tranche: €8.09 million
-- Projects: 64 loans: 32 R&D, 13 LDE, 8 LIC, 3 dual-use, 6 Red Cervera, 2 fisheries/aquaculture
-- Companies: 64, of which 41 SMEs and 21 first-time CDTI beneficiaries
-- EU co-funding: 27 operations with ERDF (POPE 2021–2027); 2 with EMFAF
-
-The Governing Council of CDTI Innovación, Spain's innovation agency, has approved 64 new R&D&I projects with total budgets of €51.35 million. CDTI will contribute €41.09 million in loans, including a non-refundable tranche of €8.09 million. Of the 64 participating companies, 41 are SMEs and 21 receive CDTI funding for the first time.
-By instrument, the council approved 32 R&D projects, 13 under the Línea Directa de Expansión, 8 under the Línea Directa de Innovación, 6 Red Cervera projects with technology centres, 3 dual-use R&D projects and 2 fisheries and aquaculture projects. Twenty-seven operations are co-financed by the ERDF through the Multi-Regional Programme for Spain 2021–2027, which allows a non-refundable tranche of up to 30% regardless of company size; Murcia (8) and Catalonia (4) have the most. Two more are co-financed by the EMFAF in Castile and León and Asturias. Catalonia leads overall with 18 operations, followed by Madrid and Murcia with 10 each.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: CDTI's monthly councils show that its standing instruments keep running all year, unlike calls with fixed deadlines. Companies with an R&D or innovation project can apply at any time, and those in regions with ERDF co-funding can obtain a larger non-refundable share.
-
----
-
-## Basque industrial cybersecurity aid reaches €14m after 1,068 applications
-URL: https://news.ullswaterinvestments.com/2026/12/basque-industrial-cybersecurity-programme-14-million-1068-applications/
-Date: 2026-12-02 · Category: Digital & AI · Source: SPRI – Basque Business Development Agency (https://www.spri.eus/es/blog/ciberseguridad/las-empresas-industriales-vascas-movilizan-24-millones-en-inversion-en-ciberseguridad-industrial-gracias-al-apoyo-del-gobierno-vasco/)
-
-The Basque Government raised its industrial cybersecurity programme by more than 25%, mobilising about €24 million of investment by industrial companies.
-
-- Programme: Programa de Ciberseguridad Industrial (SPRI, Basque Government)
-- Aid: €14 million, more than 25% above the initial budget
-- Applications: 1,068
-- Investment: About €24 million in industrial cybersecurity projects
-- Context: Part of the Basque 'industrial shield' measures
-- Published: 1 December 2026
-
-Basque industrial companies have proposed cybersecurity projects worth about €24 million under the Basque Government's 2026 Industrial Cybersecurity Programme, managed by the SPRI agency. Demand reached 1,068 applications, and the government raised the aid by more than 25% over the budgeted amount, to €14 million, as part of its 'industrial shield' measures.
-The programme supports companies in protecting their industrial systems and operational technology against cyber threats. SPRI published the results around International Cybersecurity Day on 30 November; the next call has not yet been announced.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the high demand shows that cybersecurity is now a mainstream investment for industrial SMEs, helped by NIS2 and supply-chain requirements. Companies that missed this round should prepare a risk assessment and project plan so they can apply quickly when the 2027 call opens.
 
 ---
