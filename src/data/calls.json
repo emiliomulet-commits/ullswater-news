@@ -585,6 +585,25 @@
    "title": "TV and online content Fiction projects",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-tvonline-3"
   },
+  "DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION": {
+   "budget": "€2.5M (topic total)",
+   "code": "DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION",
+   "deadline": "2027-03-16",
+   "first_seen": "2026-12-14",
+   "keywords": [
+    "EU Kids Act",
+    "age verification",
+    "proof of age attestations",
+    "protection of minors online",
+    "regulatory framework"
+   ],
+   "last_seen": "2026-12-14",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Coordination and collaboration for deployment of  proof of age attestations for minors across the EU",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-2027-bestuse-kids-11-age-verification"
+  },
   "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME": {
    "budget": "≈ €3M–€5M / project",
    "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME",
@@ -8293,5 +8312,5 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/socpl-2026-info-repr"
   }
  },
- "feed_updated": "2026-12-14T07:02:13.266Z"
+ "feed_updated": "2026-12-14T22:41:11.271Z"
 }
