@@ -1,0 +1,101 @@
+{
+  "slug": "eurohpc-ai-factories-software-stack-open-source-20-million",
+  "date": "2026-12-08",
+  "category": "digital-ai",
+  "title": "EuroHPC opens €20m call for an open-source AI Factories platform",
+  "dek": "The Horizon Europe call seeks a sovereign, interoperable AI software stack for Europe's AI Factories. Proposals are due on 6 April 2027.",
+  "key_facts": [
+    [
+      "Call",
+      "HORIZON-JU-EUROHPC-2026-AIFSW-15"
+    ],
+    [
+      "Programme",
+      "Horizon Europe, EuroHPC Joint Undertaking"
+    ],
+    [
+      "Indicative budget",
+      "EUR 20 million"
+    ],
+    [
+      "Opening date",
+      "2 December 2026"
+    ],
+    [
+      "Deadline",
+      "6 April 2027, 17:00"
+    ],
+    [
+      "Submission",
+      "Single-stage"
+    ]
+  ],
+  "body": [
+    "The EuroHPC Joint Undertaking announced on 8 December 2026 a call for proposals to build a common software platform for Europe's AI Factories. The call, HORIZON-JU-EUROHPC-2026-AIFSW-15, is funded under Horizon Europe with an indicative budget of EUR 20 million. It opened on 2 December 2026, and proposals must be submitted in a single stage by 6 April 2027 at 17:00.",
+    "The goal is an AI software stack that is sovereign, open-source and interoperable, and that supports the machine learning lifecycle from data preparation to inference across federated EuroHPC resources. The work covers infrastructure management, resource orchestration, AI middleware, data management, model deployment, security and benchmarking, as well as user interfaces. The platform has to connect with the EuroHPC Federation Platform, run on different European computing and AI hardware, and leave room for agentic AI and, later on, quantum computing.",
+    "Applicants are asked for more than code. Proposals need a reference architecture, a development and release plan and a business plan, together with arrangements for maintenance, governance and long-term sustainability. The software must be tested in operational conditions and released under open-source licences through a repository under EU control."
+  ],
+  "why": "Ullswater Investments analysis: the call suits consortia that combine supercomputing centres, open-source software companies, MLOps and cybersecurity specialists and research groups with production experience, because operation and maintenance weigh as much as the research. For software SMEs, the business plan requirement is the point to prepare early: the code will be open, so the revenue model has to come from services, support or integration. Before building the consortium, check the topic page on the Funding & Tenders Portal for the funding rate and eligibility conditions, which the announcement does not detail.",
+  "tags": [
+    "EuroHPC",
+    "AI Factories",
+    "Horizon Europe",
+    "Artificial intelligence",
+    "Open source",
+    "Supercomputing"
+  ],
+  "calls": [
+    "HORIZON-JU-EUROHPC-2026-AIFSW-15"
+  ],
+  "source_name": "EuroHPC Joint Undertaking",
+  "source_url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-launches-call-develop-sovereign-open-source-ai-software-platform-europes-ai-factories-2026-12-08_en",
+  "es": {
+    "title": "EuroHPC: 20 millones para el software abierto de las fábricas de IA",
+    "dek": "La convocatoria de Horizonte Europa busca una plataforma de software de IA soberana e interoperable para las fábricas de IA europeas. Plazo: 6 de abril de 2027.",
+    "key_facts": [
+      [
+        "Convocatoria",
+        "HORIZON-JU-EUROHPC-2026-AIFSW-15"
+      ],
+      [
+        "Programa",
+        "Horizonte Europa, Empresa Común EuroHPC"
+      ],
+      [
+        "Presupuesto indicativo",
+        "20 millones de euros"
+      ],
+      [
+        "Apertura",
+        "2 de diciembre de 2026"
+      ],
+      [
+        "Plazo",
+        "6 de abril de 2027, 17:00"
+      ],
+      [
+        "Presentación",
+        "Una sola fase"
+      ]
+    ],
+    "body": [
+      "La Empresa Común EuroHPC anunció el 8 de diciembre de 2026 una convocatoria de propuestas para crear una plataforma de software común para las fábricas de IA europeas. La convocatoria, HORIZON-JU-EUROHPC-2026-AIFSW-15, se financia con cargo a Horizonte Europa y tiene un presupuesto indicativo de 20 millones de euros. Se abrió el 2 de diciembre de 2026 y las propuestas deben presentarse, en una sola fase, hasta el 6 de abril de 2027 a las 17:00.",
+      "El objetivo es un conjunto de software de IA soberano, de código abierto e interoperable, que dé soporte al ciclo de vida del aprendizaje automático, desde la preparación de los datos hasta la inferencia, en los recursos federados de EuroHPC. El trabajo abarca la gestión de la infraestructura, la orquestación de recursos, el middleware de IA, la gestión de datos, el despliegue de modelos, la seguridad y la evaluación comparativa, además de las interfaces de usuario. La plataforma tiene que conectarse con la EuroHPC Federation Platform, funcionar en distintos equipos europeos de computación y de IA, y dejar espacio para la IA agéntica y, más adelante, la computación cuántica.",
+      "A los solicitantes se les pide algo más que código. Las propuestas necesitan una arquitectura de referencia, un plan de desarrollo y publicación de versiones y un plan de negocio, junto con medidas de mantenimiento, gobernanza y sostenibilidad a largo plazo. El software debe probarse en condiciones operativas y publicarse con licencias de código abierto en un repositorio bajo control de la UE."
+    ],
+    "why": "Análisis de Ullswater Investments: la convocatoria encaja con consorcios que combinen centros de supercomputación, empresas de software de código abierto, especialistas en MLOps y ciberseguridad y grupos de investigación con experiencia en producción, porque la operación y el mantenimiento pesan tanto como la investigación. Para las pymes de software, el plan de negocio es el punto que conviene preparar pronto: el código será abierto, así que el modelo de ingresos tiene que venir de los servicios, el soporte o la integración. Antes de formar el consorcio, conviene consultar en la página del tema del Funding & Tenders Portal la tasa de financiación y las condiciones de admisibilidad, que el anuncio no detalla.",
+    "tags": [
+      "EuroHPC",
+      "Fábricas de IA",
+      "Horizonte Europa",
+      "Inteligencia artificial",
+      "Código abierto",
+      "Supercomputación"
+    ],
+    "action_label": "Ver la página oficial de la convocatoria"
+  },
+  "action": {
+    "label": "See the official call page",
+    "url": "https://www.eurohpc-ju.europa.eu/development-artificial-intelligence-factories-software-stack_en"
+  }
+}

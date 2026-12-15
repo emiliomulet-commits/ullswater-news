@@ -104,6 +104,26 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## Spain clears CETEDEX contracts: €70.7m test field, €50m AI centre
+URL: https://news.ullswaterinvestments.com/2026/12/spain-cetedex-70-7-million-test-field-50-million-ai-data-centre/
+Date: 2026-12-09 · Category: Spain · Source: La Moncloa – Council of Ministers, 9 December 2026 (in Spanish) (https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2026/20261209-referencia-rueda-de-prensa-ministros.aspx)
+
+The Council of Ministers authorised two defence contracts at the CETEDEX technology centre, covering dual-use testing of autonomous vehicles, counter-drone systems and AI.
+
+- Authorised by: Council of Ministers, 9 December 2026
+- Advanced test field, Phase 1: Estimated value EUR 70,702,637.95
+- Test field duration: 18 months
+- AI Centre data centre: Estimated value EUR 50,000,000
+- Data centre duration: 24 months
+- Focus: Dual-use: autonomous and connected vehicles, counter-drone defence, AI
+
+Spain's Council of Ministers authorised on 9 December 2026 two Ministry of Defence contracts for CETEDEX, its technology development and testing centre. The first covers the construction of Phase 1 of the advanced test field, with an estimated value of EUR 70,702,637.95 and a duration of 18 months. The second is for the data processing centre of the CETEDEX Artificial Intelligence Centre, with an estimated value of EUR 50,000,000 and a duration of 24 months.
+The test field will add new services on the main campus to develop and try out dual-use technologies in three areas: autonomous and connected vehicles, counter-drone defence and artificial intelligence. The data centre contract includes design, supply and installation, and is meant to give the AI Centre the technical means to develop and test AI solutions, with support for commissioning and maintenance.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: these are public contracts, not grants, so the immediate opportunity is for construction, engineering, computing and integration companies, including SMEs that can enter as subcontractors or in joint ventures. Authorisation by the Council of Ministers is a step before the award, so interested companies should follow the State's public procurement platform for the tender documents. In the longer term, a national site for testing autonomous systems, counter-drone technology and AI is a useful asset for consortia preparing European Defence Fund or dual-use proposals, which need credible validation environments.
+
+---
+
 ## ERC adds €530m to its 2027 Plus, Starting and Consolidator calls
 URL: https://news.ullswaterinvestments.com/2026/12/erc-530-million-plus-starting-consolidator-2027/
 Date: 2026-12-09 · Category: Horizon Europe · Source: European Research Council (ERC) (https://erc.europa.eu/news-events/news/additional-eu700-million-funding-three-erc-2027-grant-competitions)
@@ -125,6 +145,27 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## CDTI's Innvierte commits €237.4m to 19 co-investments and 5 funds
+URL: https://news.ullswaterinvestments.com/2026/12/cdti-innvierte-237-million-19-co-investments-5-funds/
+Date: 2026-12-09 · Category: Spain · Source: CDTI Innovación – press release (PDF, in Spanish) (https://www.cdti.es/sites/default/files/2026-12/20261209_nota_de_prensa-compromisos_aprobados_oct-nov26.pdf)
+
+The October and November commitments put €81.4m into companies and up to €156m into venture vehicles, taking Innvierte's total for the year to €1,285.9m.
+
+- Total commitment: EUR 237.4 million (October and November 2026)
+- Co-investments: 19, for EUR 81.4 million
+- Strategic co-investments: 2, for EUR 54.9 million
+- Investment vehicles: 5, for up to EUR 156 million
+- Committed so far this year: EUR 1,285.9 million
+- Approved private investors: 205, of which 169 active
+
+Innvierte, the equity investment arm of Spain's innovation agency CDTI, approved commitments of EUR 237.4 million in October and November 2026, according to a CDTI press release dated 9 December 2026. The money is split between 19 direct co-investments, worth EUR 81.4 million, and five investment vehicles that will receive up to EUR 156 million. Innvierte's direct and indirect commitments so far this year reach EUR 1,285.9 million.
+Two strategic co-investments take EUR 54.9 million of the direct line. One of the 19 operations is a first investment and the other 18 are follow-ons in companies already in the portfolio. Bio, health and agri-food leads with seven companies and EUR 56.5 million, ahead of industry with six companies and EUR 21.2 million. The non-strategic deals are made alongside 26 approved investors, which contribute EUR 29.5 million.
+On the fund side, two generalist vehicles account for EUR 66.0 million, one in bio, health and agri-food for EUR 45.0 million, one in industry for EUR 30.0 million and one in ICT for EUR 15.0 million. Five more private investors were approved, bringing the list to 205, of which 169 are active. The release also notes that Innvierte's contribution to the Deep Start programme rises from EUR 300 million to EUR 400 million, for a combined programme commitment of EUR 470.7 million.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Innvierte invests alongside approved private investors, so for a Spanish technology company the practical route is to bring a lead investor that is already on the list or willing to join it. The weight of follow-on rounds in this batch shows that getting in early matters, since portfolio companies are the ones returning for more capital. Companies that have won CDTI or EIC grants can use that technical validation to open the equity conversation, and the newly backed funds are worth adding to the fundraising pipeline.
+
+---
+
 ## MSCA Choose Europe for Science 2027 call opens with €51.32m
 URL: https://news.ullswaterinvestments.com/2026/12/msca-choose-europe-for-science-2027-call-open-51-million/
 Date: 2026-12-08 · Category: Horizon Europe · Source: European Research Executive Agency (REA) – European Commission (https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-curie-actions/msca-choose-europe-science_en)
@@ -143,6 +184,27 @@ The scheme aims to help researchers build their scientific careers in Europe, gi
 Proposals must be submitted by 6 April 2027. According to the REA timeline, applicants will learn in September 2027 whether they have been selected, grant agreements for successful projects will be signed in December 2027 and projects will start in January 2028. Full conditions are published on the EU Funding & Tenders Portal.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: with roughly four months until the deadline, the time to start is now: reading the full conditions on the Funding & Tenders Portal, checking who in the organisation must approve the application and designing the career offer for the researchers to be recruited. Because the scheme rewards international, interdisciplinary and intersectoral experience, proposals that show concrete links with partners in other countries and sectors, and a credible long-term career path in Europe, are likely to stand out.
+
+---
+
+## EuroHPC opens €20m call for an open-source AI Factories platform
+URL: https://news.ullswaterinvestments.com/2026/12/eurohpc-ai-factories-software-stack-open-source-20-million/
+Date: 2026-12-08 · Category: Digital & AI · Source: EuroHPC Joint Undertaking (https://www.eurohpc-ju.europa.eu/eurohpc-ju-launches-call-develop-sovereign-open-source-ai-software-platform-europes-ai-factories-2026-12-08_en)
+
+The Horizon Europe call seeks a sovereign, interoperable AI software stack for Europe's AI Factories. Proposals are due on 6 April 2027.
+
+- Call: HORIZON-JU-EUROHPC-2026-AIFSW-15
+- Programme: Horizon Europe, EuroHPC Joint Undertaking
+- Indicative budget: EUR 20 million
+- Opening date: 2 December 2026
+- Deadline: 6 April 2027, 17:00
+- Submission: Single-stage
+
+The EuroHPC Joint Undertaking announced on 8 December 2026 a call for proposals to build a common software platform for Europe's AI Factories. The call, HORIZON-JU-EUROHPC-2026-AIFSW-15, is funded under Horizon Europe with an indicative budget of EUR 20 million. It opened on 2 December 2026, and proposals must be submitted in a single stage by 6 April 2027 at 17:00.
+The goal is an AI software stack that is sovereign, open-source and interoperable, and that supports the machine learning lifecycle from data preparation to inference across federated EuroHPC resources. The work covers infrastructure management, resource orchestration, AI middleware, data management, model deployment, security and benchmarking, as well as user interfaces. The platform has to connect with the EuroHPC Federation Platform, run on different European computing and AI hardware, and leave room for agentic AI and, later on, quantum computing.
+Applicants are asked for more than code. Proposals need a reference architecture, a development and release plan and a business plan, together with arrangements for maintenance, governance and long-term sustainability. The software must be tested in operational conditions and released under open-source licences through a repository under EU control.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the call suits consortia that combine supercomputing centres, open-source software companies, MLOps and cybersecurity specialists and research groups with production experience, because operation and maintenance weigh as much as the research. For software SMEs, the business plan requirement is the point to prepare early: the code will be open, so the revenue model has to come from services, support or integration. Before building the consortium, check the topic page on the Funding & Tenders Portal for the funding rate and eligibility conditions, which the announcement does not detail.
 
 ---
 
@@ -954,65 +1016,5 @@ For the first time the Commission proposes binding rules to protect researchers'
 On governance, an ERA Strategic Agenda would set shared priorities every five years, national research and innovation plans of at least four years would be encouraged, and links with the European Semester would be strengthened to make investment more predictable. A companion ERA Talent proposal amends the Students and Researchers Directive to speed up visas and residence permits for international researchers funded by EU programmes and to ease their mobility within EU projects. The Commission stresses that Member States keep responsibility for organising their own research systems.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the ERA Act does not create new funding, but it shapes the framework in which national and EU research money is planned. Multiannual national plans and a shared strategic agenda could make national co-funding of joint calls and partnerships more predictable. Universities, research centres and companies hiring international researchers for EU-funded projects should follow the ERA Talent proposal, as faster permits would ease recruitment for consortia.
-
----
-
-## CDTI-SOST opens 39th Brussels specialisation programme for EU R&I managers
-URL: https://news.ullswaterinvestments.com/2026/12/cdti-sost-brussels-peg-39-eu-rd-managers-2027/
-Date: 2026-12-02 · Category: Horizon Europe · Source: Horizonte Europa (Spanish portal) (https://www.horizonteeuropa.es/abierto-el-plazo-para-participar-en-la-39a-edicion-del-programa-de-especializacion-de-gestores-en)
-
-Up to ten experienced Spanish R&I managers can spend three weeks in Brussels in early 2027 working on the 2027 calls and FP10; expressions of interest close on 14 January.
-
-- Programme: Programa de Especialización de Gestores (PEG), 39th edition
-- Organiser: CDTI-SOST office in Brussels
-- Dates: 22 February – 12 March 2027, Brussels
-- Places: Up to 10 managers
-- Profile: Managers with EU experience from organisations with strong potential in Horizon Europe Pillar II and the EIC
-- Deadline: 14 January 2027, 12:00
-
-CDTI's Spanish Office for Science and Technology in Brussels (SOST) has opened applications for the 39th edition of its Programa de Especialización de Gestores (PEG), a three-week stay in Brussels from 22 February to 12 March 2027 for experienced managers of EU research and innovation programmes. This edition focuses on the 2027 Horizon Europe calls and the debate on the next Framework Programme (FP10).
-The first ten days combine a compulsory training agenda with speakers from CDTI, the European Commission and other European bodies. For the rest of the stay, each manager follows an individual agenda of meetings, contacts and events, supervised by SOST staff. Up to ten candidates will be selected, with priority for organisations with critical mass and strong potential in Pillar II and the EIC. CDTI does not provide additional funding. Expressions of interest are due by 14 January 2027 at 12:00.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: time in Brussels during the preparation of the last Horizon Europe calls and the FP10 negotiations is a direct way to build contacts with Commission officers and future consortium partners. Organisations that plan to coordinate Pillar II proposals should consider nominating a manager.
-
----
-
-## CDTI seeks Spanish companies for bilateral R&D projects with China and Brazil
-URL: https://news.ullswaterinvestments.com/2026/12/cdti-partner-searches-china-chineka-brazil-sao-paulo/
-Date: 2026-12-02 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/cdti-innovacion-busqueda-empresa-espanola-colaboracion-china-chineka-tecnologias-geofisicas-recuperacion-suelos-contaminados)
-
-Two partner searches: soil remediation with geophysical monitoring for the CHINEKA Spain–China call, and AI-assisted 3D printing of personalised medicines with a São Paulo company.
-
-- China project: Non-invasive geophysical techniques to characterise and monitor contaminated-soil remediation
-- China partners: Shandong University and BCEG Environmental Remediation (BCEER)
-- China programme: 8th CHINEKA Spain–China bilateral call (or the next one)
-- Brazil project: AI-assisted platform for 3D printing of personalised oral medicines
-- Brazil partner: 593iCAN Soluções em Impressão 3D (São Paulo)
-- Contacts: china@cdti.es; brasil@cdti.es
-
-CDTI Innovación has published two searches for Spanish companies to join bilateral R&D projects. In the first, Shandong University and BCEG Environmental Remediation are preparing a proposal for the 8th CHINEKA Spain–China call on non-invasive geophysical techniques, such as electrical resistivity tomography and induced polarisation, to characterise contaminated sites and monitor in-situ decontamination. They are looking for Spanish environmental engineering and remediation firms, geophysical and monitoring instrument makers, and hydrogeological modelling companies; the technical contact is at Eurecat.
-In the second, the São Paulo company 593iCAN, which makes software and semi-solid extrusion printers for personalised medicines, seeks a Spanish partner to co-develop a platform that adds sensors, real-time data and AI to simplify set-up and optimise production of personalised oral doses. The project could be submitted to the Spain–State of São Paulo bilateral R&D cooperation programme. In both cases, Spanish partners would be funded by CDTI through its international R&D instruments.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: CDTI partner searches are a low-cost way into international projects: the foreign partner and the call are already identified, and CDTI funds the Spanish side. Companies with matching capabilities should reply quickly, because consortia close early.
-
----
-
-## CDTI and KETEP open Spain–Korea KSEI call on renewables, hydrogen and grids
-URL: https://news.ullswaterinvestments.com/2026/12/cdti-ketep-spain-korea-ksei-energy-call-2027/
-Date: 2026-12-02 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/abierta-llamada-cooperacion-tecnologica-espana-corea-ksei-energia-renovable-hidrogeno-redes-electricas)
-
-Spanish and Korean companies can apply together for R&D projects in solar, wind, hydrogen and electricity grids; the international deadline is 2 February 2027.
-
-- Programme: Korea-Spain Energy Innovation Programme (KSEI)
-- Agencies: CDTI Innovación (Spain) and KETEP (Korea)
-- Topics: Solar and wind energy, hydrogen, electricity grids
-- Consortium: At least one independent Spanish company and one Korean company
-- Funding: Each country funds its own participants; in Spain through CDTI's international R&D projects
-- Deadlines: International application 2 February 2027; Spanish national application 9 February 2027
-
-CDTI Innovación and the Korea Institute of Energy Technology Evaluation and Planning (KETEP) have opened the 2026–2027 call of the Korea-Spain Energy Innovation Programme (KSEI). It supports market-oriented R&D projects in solar and wind energy, hydrogen and electricity grids, carried out by consortia with at least one Spanish and one Korean company. Projects last 36 months, with a planned start from 1 July 2027, and no single country or partner may take more than 70% of the budget.
-Each country funds its own participants. Spanish companies are funded through CDTI's international collaborative R&D tools, and Spanish non-business entities can take part as subcontractors or with their own resources. The joint application, with an English application form and a signed consortium agreement, must be submitted by 2 February 2027, and each Spanish company must also file its national aid application by 9 February 2027.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Korea is one of the world's leading markets for grid and hydrogen technologies. Bilateral calls like KSEI give Spanish companies CDTI funding on favourable terms while opening that market, but partners must be found early: CDTI recommends contacting the agencies as soon as possible.
 
 ---
