@@ -1464,6 +1464,58 @@
    "title": "Erasmus + Teacher Academies",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pex-teach-aca"
   },
+  "ERASMUS-EDU-2027-POL-EXP-CB": {
+   "budget": "€30M (topic total)",
+   "code": "ERASMUS-EDU-2027-POL-EXP-CB",
+   "deadline": "2027-03-11",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "Advisory and support services",
+    "Capacity building",
+    "European policy experimentations",
+    "School improvement"
+   ],
+   "last_seen": "2026-12-16",
+   "listed": true,
+   "opens": "2026-12-16",
+   "status": "open",
+   "title": "Capacity building for advisory and support services on evidence-based school improvement",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-cb"
+  },
+  "ERASMUS-EDU-2027-POL-EXP-T01-EdTech": {
+   "budget": "€5M (topic total)",
+   "code": "ERASMUS-EDU-2027-POL-EXP-T01-EdTech",
+   "deadline": "2027-03-11",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "Education technology (EdTech)",
+    "European policy experimentations",
+    "European quality assurance"
+   ],
+   "last_seen": "2026-12-16",
+   "listed": true,
+   "opens": "2026-12-16",
+   "status": "open",
+   "title": "Developing a European quality assurance framework for educational technology (EdTech)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-t01-edtech"
+  },
+  "ERASMUS-EDU-2027-POL-EXP-T02-AI": {
+   "budget": "€5M (topic total)",
+   "code": "ERASMUS-EDU-2027-POL-EXP-T02-AI",
+   "deadline": "2027-03-11",
+   "first_seen": "2026-12-16",
+   "keywords": [
+    "Artificial Intelligence (AI) in education",
+    "Compulsory education",
+    "European policy experimentations"
+   ],
+   "last_seen": "2026-12-16",
+   "listed": true,
+   "opens": "2026-12-16",
+   "status": "open",
+   "title": "ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-t02-ai"
+  },
   "ERASMUS-EDU-2027-VIRT-EXCH-NE": {
    "budget": "€1.3M (topic total)",
    "code": "ERASMUS-EDU-2027-VIRT-EXCH-NE",
@@ -8310,7 +8362,20 @@
    "status": "open",
    "title": "SOCPL-2026-INFO-REPR",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/socpl-2026-info-repr"
+  },
+  "UCPM-2027-RESPONSE-IBA": {
+   "budget": "€29.7M (topic total)",
+   "code": "UCPM-2027-RESPONSE-IBA",
+   "deadline": "2027-01-05",
+   "first_seen": "2026-12-16",
+   "keywords": [],
+   "last_seen": "2026-12-16",
+   "listed": true,
+   "opens": "2026-12-16",
+   "status": "open",
+   "title": "UCPM response emergency actions",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ucpm-2027-response-iba"
   }
  },
- "feed_updated": "2026-12-16T06:54:47.035Z"
+ "feed_updated": "2026-12-16T15:58:58.442Z"
 }
