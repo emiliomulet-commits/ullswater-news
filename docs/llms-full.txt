@@ -1,5 +1,46 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## SAFE pays over €2.1bn to Latvia, Lithuania and Romania
+URL: https://news.ullswaterinvestments.com/2026/12/safe-2-1-billion-payments-latvia-lithuania-romania/
+Date: 2026-12-15 · Category: EIC, Defence & Equity · Source: European Commission – Defence Industry and Space (DG DEFIS) (https://defence-industry-space.ec.europa.eu/latvia-lithuania-and-romania-receive-payments-worth-over-eur21-billion-under-safe-instrument-2026-12-15_en)
+
+The Commission made new SAFE defence loan payments on 15 December 2026: almost €995 million to Romania, €876.5 million to Lithuania and €232.4 million to Latvia.
+
+- Instrument: Security Action for Europe (SAFE), €150 billion in loans to Member States
+- Paid on 15 December 2026: Over €2.1 billion
+- Romania: Almost €995 million; almost €3.5 billion in 2026, 20% of its almost €16.8 billion allocation
+- Lithuania: €876.5 million; over €1.8 billion in 2026, 28.6% of its over €6.3 billion allocation
+- Latvia: €232.4 million; over €757 million in 2026, 21.6% of its almost €3.5 billion allocation
+
+Latvia, Lithuania and Romania received payments worth more than €2.1 billion on 15 December 2026 under Security Action for Europe (SAFE), the EU's €150 billion defence loan instrument, the European Commission announced. Romania received the largest amount, almost €995 million, followed by Lithuania with €876.5 million and Latvia with €232.4 million.
+With these transfers, Romania has received almost €3.5 billion in 2026, equal to 20% of its total allocation of almost €16.8 billion. Lithuania has received over €1.8 billion, or 28.6% of an allocation of more than €6.3 billion, and Latvia over €757 million, or 21.6% of almost €3.5 billion.
+SAFE mainly finances joint procurement of EU-produced equipment such as ammunition, missiles, air defence and ground combat systems. The Commission raises the money on the financial markets and lends it to Member States, which repay the loans. The instrument is part of the ReArm Europe/Readiness 2030 plan, which aims to unlock over €800 billion in defence investment across the EU.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: SAFE is not a grant that companies can apply for. The loans go to governments, and the business opportunity lies in the contracts they sign with them. Payments reaching the treasuries of the eastern flank suggest that procurement there is moving from planning to execution, and most of the allocation of these three countries is still to be paid. Suppliers of components, electronics, software or services should follow the national procurement agencies and approach the prime contractors likely to lead joint purchases, checking early that their production in the EU can support those bids.
+
+---
+
+## Horizon Europe opens €184m for clean transport and battery research
+URL: https://news.ullswaterinvestments.com/2026/12/horizon-europe-cluster-5-184-million-transport-batteries-calls/
+Date: 2026-12-15 · Category: Horizon Europe · Source: European Climate, Infrastructure and Environment Executive Agency (CINEA) (https://cinea.ec.europa.eu/news-events/news/horizon-europe-eur184-million-available-new-clean-transport-mobility-and-battery-research-projects-2026-12-15_en)
+
+Two Cluster 5 calls with 13 topics on aviation, shipping, road transport and next-generation batteries are open; the first deadline is 14 April 2027.
+
+- Programme: Horizon Europe, Cluster 5, 2027 Work Programme
+- Total budget: €184 million across two calls
+- Single-stage call: HORIZON-CL5-2027-03: €131 million, 11 topics
+- Two-stage call: HORIZON-CL5-2027-04-Two-Stage: €53 million, 2 topics
+- Opened: 15 December 2026
+- Deadlines: 14 April 2027 (both calls; first stage for the two-stage call) and 7 October 2027 (second stage)
+
+Two new Horizon Europe calls under Cluster 5 opened on 15 December 2026, with €184 million in EU funding for research on road, air and waterborne transport and on next-generation batteries. They are part of the 2027 Work Programme and are managed by the European Climate, Infrastructure and Environment Executive Agency (CINEA).
+The larger call, HORIZON-CL5-2027-03, has €131 million for 11 topics and closes on 14 April 2027. Shipping features strongly, with topics on fuel consumption, electric ship operations and battery life, autonomous vessels, the environmental impact of waterborne transport and nuclear energy for shipping. The road topics cover electric powertrains for heavy-duty vehicles, electric vehicle fires, zero-emission long-distance buses and coaches, and the circular economy for electric mobility. Aviation completes the list, with more sustainable aircraft and air quality and noise around airports.
+The second call, HORIZON-CL5-2027-04-Two-Stage, has €53 million for two topics: quieter, ultra-efficient aircraft, and next-generation batteries based on innovative materials. First-stage proposals are due on 14 April 2027 and second-stage proposals on 7 October 2027. Several topics are linked to European partnerships: ZEWT for waterborne transport, 2ZERO for road transport, and BATT4EU and IAM4EU for batteries. Applications go through the EU Funding & Tenders Portal, where the documents for each topic set out the requirements.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: both calls share the same spring deadline, but they ask for different preparation. The single-stage call needs a complete proposal, with a closed consortium, work plan and budget, so partner search should start now. In the two-stage call the first step is lighter, which suits teams with a strong battery or aircraft concept whose consortium is still taking shape. Companies in shipping, heavy-duty vehicles, electric vehicle safety or battery recycling should read the partnership-linked topics first and check the roadmaps of those partnerships, because they usually explain what the topic authors expect.
+
+---
+
 ## RENEWFM selects eight solar projects with €38.2m in EU grants
 URL: https://news.ullswaterinvestments.com/2026/12/renewfm-eight-solar-projects-38-million-finland-bulgaria/
 Date: 2026-12-11 · Category: Climate & Energy · Source: European Climate, Infrastructure and Environment Executive Agency (CINEA) (https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en)
@@ -976,45 +1017,5 @@ The European Investment Bank has signed a €40 million loan with GAM, a Spanish
 The money will fund four areas: remanufacturing and refurbishment of machinery, including GAM's Reviver initiative at its Villacé (León) plant; progressive electrification of its rental fleet and energy-storage solutions; technical training through its Kirleo initiative; and digitalisation and artificial intelligence tools for fleet management, predictive maintenance and asset use. About half of the investment will take place in the transition regions of Castile and León and Asturias. The operation also contributes to TechEU, the EIB Group programme to accelerate innovation.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: InvestEU-backed EIB loans are within reach of mid-sized Spanish companies, not only large corporates, when they combine circular-economy, electrification and digital investments. Companies with large multi-year investment programmes should consider the EIB as a lender alongside banks and CDTI.
-
----
-
-## ECIV opens €10.3m Open Call 2 for near-market circular economy projects
-URL: https://news.ullswaterinvestments.com/2026/12/eciv-open-call-2-circular-economy-10-million/
-Date: 2026-12-02 · Category: Horizon Europe · Source: Government of Navarra (https://www.navarra.es/es/-/nota-prensa/el-proyecto-europeo-eciv-liderado-por-gobierno-de-navarra-abre-su-segunda-convocatoria-de-ayudas-a-proyectos-para-impulsar-la-economia-circular)
-
-The Horizon Europe-funded European Circular Innovation Valley offers €500,000 to €3 million projects across seven European regions, with a 26 February 2027 deadline.
-
-- Call: ECIV Open Call 2 (European Circular Innovation Valley)
-- Budget: €10,284,234 from Horizon Europe and regional partners
-- Project size: €500,000–€3 million, up to 18 months, TRL 6–8
-- Aid cap: €500,000 per beneficiary in this call
-- Consortium: At least 3 partners from 2 EU/UK countries, including an SME and 2 entities from ECIV funding territories
-- Deadline: 26 February 2027, 17:00 CET
-
-The European Circular Innovation Valley (ECIV), a Horizon Europe project co-led by the Government of Navarra and the public company Sodena, opened its second open call on 26 November 2026. It offers €10.3 million for near-market circular economy innovations, of which €1.6 million is reserved for entities in Navarra. Projects should be worth between €500,000 and €3 million, last up to 18 months and reach technology readiness levels 6 to 8. Each beneficiary can receive up to €500,000 in this call.
-Consortia need at least three partners from two EU or UK countries, including at least one SME and two entities from ECIV funding territories: Navarra; the Northern Netherlands; Norra Mellansverige in Sweden; Normandy; Scotland; and, new in this call, Central and Western Lithuania and the Province of Antwerp. The call is open to all sectors, with priority for agri-food, metals and critical raw materials, and bio-based solutions in packaging, construction and textiles. Information webinars are scheduled for 11 December (interregional) and 15 December (Navarra), and a B2Match platform supports partner search.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: cascade calls such as ECIV are often less competitive than direct Horizon Europe calls and fund smaller, market-ready projects. Companies in the eligible regions should start partner search now, because the consortium rules require partners from at least two funding territories.
-
----
-
-## Commission proposes ERA Act for a single market in research
-URL: https://news.ullswaterinvestments.com/2026/12/commission-proposes-european-research-area-act/
-Date: 2026-12-02 · Category: Research Policy · Source: European Commission – Press corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2648)
-
-The proposed European Research Area Act would protect scientific freedom by law, ease researcher mobility and require multiannual national R&I plans.
-
-- Proposal: European Research Area (ERA) Act, plus an ERA Talent amendment to the Students and Researchers Directive
-- Date: 2 December 2026
-- Planning: ERA Strategic Agenda every five years; national R&I plans of at least four years
-- Mobility: Simpler recognition of doctoral degrees, including third-country degrees
-- Context: Long-standing challenge of reaching the 3% R&D investment target
-
-On 2 December 2026 the Commission proposed a European Research Area Act to reduce fragmentation in Europe's research and innovation system, protect freedom of scientific research and attract global talent. It supports the so-called fifth freedom: the free movement of researchers, knowledge and technology across the EU alongside the Single Market's four freedoms.
-For the first time the Commission proposes binding rules to protect researchers' ability to investigate, publish and communicate without undue interference, covering political, ideological, religious, economic and foreign pressure as well as harassment and disinformation. The Act would also simplify the recognition of doctoral degrees for researchers moving between Member States and for holders of degrees from third countries.
-On governance, an ERA Strategic Agenda would set shared priorities every five years, national research and innovation plans of at least four years would be encouraged, and links with the European Semester would be strengthened to make investment more predictable. A companion ERA Talent proposal amends the Students and Researchers Directive to speed up visas and residence permits for international researchers funded by EU programmes and to ease their mobility within EU projects. The Commission stresses that Member States keep responsibility for organising their own research systems.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the ERA Act does not create new funding, but it shapes the framework in which national and EU research money is planned. Multiannual national plans and a shared strategic agenda could make national co-funding of joint calls and partnerships more predictable. Universities, research centres and companies hiring international researchers for EU-funded projects should follow the ERA Talent proposal, as faster permits would ease recruitment for consortia.
 
 ---
