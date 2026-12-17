@@ -6794,6 +6794,329 @@
    "title": "Trapped-Ion Platform Technologies",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-eurohpc-2026-tipt-09-01"
   },
+  "HORIZON-JU-SNS-2027-STREAM-B-01": {
+   "budget": "€20M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-B-01",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Future Networks and Services Flagship",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-b-01"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-02": {
+   "budget": "€5M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-B-02",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Neuromorphic Communications",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-b-02"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-03": {
+   "budget": "€5M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-B-03",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Quantum Internet",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-b-03"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-04": {
+   "budget": "€5M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-B-04",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Electromagnetic Continuum innovations",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-b-04"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-05": {
+   "budget": "€12M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-B-05",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Wireless Communications",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-b-05"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-06": {
+   "budget": "€12M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-B-06",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Optical Connectivity for Massive AI",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-b-06"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-07": {
+   "budget": "€12M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-B-07",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Security and Resilience by Design for Sovereign Next-Generation Connected Digital Fabrics",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-b-07"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-08": {
+   "budget": "€13M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-B-08",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "End-to-end AI-native Smart Networks and Services",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-b-08"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-09": {
+   "budget": "€7M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-B-09",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "EU-Taiwan Cooperation on architectures and technologies for AI enhanced RAN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-b-09"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-C-01": {
+   "budget": "€15M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-C-01",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Front End Module (FEM) for 6G – Phase 3",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-c-01"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-C-02": {
+   "budget": "€15M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-C-02",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Quantum Enhanced Connectivity",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-c-02"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-CSA-01": {
+   "budget": "€5M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-CSA-01",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "SNS Operational CSA",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-csa-01"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-CSA-02": {
+   "budget": "€1M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-CSA-02",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6g",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "ITU-R IMT-2030 European Evaluation",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-csa-02"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-01": {
+   "budget": "€15M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-D-01",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Network-Native Media Services: Enabling Real-Time Immersive Communications in 6G",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-d-01"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-02": {
+   "budget": "€15M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-D-02",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Smart Industry",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-d-02"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-03": {
+   "budget": "€18M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-D-03",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Non-Terrestrial Networks (NTN)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-d-03"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-04": {
+   "budget": "€20M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-D-04",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Telco AI Platform. A sovereign and vendor-agnostic European telco edge platform",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-d-04"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-05": {
+   "budget": "€15M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-D-05",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "ISAC for public policies",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-d-05"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-06": {
+   "budget": "€15M (topic total)",
+   "code": "HORIZON-JU-SNS-2027-STREAM-D-06",
+   "deadline": "2027-04-15",
+   "first_seen": "2026-12-17",
+   "keywords": [
+    "6G",
+    "smart networks and services",
+    "sns"
+   ],
+   "last_seen": "2026-12-17",
+   "listed": true,
+   "opens": "2027-01-14",
+   "status": "forthcoming",
+   "title": "Quantum Safe Security Project",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-d-06"
+  },
   "HORIZON-MISS-2026-07-CROSS-04": {
    "budget": "≈ €1M–€1.5M / project",
    "code": "HORIZON-MISS-2026-07-CROSS-04",
@@ -8489,5 +8812,5 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ucpm-2027-response-iba"
   }
  },
- "feed_updated": "2026-12-17T11:41:55.216Z"
+ "feed_updated": "2026-12-17T18:04:53.674Z"
 }
