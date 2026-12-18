@@ -1,5 +1,26 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## SAFE second round: €12.7bn tentatively allocated to ten countries
+URL: https://news.ullswaterinvestments.com/2026/12/safe-second-call-12-7-billion-ten-member-states/
+Date: 2026-12-17 · Category: EIC, Defence & Equity · Source: European Commission – Defence Industry and Space (DG DEFIS) (https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en)
+
+The Commission has set out how almost €12.7 billion in SAFE defence loans could be shared among ten Member States, with national plans due by 15 February 2027.
+
+- Instrument: Security Action for Europe (SAFE), second call
+- Tentative allocation: Almost €12.7 billion for ten Member States
+- Largest amounts: Slovakia €3 billion, Romania €2,608 million, Czechia €2,342,453,000
+- Cooperation with Ukraine: Almost €3.2 billion of the €12.7 billion
+- Total take-up (both calls): 21 Member States, over €141 billion in loans
+- National investment plans due: 15 February 2027
+
+The European Commission announced on 17 December 2026 a tentative allocation for the second call of Security Action for Europe (SAFE), the EU defence loan instrument. Ten Member States asked for a combined total of almost €12.7 billion: Slovakia (€3 billion), Romania (€2,608 million), Czechia (€2,342,453,000), Hungary (€1,688,700,000), Lithuania (€1,442 million), Greece (€700 million), Ireland (€600 million), Cyprus (€200 million), Slovenia (€100 million) and Denmark (€6.6 million). The countries plan to use almost €3.2 billion of this amount for defence cooperation with Ukraine.
+With this second round, 21 Member States have taken up more than €141 billion in SAFE loans. The first call approved €128.7 billion for 19 Member States, and the Commission has so far paid out €18.3 billion to 13 of them. The loans are long term and low cost, with repayment periods of up to 45 years, a 10-year grace period and competitive interest rates.
+The next step is for the ten countries to prepare national investment plans, which are due by 15 February 2027. The Commission will assess them and then send proposals to the Council. Ukraine and EEA-EFTA countries can take part in common procurement, and acceding, candidate and potential candidate countries, as well as countries with a Security and Defence Partnership with the EU can negotiate participation agreements.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: as with the first round, SAFE money goes to governments, not directly to companies, so the opportunity lies in the procurement that the national plans will set out. The weeks before the February deadline are when ministries define what they want to buy and with whom, which makes this a good moment for suppliers to approach national armament agencies and the prime contractors likely to lead joint purchases. The share earmarked for cooperation with Ukraine also points to joint EU-Ukraine supply chains, so companies with partners or production links there should check how they could fit into those bids.
+
+---
+
 ## European Defence Fund 2027: €1bn for 29 collaborative R&D topics
 URL: https://news.ullswaterinvestments.com/2026/12/european-defence-fund-2027-work-programme-1-billion-29-topics/
 Date: 2026-12-16 · Category: EIC, Defence & Equity · Source: European Commission – Defence Industry and Space (https://defence-industry-space.ec.europa.eu/commission-adopted-edf-work-programme-2027-2026-12-16_en)
@@ -1000,25 +1021,5 @@ The purchases cover the three permanent removal pathways approved under the CRCF
 The Commission points to further support routes: the Innovation Fund, the EIC Accelerator with grants of up to €2.5 million combined with equity of up to €10 million, a dedicated 2027 EIC Accelerator Challenge on permanent carbon removal, and a proposed Industrial Decarbonisation Bank. The first certification schemes under the CRCF Regulation are expected to be recognised from around the first quarter of 2027, and DG CLIMA will announce further offtakes at regular intervals.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: secured offtake contracts are often the missing piece in the business case of carbon removal projects, and they strengthen applications to grant programmes that assess financial close and market demand. Developers should combine buyer agreements with public instruments such as the Innovation Fund or the 2027 EIC Accelerator Challenge, and align their monitoring and reporting with the CRCF methodologies early. Spanish developers are not in this first wave, so joining the buyers' club pipeline is a clear next step.
-
----
-
-## EU calls opening in December 2026: MSCA, ERA and the Innovation Fund heat auction
-URL: https://news.ullswaterinvestments.com/2026/12/eu-calls-opening-december-2026-msca-era-innovation-fund/
-Date: 2026-12-02 · Category: Horizon Europe · Source: European Research Executive Agency (REA) (https://rea.ec.europa.eu/funding-and-grants/horizon-europe-reforming-and-enhancing-european-ri-system/reforming-and-enhancing-eu-research-and-innovation-system_en)
-
-Three MSCA calls, the 2027 ERA call and a €1 billion Innovation Fund heat auction are due to open this month. Here are the dates applicants should note.
-
-- 8 December: MSCA COFUND 2027 and MSCA Choose Europe for Science 2027 open (deadline 6 April 2027)
-- 8 December: Horizon Europe 2027 ERA call 'Reforming and enhancing the EU R&I system' opens (deadline 11 March 2027)
-- 15 December: MSCA Staff Exchanges 2027 opens (deadline 15 April 2027)
-- 16 December: Online WIDERA brokerage event for the ERA 2027 call
-- December: Innovation Fund IF26 Heat Auction, planned budget €1 billion
-- Track: Open and forthcoming calls on calls.ullswaterinvestments.com
-
-Several EU funding calls are scheduled to open in December 2026. On 8 December the Marie Skłodowska-Curie Actions open MSCA COFUND 2027 and MSCA Choose Europe for Science 2027, both with a 6 April 2027 deadline, and the European Research Executive Agency opens the 2027 Horizon Europe call on reforming and enhancing the European research and innovation system (ERA), with five topics including research careers, science literacy and open access, and a deadline of 11 March 2027. MSCA Staff Exchanges 2027 follows on 15 December, with a deadline of 15 April 2027.
-The Innovation Fund's 2026 Heat Auction is also planned to launch in December, with a planned budget of €1 billion from EU Emissions Trading System revenues to decarbonise industrial process heat with electrified technologies, thermal storage and other solutions. Partner search for the ERA call is supported by an online brokerage event on 16 December. Institutions planning MSCA Choose Europe applications can register until 7 December for the official information session. Opening dates can change, so applicants should confirm them on the Funding & Tenders Portal.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: December openings give applicants three to four months to build consortia and write proposals, which is enough only if work starts before the holidays. Universities and research organisations should decide now which MSCA and ERA topics to target, and industrial users of process heat should prepare their bid data for the heat auction.
 
 ---
