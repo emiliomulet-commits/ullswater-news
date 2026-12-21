@@ -21,6 +21,27 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## SNS JU's last call: €225m for 6G and smart networks in 2027
+URL: https://news.ullswaterinvestments.com/2026/12/sns-ju-2027-work-programme-225-million-6g/
+Date: 2026-12-16 · Category: Digital & AI · Source: European Commission – Shaping Europe's digital future (DG CNECT) (https://digital-strategy.ec.europa.eu/en/news/sns-ju-set-support-next-generation-6g-technologies-eur225-million-funding)
+
+The Smart Networks and Services Joint Undertaking has published its 2027 work programme, with €225 million for 6G and €53 million earmarked for AI-related actions.
+
+- Programme: SNS JU Research and Innovation Work Programme 2027 (Horizon Europe)
+- EU funding: €225 million
+- AI-related actions: €53 million
+- Call opens: 14 January 2027 (expected)
+- Deadline: 15 April 2027
+- Info day and brokerage: Online, mid-January 2027
+
+The Smart Networks and Services Joint Undertaking (SNS JU) has published its Research and Innovation Work Programme 2027, which makes €225 million in EU funding available for 6G and future smart networks and services. It is the last SNS JU research and innovation call under Horizon Europe, following seven earlier calls, and it shifts the focus towards operational relevance: large-scale trials and pilots in sectors such as media, industry and public services, designed to prove market relevance, monetisation potential and business value.
+Of the total, €53 million is reserved for AI-related actions, covering architectural foundations, end-to-end AI-native networks and services, and the validation of a sovereign, vendor-agnostic European telco AI platform aligned with the EURO-3C initiative for secure telecom cloud and edge. Other topics target parts of the connectivity value chain where Europe depends on outside suppliers, including 6G front-end components in synergy with the Chips JU, end-to-end security, resilient infrastructure, quantum-safe communications and integrated sensing and communication (ISAC) for public safety and healthcare.
+Projects will be encouraged to work with standardisation bodies and contribute to open-source initiatives, as 6G standards work speeds up in 2027 and 2028. The programme includes a dedicated fund for cooperation with Taiwan on AI-enhanced radio access networks and encourages links with Japan on Physical AI and with the Republic of Korea on ISAC. The call is expected to open on 14 January 2027 and close on 15 April 2027, with an online information day and brokerage event planned for mid-January 2027.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: because this is the final SNS JU call of Horizon Europe, it is the last chance in this programme period for telecom operators, vendors, component makers and vertical users to secure EU co-funding for 6G work. The emphasis on large-scale trials means consortia will need real operational sites and end users from media, industry or the public sector on board, not only research partners. With only three months between opening and deadline, partners should be lined up before the January brokerage event, and companies in AI for networks, front-end components or sensing for health and public safety should check the dedicated topics closely.
+
+---
+
 ## European Defence Fund 2027: €1bn for 29 collaborative R&D topics
 URL: https://news.ullswaterinvestments.com/2026/12/european-defence-fund-2027-work-programme-1-billion-29-topics/
 Date: 2026-12-16 · Category: EIC, Defence & Equity · Source: European Commission – Defence Industry and Space (https://defence-industry-space.ec.europa.eu/commission-adopted-edf-work-programme-2027-2026-12-16_en)
@@ -61,6 +82,27 @@ Under the agreement, the EIB shares with BBVA the credit risk on credit lines fo
 Security and defence is a growing part of the EIB Group's activity. The group says it quadrupled its investment in the area in 2025, to more than €4 billion, and expects to pass €5 billion in 2026, equal to 5% of its total investment. In Spain it allocated €500 million to this priority in 2025.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is bank credit backed by the EIB, not a grant, and the money reaches companies through BBVA. It suits suppliers that have orders from larger defence contractors but struggle to fund materials, stock or staff until they are paid. Companies should be ready to show their place in a security or defence supply chain and to ask the bank how the guarantee affects price and collateral. It can also complement grant projects: programmes such as the European Defence Fund pay for research and development, while a credit line covers day-to-day cash needs. The release does not set out detailed eligibility conditions, so these need to be confirmed with the bank.
+
+---
+
+## CBE JU's last call: €117.7m for bio-based solutions from April 2027
+URL: https://news.ullswaterinvestments.com/2026/12/cbe-ju-2027-call-117-million-bio-based/
+Date: 2026-12-16 · Category: Horizon Europe · Source: Circular Bio-based Europe Joint Undertaking (CBE JU) (https://www.cbe.europa.eu/news/over-eur117-million-available-last-cbe-ju-call-proposals)
+
+The Circular Bio-based Europe Joint Undertaking's 2027 work programme offers €117.7 million across nine topics, with the call opening on 15 April 2027.
+
+- Programme: CBE JU Annual Work Programme 2027
+- Budget: €117.7 million, nine call topics
+- Flagships (TRL 8): Three topics of €19 million each
+- Call opens: 15 April 2027
+- Deadline: 21 September 2027
+- Info day and networking: 19–20 April 2027, Brussels (info day also online)
+
+The Circular Bio-based Europe Joint Undertaking (CBE JU) announced on 16 December 2026 that its 2027 work programme, its last call for proposals, will provide €117.7 million for projects that advance sustainable and competitive bio-based solutions. The call targets clean and resource-efficient biorefineries able to scale up the production of bio-based chemicals and materials, and several topics aim to unlock alternative feedstock and bio-based residues for products critical to EU autonomy and resilience.
+The nine topics span four project types. Three Flagship Innovation Actions at TRL 8 receive €19 million each: microalgae, cyanobacteria and phototrophic bacteria biorefineries; safe and sustainable by design (SSbD) bio-based chemicals; and SSbD bio-based materials for EU bioeconomy lead markets. Four Innovation Actions at TRL 6-7 receive €13 million each, covering industrial crops and agroforestry value chains, wastewater and sludge valorisation, circular bio-based textiles, and bio-based substitutes for substances of concern. A Research and Innovation Action at TRL 5 on bio-based solutions for electric, electronic and energy systems has €7.5 million, and a Coordination and Support Action on future value chains has €1.2 million.
+The call opens on 15 April 2027 and closes on 21 September 2027. The CBE JU Info Day 2027 takes place on 19 April in Brussels and online, followed on 20 April by a networking day of pre-arranged meetings in Brussels; registration for in-person attendance opens in January 2027 through the CBE JU networking platform.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: as the final CBE JU call, this is the last round of this partnership for bio-based industry consortia, and the flagship topics in particular call for an industrial lead ready to build or scale a first-of-a-kind plant. The September deadline leaves time, but flagships need feedstock suppliers, technology providers and off-takers committed early, so April's networking day is best used to close gaps rather than to start looking for partners. Companies in chemicals, materials, textiles, water treatment or electronics that could switch to bio-based inputs should check which of the nine topics matches their maturity level.
 
 ---
 
@@ -981,45 +1023,5 @@ The European Commission launched the Pan-European Investment Platform for Afford
 The Commission estimates Europe's housing investment gap at around €150 billion a year. According to the Commission, the platform's partners and EU funding programmes together account for about €100 billion of housing finance annually, and the EU has mobilised at least €47 billion in housing-related investment since 2021. An EU-level expert group will support the platform's work.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the platform does not open a new call, but it will shape how EIB loans, cohesion funds and national promotional banks such as ICO finance housing. Municipalities, public housing companies and developers in Spain should prepare pipelines of affordable and energy-efficient projects that can be packaged for these lenders.
-
----
-
-## First EU fusion strategy: €77m partnership and two pilot facilities
-URL: https://news.ullswaterinvestments.com/2026/12/eu-fusion-strategy-public-private-partnership-77-million/
-Date: 2026-12-02 · Category: Climate & Energy · Source: European Commission – Press corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599)
-
-The Commission sets a roadmap to commercial fusion, with a Euratom-backed public-private partnership preparing industry-led calls from early 2027.
-
-- Policy: First-ever EU strategy for fusion energy
-- Fusion Public-Private Partnership: Co-funded with €77 million from Euratom, matched by industry
-- Next partnership call: Early 2027, for industry-led consortia
-- Enabling framework: Roadmap to commercialisation with a comprehensive framework by 2034
-- Pilot facilities: Two testing and validation facilities (magnetic and inertial confinement), aimed to be operational by the early 2030s
-
-On 2 December 2026 the European Commission presented the first EU strategy to accelerate fusion energy and prepare the construction of the first fusion power plants in the Union. The strategy stays neutral between technological approaches and sets a roadmap towards commercialisation, with a comprehensive enabling framework by 2034.
-It calls for two new testing and validation pilot facilities, one for magnetic and one for inertial confinement fusion, to reduce the risk of first-of-a-kind power plants. Interested Member States would finance, build and run them together with industry, while the Commission will organise a transparent site-selection process and support their conceptual and engineering designs, with the aim of having them operational by the early 2030s.
-To build an industrial ecosystem, the Commission has launched a Fusion Public-Private Partnership co-funded with €77 million from the Euratom programme and matched by industry, focused on critical enabling technologies. The co-programmed partnership will prepare new major calls for industry-led consortia, the next one in early 2027. A joint Fusion Strategy Implementation Task Force with Member States will be set up in 2027, and cooperation on ITER continues through Fusion for Energy.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the strategy shifts fusion from a purely scientific programme towards an industrial supply chain, and the partnership calls are explicitly designed for industry-led consortia. Engineering firms, component and materials suppliers, and companies with expertise in magnets, lasers, robotics or remote handling should start mapping their technologies against the fusion research agenda and building consortia now, ahead of the early 2027 call. Regions and companies interested in the pilot facilities should follow the site-selection process closely.
-
----
-
-## EU buyers' club: €120m in carbon removal deals for 13 projects
-URL: https://news.ullswaterinvestments.com/2026/12/eu-crcf-buyers-club-120-million-13-carbon-removal-projects/
-Date: 2026-12-02 · Category: Climate & Energy · Source: European Commission – Climate Action (https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en)
-
-Twenty-four companies sign or plan offtakes for over 390,000 tonnes of certified carbon removals, several from projects backed by the Innovation Fund or EIC.
-
-- Offtake agreements: More than €120 million
-- Volume: Over 390,000 tonnes of carbon removals
-- Projects and buyers: 13 projects in 7 countries; 24 corporate buyers
-- Pathways: BioCCS, DACCS and biochar carbon removal
-- EU funding links: 3 projects hold Innovation Fund grants; EIC Accelerator Challenge on permanent carbon removal planned for 2027
-
-On 2 December 2026 the European Commission announced the first wave of offtake agreements under the EU Carbon Removals and Carbon Farming (CRCF) Buyers' Club. Twenty-four corporate buyers have signed or planned agreements worth more than €120 million for over 390,000 tonnes of carbon removals, supporting 13 projects in Denmark, France, Germany, Greece, the Netherlands, Norway and Sweden.
-The purchases cover the three permanent removal pathways approved under the CRCF: bioenergy with carbon capture and storage, direct air capture with storage, and biochar. Many of the projects also received public grants, and three of them, including Olympus Greece by Holcim and BECCS Stockholm by Stockholm Exergi, hold Innovation Fund grants. Buyers carried out their own due diligence and contracting, while the club served as an open forum to share practice.
-The Commission points to further support routes: the Innovation Fund, the EIC Accelerator with grants of up to €2.5 million combined with equity of up to €10 million, a dedicated 2027 EIC Accelerator Challenge on permanent carbon removal, and a proposed Industrial Decarbonisation Bank. The first certification schemes under the CRCF Regulation are expected to be recognised from around the first quarter of 2027, and DG CLIMA will announce further offtakes at regular intervals.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: secured offtake contracts are often the missing piece in the business case of carbon removal projects, and they strengthen applications to grant programmes that assess financial close and market demand. Developers should combine buyer agreements with public instruments such as the Innovation Fund or the 2027 EIC Accelerator Challenge, and align their monitoring and reporting with the CRCF methodologies early. Spanish developers are not in this first wave, so joining the buyers' club pipeline is a clear next step.
 
 ---
