@@ -1,0 +1,46 @@
+{
+  "slug": "cdti-ihi-calls-14-15-info-day-madrid-2027",
+  "title": "Innovative Health Initiative (IHI): Calls 14 & 15 & beyond, info day in Madrid",
+  "start": "2027-01-14",
+  "end": "2027-01-14",
+  "type": "info-day",
+  "programme": "cluster-1",
+  "mode": "onsite",
+  "city": "Madrid",
+  "location": "CDTI, Calle Cid 4, Madrid",
+  "organiser": "CDTI with AseBio, Farmaindustria and Fenin, in collaboration with IHI and NANOMED Spain",
+  "summary": "An in-person info day at CDTI on calls 14 and 15 of the Innovative Health Initiative, with IHI's executive director presenting the partnership and its outlook.",
+  "details": [
+    "The session runs from 10:00 to 13:40 at CDTI in Madrid. It gives an overview of IHI, its main lessons learned and future prospects, with the participation of IHI executive director Niklas Blomberg.",
+    "The content of calls 14 and 15 will be presented, together with their conditions and participation rules. The event is held in person only and in English, with registration on the CDTI events portal."
+  ],
+  "why": "IHI projects bring pharma, medtech and digital health companies together with academia, so Spanish firms and research groups weighing a cross-sector health consortium can check the call conditions directly with the organisers and industry associations.",
+  "tags": [
+    "Innovative Health Initiative",
+    "IHI",
+    "Health",
+    "Public-private partnership",
+    "CDTI"
+  ],
+  "registration_url": "https://eventos.cdti.es/agenda/Jornada_IHI_Convocatorias_14-15",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/innovative-health-initiative-ihi-calls-14-15-beyond",
+  "status": "scheduled",
+  "es": {
+    "title": "Innovative Health Initiative (IHI): convocatorias 14 y 15 y más allá, jornada informativa en Madrid",
+    "summary": "Jornada informativa presencial en el CDTI sobre las convocatorias 14 y 15 de la Innovative Health Initiative, en la que su director ejecutivo presentará la iniciativa y sus perspectivas.",
+    "details": [
+      "La sesión se celebra de 10:00 a 13:40 en el CDTI, en Madrid. Ofrecerá una visión general de IHI, sus principales lecciones aprendidas y sus perspectivas de futuro, con la participación del director ejecutivo de IHI, Niklas Blomberg.",
+      "Se presentarán los contenidos de las convocatorias 14 y 15, así como sus condiciones y normas de participación. El evento es exclusivamente presencial y en inglés, con inscripción en el portal de eventos del CDTI."
+    ],
+    "why": "Los proyectos de IHI reúnen a empresas farmacéuticas, de tecnología sanitaria y de salud digital con el mundo académico, así que las empresas y grupos de investigación españoles que valoran un consorcio sanitario intersectorial pueden revisar las condiciones de la convocatoria directamente con los organizadores y las asociaciones del sector.",
+    "tags": [
+      "Innovative Health Initiative",
+      "IHI",
+      "Salud",
+      "Asociación público-privada",
+      "CDTI"
+    ],
+    "location": "CDTI, calle Cid 4, Madrid"
+  }
+}

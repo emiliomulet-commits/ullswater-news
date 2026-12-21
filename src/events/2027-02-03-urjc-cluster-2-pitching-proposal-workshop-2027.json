@@ -1,0 +1,48 @@
+{
+  "slug": "urjc-cluster-2-pitching-proposal-workshop-2027",
+  "title": "Cluster 2 pitching session and proposal workshop 2027 (Madrid)",
+  "start": "2027-02-03",
+  "end": "2027-02-03",
+  "type": "brokerage",
+  "programme": "cluster-2",
+  "mode": "onsite",
+  "city": "Madrid",
+  "location": "Universidad Rey Juan Carlos, Vicálvaro Campus, Madrid",
+  "organiser": "Universidad Rey Juan Carlos (URJC) with the FECYT European Office",
+  "summary": "A morning in Madrid to pitch capabilities for the 2027 Horizon Europe Cluster 2 calls, meet potential partners and attend a practical proposal workshop led by the Cluster 2 NCP.",
+  "details": [
+    "The event runs from 10:00 to 14:00 in the Salón de Grados of the Departamental I building on the Vicálvaro campus. It is aimed at researchers, companies, public and private bodies and other organisations interested in Cluster 2, Culture, Creativity and Inclusive Society.",
+    "Up to 20 organisations will pitch their capabilities and interests in specific 2027 topics for four to five minutes; pitches must be sent in the organiser's template by 15 January 2027 and the selected speakers will be published on 20 January. All pitches received will be shared with attendees.",
+    "The FECYT NCP for Cluster 2 will outline what is new in the 2027 calls and run a workshop on fitting the project idea, finding partners and improving a pitch. Registration is mandatory through a form linked from the event page."
+  ],
+  "why": "A practical way for Spanish organisations to put a Cluster 2 idea in front of possible partners early, and to sharpen the pitch they will need at international brokerage events.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 2",
+    "Pitching",
+    "Partner search",
+    "FECYT"
+  ],
+  "registration_url": "https://eventos.urjc.es/162384/detail/evento-sobre-el-cluster-2-de-horizonte-europa.html",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/abierto-el-registro-para-la-jornada-de-pitching-y-taller-de-preparacion-de-propuestas-del-cluster-2",
+  "status": "scheduled",
+  "es": {
+    "title": "Jornada de pitching y taller de preparación de propuestas del Clúster 2 2027 (Madrid)",
+    "summary": "Una mañana en Madrid para presentar capacidades ante las convocatorias de 2027 del Clúster 2 de Horizonte Europa, conocer posibles socios y asistir a un taller práctico de propuestas dirigido por la NCP del Clúster 2.",
+    "details": [
+      "El evento se celebra de 10:00 a 14:00 en el Salón de Grados del edificio Departamental I del campus de Vicálvaro. Se dirige a personal investigador, empresas, entidades públicas y privadas y otras organizaciones interesadas en el Clúster 2, Cultura, Creatividad y Sociedad Inclusiva.",
+      "Hasta 20 entidades presentarán durante cuatro o cinco minutos sus capacidades e intereses en temas concretos de 2027; las presentaciones deben enviarse con la plantilla de la organización antes del 15 de enero de 2027 y la lista de ponentes seleccionados se publicará el 20 de enero. Todas las presentaciones recibidas se compartirán con los asistentes.",
+      "La NCP de FECYT para el Clúster 2 resumirá las novedades de las convocatorias de 2027 e impartirá un taller sobre el encaje de la idea de proyecto, la búsqueda de socios y la mejora del pitch. La inscripción es obligatoria mediante un formulario enlazado desde la página del evento."
+    ],
+    "why": "Una forma práctica de que las organizaciones españolas presenten pronto una idea del Clúster 2 ante posibles socios y afinen el pitch que necesitarán en los eventos internacionales de búsqueda de socios.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 2",
+      "Pitching",
+      "Búsqueda de socios",
+      "FECYT"
+    ],
+    "location": "Universidad Rey Juan Carlos, campus de Vicálvaro, Madrid"
+  }
+}

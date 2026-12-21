@@ -1,0 +1,46 @@
+{
+  "slug": "een-madrid-cluster-2-virtual-matchmaking-2027",
+  "title": "International virtual matchmaking for the Horizon Europe Cluster 2 2027 calls",
+  "start": "2027-02-01",
+  "end": "2027-02-12",
+  "type": "brokerage",
+  "programme": "cluster-2",
+  "mode": "online",
+  "city": "Online",
+  "location": "Online",
+  "organiser": "Enterprise Europe Network Madrid (EEN Madrid) with URJC and the FECYT European Office",
+  "summary": "A two-week online matchmaking event on a B2B platform to find national and international partners for the 2027 Cluster 2 calls of Horizon Europe.",
+  "details": [
+    "From 1 to 12 February 2027, participants can present their capabilities and interests in the 2027 topics, identify potential partners and book bilateral meetings with national and international organisations. Themes include democracy and governance, cultural heritage and the cultural and creative industries, and social and economic transformations.",
+    "It is open to researchers, universities, research centres, companies, public administrations and civil society organisations, and complements the Cluster 2 pitching day on 3 February 2027 in Madrid. Registration and the platform are expected to open in January 2027; the link will be added to the source page."
+  ],
+  "why": "Two weeks of bilateral meetings give Cluster 2 applicants time to test several partner combinations before consortia close, without travel costs.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 2",
+    "Matchmaking",
+    "Enterprise Europe Network",
+    "Partner search"
+  ],
+  "registration_url": "https://www.horizonteeuropa.es/save-date-encuentro-internacional-de-matchmaking-virtual-del-cluster-2-call-2027",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/save-date-encuentro-internacional-de-matchmaking-virtual-del-cluster-2-call-2027",
+  "status": "scheduled",
+  "es": {
+    "title": "Encuentro internacional de matchmaking virtual para las convocatorias 2027 del Clúster 2 de Horizonte Europa",
+    "summary": "Encuentro de matchmaking en línea de dos semanas en una plataforma B2B para encontrar socios nacionales e internacionales para las convocatorias de 2027 del Clúster 2 de Horizonte Europa.",
+    "details": [
+      "Del 1 al 12 de febrero de 2027, los participantes podrán dar a conocer sus capacidades e intereses en los temas de 2027, identificar posibles socios y concertar reuniones bilaterales con entidades nacionales e internacionales. Los ámbitos incluyen democracia y gobernanza, patrimonio cultural e industrias culturales y creativas, y transformaciones sociales y económicas.",
+      "Está abierto a personal investigador, universidades, centros de investigación, empresas, administraciones públicas y organizaciones de la sociedad civil, y complementa la jornada de pitching del Clúster 2 del 3 de febrero de 2027 en Madrid. La inscripción y la plataforma está previsto que se abran en enero de 2027; el enlace se añadirá a la página de origen."
+    ],
+    "why": "Dos semanas de reuniones bilaterales dan a los solicitantes del Clúster 2 tiempo para probar varias combinaciones de socios antes de cerrar consorcios, sin gastos de viaje.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 2",
+      "Matchmaking",
+      "Enterprise Europe Network",
+      "Búsqueda de socios"
+    ],
+    "location": "En línea"
+  }
+}

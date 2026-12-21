@@ -1,0 +1,46 @@
+{
+  "slug": "accio-cdti-cluster-4-digital-europe-info-day-barcelona-2027",
+  "title": "Cluster 4 (Digital) and Digital Europe 2027 info day in Barcelona",
+  "start": "2027-01-19",
+  "end": "2027-01-19",
+  "type": "info-day",
+  "programme": "cluster-4",
+  "mode": "hybrid",
+  "city": "Barcelona",
+  "location": "ACCIÓ, Passeig de Gràcia 129, Barcelona",
+  "organiser": "ACCIÓ and CDTI",
+  "summary": "A hybrid info day by ACCIÓ and CDTI on the main 2027 calls of Horizon Europe Cluster 4 (Digital) and the Digital Europe Programme, with one-to-one meetings afterwards.",
+  "details": [
+    "The session runs from 09:30 to 12:30 at ACCIÓ in Barcelona and can also be followed remotely. The Horizon Europe part will be presented by Enrique Pelayo, National Contact Point for Cluster 4 Digital.",
+    "After the session, individual meetings can be held; they must be requested in advance through a form linked from the event page. Registration is on the CDTI events portal."
+  ],
+  "why": "Companies working on AI, data, cloud, semiconductors or cybersecurity can review the 2027 digital calls of both programmes in one morning and test a project idea with the national contact point in a one-to-one meeting.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 4",
+    "Digital Europe",
+    "Artificial intelligence",
+    "ACCIÓ"
+  ],
+  "registration_url": "https://eventos.cdti.es/agenda/20270119_CL4Digital_EuropaDigital",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/jornada-cluster-4-digital-y-digital-europe-2027",
+  "status": "scheduled",
+  "es": {
+    "title": "Jornada sobre el Clúster 4 (Digital) y Europa Digital 2027 en Barcelona",
+    "summary": "Jornada informativa híbrida de ACCIÓ y el CDTI sobre las principales convocatorias de 2027 del Clúster 4 (Digital) de Horizonte Europa y del programa Europa Digital, con reuniones individuales al final.",
+    "details": [
+      "La sesión se celebra de 09:30 a 12:30 en ACCIÓ, en Barcelona, y también puede seguirse a distancia. La parte de Horizonte Europa la presentará Enrique Pelayo, Punto Nacional de Contacto del Clúster 4 Digital.",
+      "Tras la sesión se podrán mantener reuniones individuales, que deben solicitarse previamente mediante un formulario enlazado desde la página del evento. La inscripción se hace en el portal de eventos del CDTI."
+    ],
+    "why": "Las empresas que trabajan en IA, datos, nube, semiconductores o ciberseguridad pueden repasar en una mañana las convocatorias digitales de 2027 de ambos programas y contrastar una idea de proyecto con el punto nacional de contacto en una reunión individual.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 4",
+      "Europa Digital",
+      "Inteligencia artificial",
+      "ACCIÓ"
+    ],
+    "location": "ACCIÓ, paseo de Gracia 129, Barcelona"
+  }
+}
