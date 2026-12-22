@@ -2294,7 +2294,7 @@
    "first_seen": "2026-11-04",
    "keywords": [],
    "last_seen": "2026-12-22",
-   "listed": true,
+   "listed": false,
    "opens": "2026-10-06",
    "status": "open",
    "title": "Database on alternatives to pesticides (emergency authorisations)",
@@ -8812,5 +8812,5 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ucpm-2027-response-iba"
   }
  },
- "feed_updated": "2026-12-22T07:03:24.856Z"
+ "feed_updated": "2026-12-22T19:39:29.473Z"
 }
