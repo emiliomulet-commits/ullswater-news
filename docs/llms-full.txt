@@ -1,5 +1,25 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## Spain gets €21.3bn final recovery payment; seven milestones held back
+URL: https://news.ullswaterinvestments.com/2026/12/spain-21-3-billion-final-rrf-payment-seven-milestones-withheld/
+Date: 2026-12-22 · Category: Spain · Source: European Commission – Press Corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2905)
+
+The Commission paid over €29 billion in final RRF instalments to eight countries. Spain reaches 97.7% of its plan, with an amount withheld for seven milestones.
+
+- Programme: Recovery and Resilience Facility (NextGenerationEU)
+- Total paid on 22 December 2026: More than €29 billion to eight Member States
+- Spain: €21.3 billion, bringing disbursements to 97.7% of its allocation
+- Withheld for Spain: Amount linked to seven milestones and targets judged not satisfactorily fulfilled
+- Next step: Spain has two months to submit observations
+
+The European Commission made final payments under the Recovery and Resilience Facility, the core of NextGenerationEU, to Belgium, Cyprus, Ireland, Lithuania, Malta, Portugal, Spain and Slovenia, for a combined total of more than €29 billion. Spain received the largest share, €21.3 billion, which takes total disbursements under the Spanish recovery plan to 97.7% of the country's allocation. Portugal (€4.7 billion) and Slovenia (€271.8 million) have now received 100% of theirs.
+In assessing Spain's final payment request, the Commission provisionally concluded that seven milestones and targets had not been satisfactorily met, and withheld the corresponding amount. According to the Commission, they concern clean-transition investments, social services, support for vulnerable groups, entrepreneurs and microenterprises, healthcare improvements including the treatment of patients with rare diseases and services for victims of sexual violence, a justice and anti-corruption reform, and the Next Tech financial instrument.
+Spain, Belgium and Malta now have two months to send their observations. If the Commission revises its conclusions on the basis of that input and any additional evidence, all or part of the withheld amounts may be paid later. The Commission recalls that RRF payments are performance-based and that, with the Facility closing at the end of 2026, Member States had to complete outstanding milestones and targets by August 2026 and submit their final payment requests by the end of September 2026.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this payment marks the end of the recovery plan's funding cycle for Spain, so companies should not expect new RRF-funded calls to open; what remains is the execution and justification of projects already awarded. Beneficiaries of PRTR grants and loans should keep their documentation in order, because audits and reporting continue after the money has arrived. The reference to the Next Tech instrument is worth following for start-ups and scale-ups that rely on it, as the outcome of Spain's observations may affect how that line is presented in future. From here on, Spanish R&D and innovation funding will depend more on national budgets, cohesion funds and EU programmes such as Horizon Europe and the EIC.
+
+---
+
 ## EIB lends €70m to Italy's ELT Group for defence technology R&D
 URL: https://news.ullswaterinvestments.com/2026/12/eib-70-million-elt-group-defence-technologies/
 Date: 2026-12-22 · Category: EIC, Defence & Equity · Source: European Investment Bank (https://www.eib.org/en/press/all/2026-531-eib-provides-eur70-million-to-elt-group-to-develop-advanced-defence-technologies-and-strengthen-european-security)
@@ -1002,25 +1022,5 @@ The Valencian Institute of Business Competitiveness and Innovation (Ivace+i) has
 The aid supports projects that use advanced technologies to improve production processes, add digital features to new products, integrate data capture and analysis systems, and develop innovative digital solutions. Grants cover up to 45% of eligible investment, with a maximum of €100,000 per project.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: mid-caps often fall between SME schemes and large-company programmes. A dedicated regional line is useful, and the same companies can combine it with CDTI loans and EU instruments that now explicitly target mid-caps, such as the STEP and EIB lines.
-
----
-
-## Innovation Fund signs €543m with 49 heat and hydrogen projects
-URL: https://news.ullswaterinvestments.com/2026/12/innovation-fund-heat-hydrogen-auctions-543-million/
-Date: 2026-12-02 · Category: Climate & Energy · Source: CINEA – European Climate, Infrastructure and Environment Executive Agency (https://cinea.ec.europa.eu/news-events/news/innovation-fund-awards-eur543-million-almost-50-heat-and-hydrogen-projects-2026-12-02_en)
-
-The first Innovation Fund heat auction and the third European Hydrogen Bank auction move to delivery, while Spain funds three more hydrogen projects nationally.
-
-- Programme: Innovation Fund – IF25 Heat and IF25 Hydrogen auctions
-- Signed grants: €543 million for 49 projects
-- Heat auction: €272 million, 44 projects in nine countries
-- Hydrogen auction: €271 million, five projects in four countries
-- Auctions-as-a-Service: Over €1.7 billion in national funding; Spain €440.5 million for three projects
-
-CINEA announced on 2 December 2026 that 49 projects have signed grant agreements worth €543 million under the Innovation Fund 2025 heat and hydrogen auctions. Both auctions opened on 4 December 2025, closed on 19 February 2026 and are financed with revenues from the EU Emissions Trading System.
-The IF25 Heat auction, the first Innovation Fund auction for industrial process heat, had €1 billion available. Its 44 winning projects receive €272 million and are expected to install more than 523 MW of clean heat capacity, replacing gas-fired heating. Pulp and paper and chemicals lead among the industrial users, and bidders mostly chose flexible electrification such as electric boilers, thermal storage and hybrid glass furnaces. The auction is also a pilot for the planned Industrial Decarbonisation Bank.
-Under the IF25 Hydrogen auction, the third run by the European Hydrogen Bank with €1.3 billion available, five projects have signed €271 million and are expected to install more than 138 MWe of electrolysers. The remaining budget goes to reserve-list projects, with further awards expected at the beginning of 2027. Through the Auctions-as-a-Service mechanism, Germany allocated up to €1.3 billion and Spain €440.5 million in national money, and Spain awarded three projects this way.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the results confirm that auctions are now a main route to Innovation Fund support for mature decarbonisation technologies, with competition decided largely on price per unit of output. Industrial companies planning electrification of process heat or electrolytic hydrogen should prepare bankable projects with secured offtake and permits ahead of the next rounds. For Spanish promoters, the national top-up through Auctions-as-a-Service is a reason to compete in the EU-wide auction even when EU budget is limited.
 
 ---
