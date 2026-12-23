@@ -1,5 +1,25 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## EIB lends €70m to Italy's ELT Group for defence technology R&D
+URL: https://news.ullswaterinvestments.com/2026/12/eib-70-million-elt-group-defence-technologies/
+Date: 2026-12-22 · Category: EIC, Defence & Equity · Source: European Investment Bank (https://www.eib.org/en/press/all/2026-531-eib-provides-eur70-million-to-elt-group-to-develop-advanced-defence-technologies-and-strengthen-european-security)
+
+Backed by InvestEU, the EIB loan supports an investment programme of approximately €190 million in new defence technologies and digitalised production in Italy.
+
+- Borrower: Elettronica S.p.A. (ELT Group), Italy
+- EIB financing: €70 million
+- Investment programme: Approximately €190 million, to be completed by 2028
+- Guarantee support: InvestEU
+- Focus: New defence technologies, digitalisation of industrial processes, upgraded production facilities in Italy
+
+The European Investment Bank announced on 22 December 2026 a €70 million loan to Elettronica S.p.A., the Italian defence electronics company known as ELT Group. The money will part-finance an investment programme of approximately €190 million that the company expects to complete by 2028, covering research and innovation, the development of new defence technologies, the digitalisation of industrial processes and the modernisation of its production facilities in Italy.
+The operation benefits from InvestEU support, the EU programme for which the EIB Group is the main implementing partner. The bank notes that the project relies on a supply chain made up predominantly of European suppliers, and presents the deal as part of security and defence, one of the eight strategic priorities of the EIB Group. ELT Group works in electronic defence systems and electromagnetic spectrum management, with activities in cyber, space and biodefence.
+The loan was announced by EIB Vice-President Gelsomina Vigliotti together with Domitilla Benigni, CEO and COO of Elettronica S.p.A. EU Commissioner for Defence and Space Andrius Kubilius is also quoted, linking the operation to the strengthening of Europe's technological and industrial base.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is another sign that EIB Group lending to the defence sector has moved from exceptions to regular business, and that research, innovation and digitalised production are the parts of a defence company's plan the bank is most willing to finance. For mid-sized defence and dual-use firms, combining EU grants such as the European Defence Fund with an EIB loan backed by InvestEU is becoming a realistic way to fund multi-year technology roadmaps. The emphasis on a mainly European supply chain also matters for SMEs that supply larger primes: being part of such programmes can open doors to both contracts and future EU-funded consortia.
+
+---
+
 ## Spain clears ISCIII's 2027 health research call: up to €206.8m
 URL: https://news.ullswaterinvestments.com/2026/12/isciii-health-research-call-2027-206-million/
 Date: 2026-12-21 · Category: Health & Health Data · Source: La Moncloa – Referencia del Consejo de Ministros (21 December 2026) (https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261221-referencia-rueda-de-prensa-ministros.aspx)
@@ -1002,25 +1022,5 @@ The IF25 Heat auction, the first Innovation Fund auction for industrial process 
 Under the IF25 Hydrogen auction, the third run by the European Hydrogen Bank with €1.3 billion available, five projects have signed €271 million and are expected to install more than 138 MWe of electrolysers. The remaining budget goes to reserve-list projects, with further awards expected at the beginning of 2027. Through the Auctions-as-a-Service mechanism, Germany allocated up to €1.3 billion and Spain €440.5 million in national money, and Spain awarded three projects this way.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the results confirm that auctions are now a main route to Innovation Fund support for mature decarbonisation technologies, with competition decided largely on price per unit of output. Industrial companies planning electrification of process heat or electrolytic hydrogen should prepare bankable projects with secured offtake and permits ahead of the next rounds. For Spanish promoters, the national top-up through Auctions-as-a-Service is a reason to compete in the EU-wide auction even when EU budget is limited.
-
----
-
-## IHI updates draft topics for Calls 14 and 15, opening in January 2027
-URL: https://news.ullswaterinvestments.com/2026/12/ihi-calls-14-15-updated-draft-topics-january-2027/
-Date: 2026-12-02 · Category: Health & Health Data · Source: Horizonte Europa (Spanish portal) (https://www.horizonteeuropa.es/novedades-de-las-proximas-convocatorias-14-y-15-de-ihi)
-
-The Innovative Health Initiative publishes revised drafts with new topic texts and budgets, and schedules online information sessions from 16 to 26 January 2027.
-
-- Programme: Innovative Health Initiative (IHI JU), Horizon Europe
-- Calls: Call 14 (single-stage) and Call 15 (two-stage)
-- Expected opening: January 2027
-- Changes: Updated topic texts and budgets; Call 15 drafts now name the industry partners
-- Info sessions: Online, 16–26 January 2027
-- Drafts: IHI 'future opportunities' page
-
-The Innovative Health Initiative (IHI), the public-private partnership between the EU and the European health industry, has published updated drafts of the topics for its upcoming Calls 14 and 15. Both calls are expected to open in January 2027. The new versions change topic texts and budgets, and the drafts for Call 15, a two-stage call, now name the industry partners taking part in each topic. The texts may still change until the calls open.
-IHI will hold online information sessions from 16 to 26 January 2027 on the rules and procedures of each call and every topic. For Call 14 there will also be sessions on the financial side of proposal preparation and on becoming a contributing partner. A partner-search platform is already open for Call 14, while the Call 15 topics are part of the brokerage event organised by the Horizon Europe health National Contact Points for the 2027 calls.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: IHI calls are built around industry partners, so the first drafts are the time to find consortium partners. Hospitals, research groups and health-tech SMEs interested in these topics should review the drafts now and register for the January sessions.
 
 ---
