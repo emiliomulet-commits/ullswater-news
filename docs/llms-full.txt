@@ -1,5 +1,46 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## EIB lends Fincantieri €40m for AI-based smart-ship platform
+URL: https://news.ullswaterinvestments.com/2026/12/eib-40-million-fincantieri-ai-digital-smart-ships/
+Date: 2026-12-23 · Category: EIC, Defence & Equity · Source: European Investment Bank (https://www.eib.org/en/press/all/2026-536-eib-and-fincantieri-announce-eur40-million-financing-to-accelerate-digital-transformation-and-technological-innovation-in-the-shipbuilding-sector)
+
+The loan backs the Fincantieri Digital Ecosystem and its AI platform Navis Sapiens for civilian and military vessels, framed by the EIB as part of its security and defence push.
+
+- Borrower: Fincantieri, Italy
+- EIB financing: €40 million
+- Investment programme: To be completed by 2030
+- Locations: Lombardy, Lazio, Friuli-Venezia Giulia and Liguria
+- Focus: Fincantieri Digital Ecosystem and the Navis Sapiens AI platform (cybersecurity, predictive maintenance, energy management)
+
+The European Investment Bank and Fincantieri announced on 23 December 2026 the signing of a €40 million financing agreement to accelerate digital transformation and technological innovation in shipbuilding. The loan supports a Fincantieri investment programme due to be completed by 2030, with investments in Lombardy, Lazio, Friuli-Venezia Giulia and Liguria.
+The money goes to the Fincantieri Digital Ecosystem, a modular digital infrastructure that links onboard systems with shore-based infrastructure so that data and applications can be integrated and ship capabilities extended over time. Its main application, Navis Sapiens, developed through Fincantieri NexTech, is a platform based on machine learning and artificial intelligence that supports predictive maintenance, intelligent energy management and cybersecurity, with continuous updates over the lifecycle of both civilian and military vessels.
+The EIB presents the operation as part of its growing commitment to European security and defence, noting that it has broadened its eligibility criteria and financial instruments to cover investments from advanced technologies to cybersecurity and defence infrastructure. The agreement was signed by EIB Vice-President Gelsomina Vigliotti and Pierroberto Folgiero, Chief Executive Officer and General Manager of Fincantieri.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: together with the EIB's recent loan to ELT Group, this deal confirms that the EIB is now financing dual-use digital and AI work at large defence-industrial groups as a matter of course. For SMEs working on maritime AI, onboard cybersecurity, predictive maintenance or energy management, it points to growing demand from primes that are building open digital platforms and will need specialist partners and suppliers. Such companies can also position the same technologies for European Defence Fund, Digital Europe or Horizon Europe calls, where a link to an industrial end user strengthens a proposal.
+
+---
+
+## EIB approves up to €310m for Iberdrola electrification projects
+URL: https://news.ullswaterinvestments.com/2026/12/eib-310-million-iberdrola-electrification-spain-italy-portugal/
+Date: 2026-12-23 · Category: Climate & Energy · Source: European Investment Bank (https://www.eib.org/en/press/all/2026-535-eib-approves-up-to-eur310-million-in-green-financing-for-iberdrola-to-accelerate-electrification-in-spain-italy-and-portugal)
+
+The first €100 million tranche is signed: the money backs solar self-consumption, EV charging, shore power for ports and electric industrial heat in Spain, Italy and Portugal.
+
+- Borrower: Iberdrola
+- EIB financing approved: Up to €310 million
+- First tranche signed: €100 million, in Madrid
+- Countries: Spain, Italy and Portugal
+- Implementation: Electrification projects through 2031
+- Frameworks: EIB Group climate action priority, REPowerEU, TechEU
+
+The European Investment Bank announced on 23 December 2026 that it has approved up to €310 million in green financing for Iberdrola to speed up the electrification of the economy in Spain, Italy and Portugal. The bank and the utility have already signed the first €100 million tranche in Madrid, and the financing will allow Iberdrola to carry out electrification projects through 2031.
+The investments fall into four areas. The first is solar: photovoltaic installations for businesses and industrial sites, plus shared self-consumption communities that let people who cannot put panels on their own property use solar power. The second is public charging for electric vehicles, from conventional to ultra-fast points. The third is shore-side electricity, so ships can plug into the grid while berthed in port. The fourth is industrial heat: thermal energy supply and storage able to deliver heat at up to 500°C, together with electric boilers and heat pumps, to replace fossil fuels, mainly natural gas, in industrial processes.
+The EIB links the operation to the climate action priority of its Strategic Roadmap for 2024-2027 and to REPowerEU, the EU programme to cut dependence on fossil fuels. It also places the deal under TechEU, the EIB Group programme to accelerate innovation, which aims to mobilise €250 billion in investment for innovation across Europe by 2027.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: large utilities are using EIB money to roll out the very technologies that many smaller firms are developing, from high-temperature heat storage and industrial heat pumps to shore power and fast charging. For technology providers, integrators and installers, that means demand from big buyers backed by long-term public finance, and a useful reference when building consortia for Innovation Fund, LIFE or Horizon Europe proposals on industrial electrification. The explicit inclusion of electric industrial heat under TechEU is also a signal that the EIB treats process-heat decarbonisation as innovation, not only as conventional energy investment.
+
+---
+
 ## Spain gets €21.3bn final recovery payment; seven milestones held back
 URL: https://news.ullswaterinvestments.com/2026/12/spain-21-3-billion-final-rrf-payment-seven-milestones-withheld/
 Date: 2026-12-22 · Category: Spain · Source: European Commission – Press Corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2905)
@@ -982,45 +1023,5 @@ According to the Commission, about 75% of the amount requested will go to streng
 The Commission will now assess the investment plans in order of priority and decide on tentative allocations for the interested countries, which it says it will announce within two weeks. The money comes from Member States that asked for less than initially planned when they submitted their defence industry plans in the first round.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: SAFE lends to governments, not companies, but the money ends up in procurement contracts. With requests below the €21.3 billion available, the second round should be fully served, and the priorities set for it (air and missile defence, drones and counter-drone systems, ammunition) show where demand will grow. Suppliers in Spain and elsewhere should map which of these nine countries buy in their segment and team up with prime contractors already involved in joint procurements.
-
----
-
-## Red.es call: about €115m for dual-use research infrastructure closes on 9 December
-URL: https://news.ullswaterinvestments.com/2026/12/red-es-115-million-dual-use-research-infrastructure-deadline-9-december/
-Date: 2026-12-02 · Category: EIC, Defence & Equity · Source: Red.es (https://www.red.es/es/actualidad/noticias/convocatoria-investigacion-tecnologias-duales)
-
-Public universities and research centres can request €900,000 to €8 million to create or upgrade infrastructure for AI, quantum, semiconductors, cybersecurity, space and other dual-use technologies.
-
-- Agency: Red.es
-- Budget: About €115 million
-- Beneficiaries: Public universities and university institutes, public research bodies and other public R&D centres
-- Projects: €900,000 to €8 million each
-- Aid intensity: Up to 95% in Andalusia, Canary Islands, Castilla-La Mancha and Extremadura; up to 80% in six other regions
-- Deadline: 9 December 2026
-
-Red.es's call for advanced research infrastructure in dual-use technologies, worth about €115 million, closes on 9 December 2026. It funds the creation and modernisation of research infrastructure for technologies with both civil and defence applications, including artificial intelligence, robotics, advanced computing, semiconductors, quantum technologies, cybersecurity, secure communications and space.
-Public universities and university institutes, public research bodies and other public R&D centres can apply for projects of €900,000 to €8 million, depending on the project and the regional budget available. Aid covers up to 95% of eligible costs in Andalusia, the Canary Islands, Castilla-La Mancha and Extremadura, and up to 80% in Castile and León, the Valencian Community, Galicia, Murcia, the Balearic Islands and Aragon. Applications are submitted through Red.es's electronic office and assessed competitively.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: dual-use infrastructure built now will position Spanish centres for the European Defence Fund, EDIP and the new EU defence-tech instruments. Eligible centres that have not yet applied have only days left and should focus on projects with clear links to EU programmes.
-
----
-
-## Ivace+i resolves first Valencian aid call for industrial mid-caps: €819,354 for 10 projects
-URL: https://news.ullswaterinvestments.com/2026/12/ivace-mid-caps-first-call-digital-transformation-819000/
-Date: 2026-12-02 · Category: Spain · Source: Ivace+i (https://www.ivace.es/index.php/es/noticias/notas-de-prensa/60311-ivace-i-resuelve-la-primera-convocatoria-de-ayudas-dirigida-a-mid-caps-de-la-comunitat-valenciana-por-valor-de-819-000-euros)
-
-The Valencian innovation agency funds digital transformation projects at mid-sized industrial companies, with grants of up to 45% and €100,000 per project.
-
-- Agency: Ivace+i (Generalitat Valenciana)
-- Call: First aid call for industrial mid-caps
-- Aid: €819,354 for 10 projects
-- Provinces: Valencia 5, Alicante 4, Castellón 1
-- Intensity: Up to 45% of eligible investment, maximum €100,000 per project
-- Beneficiaries include: Hilex, Actiu, Marazzi Iberia and Fermax
-
-The Valencian Institute of Business Competitiveness and Innovation (Ivace+i) has resolved its first aid call aimed specifically at industrial mid-caps, awarding €819,354 to ten digital transformation projects. Five are in the province of Valencia, four in Alicante and one in Castellón. Beneficiaries include Hilex Transformaciones Metálicas, Actiu Berbegal y Formas, Marazzi Iberia and Fermax Electrónica.
-The aid supports projects that use advanced technologies to improve production processes, add digital features to new products, integrate data capture and analysis systems, and develop innovative digital solutions. Grants cover up to 45% of eligible investment, with a maximum of €100,000 per project.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: mid-caps often fall between SME schemes and large-company programmes. A dedicated regional line is useful, and the same companies can combine it with CDTI loans and EU instruments that now explicitly target mid-caps, such as the STEP and EIB lines.
 
 ---

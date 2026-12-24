@@ -1,0 +1,43 @@
+{
+  "slug": "eib-310-million-iberdrola-electrification-spain-italy-portugal",
+  "date": "2026-12-23",
+  "category": "climate-energy",
+  "title": "EIB approves up to €310m for Iberdrola electrification projects",
+  "dek": "The first €100 million tranche is signed: the money backs solar self-consumption, EV charging, shore power for ports and electric industrial heat in Spain, Italy and Portugal.",
+  "key_facts": [
+    ["Borrower", "Iberdrola"],
+    ["EIB financing approved", "Up to €310 million"],
+    ["First tranche signed", "€100 million, in Madrid"],
+    ["Countries", "Spain, Italy and Portugal"],
+    ["Implementation", "Electrification projects through 2031"],
+    ["Frameworks", "EIB Group climate action priority, REPowerEU, TechEU"]
+  ],
+  "body": [
+    "The European Investment Bank announced on 23 December 2026 that it has approved up to €310 million in green financing for Iberdrola to speed up the electrification of the economy in Spain, Italy and Portugal. The bank and the utility have already signed the first €100 million tranche in Madrid, and the financing will allow Iberdrola to carry out electrification projects through 2031.",
+    "The investments fall into four areas. The first is solar: photovoltaic installations for businesses and industrial sites, plus shared self-consumption communities that let people who cannot put panels on their own property use solar power. The second is public charging for electric vehicles, from conventional to ultra-fast points. The third is shore-side electricity, so ships can plug into the grid while berthed in port. The fourth is industrial heat: thermal energy supply and storage able to deliver heat at up to 500°C, together with electric boilers and heat pumps, to replace fossil fuels, mainly natural gas, in industrial processes.",
+    "The EIB links the operation to the climate action priority of its Strategic Roadmap for 2024-2027 and to REPowerEU, the EU programme to cut dependence on fossil fuels. It also places the deal under TechEU, the EIB Group programme to accelerate innovation, which aims to mobilise €250 billion in investment for innovation across Europe by 2027."
+  ],
+  "why": "Ullswater Investments analysis: large utilities are using EIB money to roll out the very technologies that many smaller firms are developing, from high-temperature heat storage and industrial heat pumps to shore power and fast charging. For technology providers, integrators and installers, that means demand from big buyers backed by long-term public finance, and a useful reference when building consortia for Innovation Fund, LIFE or Horizon Europe proposals on industrial electrification. The explicit inclusion of electric industrial heat under TechEU is also a signal that the EIB treats process-heat decarbonisation as innovation, not only as conventional energy investment.",
+  "tags": ["EIB", "Iberdrola", "Electrification", "Industrial heat", "REPowerEU", "TechEU", "Spain"],
+  "source_name": "European Investment Bank",
+  "source_url": "https://www.eib.org/en/press/all/2026-535-eib-approves-up-to-eur310-million-in-green-financing-for-iberdrola-to-accelerate-electrification-in-spain-italy-and-portugal",
+  "es": {
+    "title": "El BEI aprueba hasta 310 millones para electrificación de Iberdrola",
+    "dek": "Firmado el primer tramo de 100 millones de euros: financia autoconsumo solar, recarga de vehículos eléctricos, electrificación de puertos y calor industrial eléctrico en España, Italia y Portugal.",
+    "key_facts": [
+      ["Prestatario", "Iberdrola"],
+      ["Financiación aprobada por el BEI", "Hasta 310 millones de euros"],
+      ["Primer tramo firmado", "100 millones de euros, en Madrid"],
+      ["Países", "España, Italia y Portugal"],
+      ["Ejecución", "Proyectos de electrificación hasta 2031"],
+      ["Marcos", "Prioridad de acción climática del Grupo BEI, REPowerEU, TechEU"]
+    ],
+    "body": [
+      "El Banco Europeo de Inversiones anunció el 23 de diciembre de 2026 que ha aprobado hasta 310 millones de euros en financiación verde para que Iberdrola acelere la electrificación de la economía en España, Italia y Portugal. El banco y la eléctrica ya han firmado en Madrid el primer tramo de 100 millones de euros, y la financiación permitirá a Iberdrola ejecutar proyectos de electrificación hasta 2031.",
+      "Las inversiones se agrupan en cuatro áreas. La primera es la solar: instalaciones fotovoltaicas para empresas e instalaciones industriales, además de comunidades de autoconsumo compartido que permiten usar energía solar a quienes no pueden instalar paneles en su propio inmueble. La segunda es la recarga pública de vehículos eléctricos, desde puntos convencionales hasta ultrarrápidos. La tercera es el suministro eléctrico en muelle, para que los buques se conecten a la red mientras están atracados en puerto. La cuarta es el calor industrial: soluciones de suministro y almacenamiento de energía térmica capaces de aportar calor de hasta 500 °C, junto con calderas eléctricas y bombas de calor, para sustituir combustibles fósiles, principalmente gas natural, en procesos industriales.",
+      "El BEI vincula la operación con la prioridad de acción climática de su Hoja de Ruta Estratégica 2024-2027 y con REPowerEU, el programa de la UE para reducir la dependencia de los combustibles fósiles. También la enmarca en TechEU, el programa del Grupo BEI para acelerar la innovación, que aspira a movilizar 250.000 millones de euros de inversión en innovación en toda Europa hasta 2027."
+    ],
+    "why": "Análisis de Ullswater Investments: las grandes eléctricas están usando financiación del BEI para desplegar precisamente las tecnologías que desarrollan muchas empresas más pequeñas, desde el almacenamiento térmico de alta temperatura y las bombas de calor industriales hasta la electrificación de puertos y la recarga rápida. Para proveedores de tecnología, integradores e instaladores, esto supone demanda de grandes compradores respaldada por financiación pública a largo plazo, y una referencia útil al formar consorcios para propuestas del Innovation Fund, LIFE u Horizonte Europa sobre electrificación industrial. La inclusión expresa del calor industrial eléctrico en TechEU indica además que el BEI trata la descarbonización del calor de proceso como innovación, y no solo como inversión energética convencional.",
+    "tags": ["BEI", "Iberdrola", "Electrificación", "Calor industrial", "REPowerEU", "TechEU", "España"]
+  }
+}
