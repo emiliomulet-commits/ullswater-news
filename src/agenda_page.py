@@ -55,6 +55,12 @@ def ics(items, lang, site, today):
         return "\r\n".join(r + [b.decode()])
     return "\r\n".join(fold(l) for l in out + ["END:VCALENDAR"]) + "\r\n"
 
+def feed(items, checked, site):
+    """/agenda.json: used by the www home page and by the knowledge base of the AI assistant."""
+    keep = lambda x: {"start": x["start"], "end": x["end"], "type": x["type"], "type_en": KIND[x["type"]][0], "type_es": KIND[x["type"]][1], "tender": x["tender"], "url": x["url"],
+                      **({"page": f"{site['url']}/events/{x['event']}/"} if x.get("event") else {}), "en": x["en"], "es": x["es"]}
+    return json.dumps({"checked": str(checked), "calendar": site["url"] + "/calendar/", "calendar_es": site["url"] + "/es/calendar/", "items": [keep(x) for x in items]}, ensure_ascii=False, indent=1)
+
 CSS = """<style>
 .ag{padding-top:22px;padding-bottom:40px}.ag [hidden]{display:none!important}
 .ag-bar{display:flex;flex-wrap:wrap;gap:8px}.ag input,.ag select,.ag button{font:inherit;color:inherit;min-height:44px}

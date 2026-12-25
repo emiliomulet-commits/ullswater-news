@@ -199,8 +199,8 @@ def page(title, desc, path, body, ld=None, cur=None, noindex=False, og="website"
     """path is the English path; the Spanish page lives at /es + path."""
     canon = SITE["url"] + P(path)
     # Webinars hub (/webinars/) is English only: in English it replaces the "Webinars" type listing; in Spanish it is linked as "Biblioteca de webinars (EN)".
-    items = [("/", T("All events"), "home")] + [(f"/type/{k}/", TY(k)[0], k) for k in TYPES if k in USED and (ES() or k != "webinar")] + \
-            [("@/webinars/", "Biblioteca de webinars (EN)" if ES() else "Webinars", "webinars"), ("/calendar/", T("EU Agenda"), "calendar"), ("/past/", T("Past events"), "past")]
+    items = [("/calendar/", T("EU Agenda"), "calendar"), ("/", T("All events"), "home")] + [(f"/type/{k}/", TY(k)[0], k) for k in TYPES if k in USED and (ES() or k != "webinar")] + \
+            [("@/webinars/", "Biblioteca de webinars (EN)" if ES() else "Webinars", "webinars"), ("/past/", T("Past events"), "past")]
     navs = "".join(f'<a href="{h[1:] if h.startswith("@") else P(h)}"{" aria-current=page" if k == cur else ""}>{E(t)}</a>' for h, t, k in items)
     alt = (f'<link rel="alternate" hreflang="en" href="{SITE["url"]}{path}"><link rel="alternate" hreflang="es" href="{SITE["url"]}/es{path}"><link rel="alternate" hreflang="x-default" href="{SITE["url"]}{path}">' if bilingual else "")
     switch = (f'<nav class="lang" aria-label="{T("Language")}"><a href="{path}" hreflang="en" lang="en"{"" if ES() else ' aria-current="true"'}>EN</a>'
@@ -425,13 +425,13 @@ def lang_pages(events, up, past):
         stats = f'<ul class="stats"><li><strong>{len(up)}</strong>próximos eventos</li><li><strong>{n["info-day"]}</strong>jornadas informativas</li><li><strong>{n["brokerage"]}</strong>eventos de brokerage</li></ul>'
         hero = (f'<section class="hero"><div class="wrap"><p class="kicker">Eventos de financiación UE</p><h1>Eventos de financiación europea: jornadas informativas y brokerage</h1>'
                 f'<p class="lead">Jornadas informativas oficiales y eventos de búsqueda de socios para formar consorcios y preparar propuestas para las convocatorias de 2027. Fechas y enlaces revisados el {nice(TODAY)}.</p>{stats}'
-                f'<div class="actions"><a class="btn" href="/calendar.ics">Añadir todos a mi calendario</a><a class="btn ghost" href="{CALLS}/closing-soon/">Plazos de las convocatorias</a></div>')
+                f'<div class="actions"><a class="btn" href="/es/calendar/">Ver el Calendario Agenda UE</a><a class="btn ghost" href="/calendar.ics">Añadir todos a mi calendario</a><a class="btn ghost" href="{CALLS}/closing-soon/">Plazos de las convocatorias</a></div>')
         title = f"Eventos de financiación europea {TODAY.year}–{TODAY.year+1}: jornadas informativas y brokerage · {SITE['org']}"
     else:
         stats = f'<ul class="stats"><li><strong>{len(up)}</strong>upcoming events</li><li><strong>{n["info-day"]}</strong>info days</li><li><strong>{n["brokerage"]}</strong>brokerage events</li></ul>'
         hero = (f'<section class="hero"><div class="wrap"><p class="kicker">EU Funding Events</p><h1>EU funding events: info days and brokerage</h1>'
                 f'<p class="lead">Official info days and partner-search events to build consortia and prepare proposals for the 2027 calls. Dates and links checked {nice(TODAY)}.</p>{stats}'
-                f'<div class="actions"><a class="btn" href="/calendar.ics">Add all to my calendar</a><a class="btn ghost" href="{CALLS}/closing-soon/">Call deadlines</a></div>')
+                f'<div class="actions"><a class="btn" href="/calendar/">Open the EU Agenda calendar</a><a class="btn ghost" href="/calendar.ics">Add all to my calendar</a><a class="btn ghost" href="{CALLS}/closing-soon/">Call deadlines</a></div>')
         title = f"EU funding events {TODAY.year}–{TODAY.year+1}: info days and brokerage · {SITE['org']}"
     write(P("/"), page(title, S("description"), "/", f'{hero}<nav class="chips" aria-label="{T("Programmes")}">{chips}</nav></div></section><div class="wrap">{by_month(up)}{cta}</div>', site_ld, cur="home"))
     for e in events:
@@ -485,6 +485,7 @@ def lang_pages(events, up, past):
         ("Calendario europeo con consultas normativas, reuniones de las instituciones, jornadas, congresos y licitaciones, con enlace a la fuente." if ES() else "European calendar of consultations, institutional meetings, info days, conferences and public tenders, each linked to its source."), "/calendar/",
         agenda_page.body(items, checked, LANG, MON_ES if ES() else MON_EN, nice, lambda slug: P(f"/events/{slug}/"), cta), cur="calendar"))
     write(P("/agenda.ics"), agenda_page.ics(items, LANG, SITE, TODAY))
+    if not ES(): write("/agenda.json", agenda_page.feed(items, checked, SITE))
     from email.utils import format_datetime
     now = format_datetime(datetime.datetime.now(datetime.timezone.utc))
     write(P("/feed.xml"), f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{E(S("name"))}</title><link>{SITE["url"]}{P("/")}</link><description>{E(S("description"))}</description><language>{LANG}</language><lastBuildDate>{now}</lastBuildDate>' +
