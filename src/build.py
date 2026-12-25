@@ -97,7 +97,7 @@ def span(e):
         return f"{s.day}–{t.day} de {MONTH(s.month-1)} de {s.year}" if ES() else f"{s.day}–{t.day} {MONTH(s.month-1)} {s.year}"
     return f"{nice(s)} – {nice(t)}"
 UI = {
-    "All events": "Todos los eventos", "Calendar": "Calendario", "Past events": "Eventos pasados", "Events": "Eventos", "EU funding events": "Eventos de financiación UE",
+    "All events": "Todos los eventos", "EU Agenda": "Agenda UE", "Calendar": "Calendario", "Past events": "Eventos pasados", "Events": "Eventos", "EU funding events": "Eventos de financiación UE",
     "EU Funding Advisors": "Asesores de financiación europea", "Editorial policy": "Política editorial", "EU Funding News": "Noticias de financiación UE",
     "Key facts": "Datos clave", "Date": "Fecha", "Type": "Tipo", "Format": "Formato", "Location": "Lugar", "Organiser": "Organizador", "Programme": "Programa", "Status": "Estado",
     "Event page and registration": "Página del evento e inscripción", "Add to calendar": "Añadir al calendario", "Apply with our support": "Solicítala con nuestro apoyo",
@@ -200,7 +200,7 @@ def page(title, desc, path, body, ld=None, cur=None, noindex=False, og="website"
     canon = SITE["url"] + P(path)
     # Webinars hub (/webinars/) is English only: in English it replaces the "Webinars" type listing; in Spanish it is linked as "Biblioteca de webinars (EN)".
     items = [("/", T("All events"), "home")] + [(f"/type/{k}/", TY(k)[0], k) for k in TYPES if k in USED and (ES() or k != "webinar")] + \
-            [("@/webinars/", "Biblioteca de webinars (EN)" if ES() else "Webinars", "webinars"), ("/calendar/", T("Calendar"), "calendar"), ("/past/", T("Past events"), "past")]
+            [("@/webinars/", "Biblioteca de webinars (EN)" if ES() else "Webinars", "webinars"), ("/calendar/", T("EU Agenda"), "calendar"), ("/past/", T("Past events"), "past")]
     navs = "".join(f'<a href="{h[1:] if h.startswith("@") else P(h)}"{" aria-current=page" if k == cur else ""}>{E(t)}</a>' for h, t, k in items)
     alt = (f'<link rel="alternate" hreflang="en" href="{SITE["url"]}{path}"><link rel="alternate" hreflang="es" href="{SITE["url"]}/es{path}"><link rel="alternate" hreflang="x-default" href="{SITE["url"]}{path}">' if bilingual else "")
     switch = (f'<nav class="lang" aria-label="{T("Language")}"><a href="{path}" hreflang="en" lang="en"{"" if ES() else ' aria-current="true"'}>EN</a>'
@@ -469,20 +469,22 @@ def lang_pages(events, up, past):
                 calls_link=call_url(sv[0]["calls"][0]) if sv[0].get("calls") else None)
     if ES():
         listing("/past/", "Eventos de financiación europea ya celebrados", "Eventos ya celebrados, que se mantienen como referencia.", past, "past", noindex=not past)
-        write(P("/calendar/"), page(f"Calendario de eventos de financiación europea · {S('short')}", "Calendario de próximos eventos de financiación europea, por meses, con un archivo para suscribirte desde tu propio calendario.", "/calendar/",
-            f'<section class="hero"><div class="wrap"><p class="kicker">Calendario</p><h1>Calendario de eventos de financiación europea</h1><p class="lead">{len(up)} próximos eventos por meses. Añádelos todos a Outlook, Google Calendar o Apple Calendar.</p><div class="actions"><a class="btn" href="/calendar.ics">Descargar el archivo de calendario</a></div></div></section><div class="wrap">{by_month(up)}</div>', cur="calendar"))
         write(P("/about/"), page(f"Quiénes somos y política editorial · {S('short')}", "Cómo selecciona y comprueba Ullswater Investments los eventos de financiación europea que publica este sitio.", "/about/",
             f"""<div class="about"><h1>Sobre Eventos de financiación UE</h1><p>Eventos de financiación UE es una publicación de {E(SITE['org_legal'])}, firma de asesoramiento en financiación europea con sede en Madrid. Recoge eventos que ayudan a empresas, investigadores y consorcios a preparar propuestas de financiación europea.</p>
 <h2>Cómo se comprueban los eventos</h2><ul><li>Cada evento enlaza a la página del organizador o a un Punto Nacional de Contacto o fuente de socios reconocida.</li><li>Las fechas, lugares y formatos se comprueban con esa fuente antes de publicar.</li><li>Nuestros comentarios sobre por qué importa un evento son análisis y no añaden datos nuevos.</li><li>Cada evento se publica en inglés y en español; la versión en español es una traducción fiel de la inglesa.</li><li>Confirma siempre los detalles con el organizador antes de inscribirte o viajar.</li></ul>
 <p>Correcciones: <a href="mailto:{SITE['email']}">{SITE['email']}</a>.</p></div>"""))
     else:
         listing("/past/", "Past EU funding events", "Events already held, kept for reference.", past, "past", noindex=not past)
-        write("/calendar/", page(f"EU funding events calendar · {SITE['short']}", "Calendar of upcoming EU funding events, by month, with a subscription file for your own calendar.", "/calendar/",
-            f'<section class="hero"><div class="wrap"><p class="kicker">Calendar</p><h1>EU funding events calendar</h1><p class="lead">{len(up)} upcoming events by month. Add them all to Outlook, Google Calendar or Apple Calendar.</p><div class="actions"><a class="btn" href="/calendar.ics">Download calendar file</a></div></div></section><div class="wrap">{by_month(up)}</div>', cur="calendar"))
         write("/about/", page(f"About and editorial policy · {SITE['short']}", "How Ullswater Investments selects and checks the EU funding events listed on this site.", "/about/",
             f"""<div class="about"><h1>About EU Funding Events</h1><p>EU Funding Events is published by {E(SITE['org_legal'])}, a Madrid-based European funding advisory firm. It lists events that help companies, researchers and consortia prepare EU funding proposals.</p>
 <h2>How events are checked</h2><ul><li>Every event links to the organiser's page or to a recognised National Contact Point or partner source.</li><li>Dates, locations and formats are checked against that source before publication.</li><li>Our comments on why an event matters are analysis and add no new facts.</li><li>Every event is published in English and Spanish; the Spanish version is a faithful translation of the English one.</li><li>Always confirm details with the organiser before registering or travelling.</li></ul>
 <p>Corrections: <a href="mailto:{SITE['email']}">{SITE['email']}</a>.</p></div>"""))
+    import agenda_page
+    items, checked = agenda_page.load(SRC, up, (PROGS, PROGS_ES), TODAY)
+    write(P("/calendar/"), page(("Calendario Agenda UE: fondos, normas y licitaciones · " if ES() else "EU Agenda calendar: funding, rules and tenders · ") + S("short"),
+        ("Calendario europeo con consultas normativas, reuniones de las instituciones, jornadas, congresos y licitaciones, con enlace a la fuente." if ES() else "European calendar of consultations, institutional meetings, info days, conferences and public tenders, each linked to its source."), "/calendar/",
+        agenda_page.body(items, checked, LANG, MON_ES if ES() else MON_EN, nice, lambda slug: P(f"/events/{slug}/"), cta), cur="calendar"))
+    write(P("/agenda.ics"), agenda_page.ics(items, LANG, SITE, TODAY))
     from email.utils import format_datetime
     now = format_datetime(datetime.datetime.now(datetime.timezone.utc))
     write(P("/feed.xml"), f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{E(S("name"))}</title><link>{SITE["url"]}{P("/")}</link><description>{E(S("description"))}</description><language>{LANG}</language><lastBuildDate>{now}</lastBuildDate>' +

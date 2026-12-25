@@ -1,0 +1,3594 @@
+{
+ "checked": "2026-12-25",
+ "items": [
+  {
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18853-European-Health-Data-Space-Data-Quality-and-Utility-Label_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: EHDS data quality and utility label",
+    "programme": "EHDS",
+    "topic": "Health",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: EHDS: etiqueta de calidad y utilidad de los datos",
+    "programme": "EHDS",
+    "topic": "Salud",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-06",
+   "end": "2027-01-07",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://commission.europa.eu/about/organisation/college-commissioners/calendar-items-president-and-commissioners_en",
+   "direct": false,
+   "en": {
+    "title": "Budget Commissioner Piotr Serafin visits Vilnius for the opening of the Lithuanian presidency",
+    "programme": "MFF 2028-2034",
+    "topic": "EU budget",
+    "place": "Vilnius"
+   },
+   "es": {
+    "title": "Visita del comisario de Presupuesto, Piotr Serafin, a Vilna por la inauguración de la presidencia lituana",
+    "programme": "MFP 2028-2034",
+    "topic": "Presupuesto UE",
+    "place": "Vilna"
+   }
+  },
+  {
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19792-EU-emissions-trading-system-ETS2-verification-simplification-for-regulated-entities-with-low-emissions_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: ETS2 simplified verification for entities with low emissions",
+    "programme": "ETS2",
+    "topic": "Climate action",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: ETS2: verificación simplificada para entidades con pocas emisiones",
+    "programme": "ETS2",
+    "topic": "Acción por el clima",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://www.enisa.europa.eu/events",
+   "direct": false,
+   "en": {
+    "title": "ENISA: Anonymous to whom? An engineering view",
+    "programme": "GDPR",
+    "topic": "Data protection",
+    "place": "Online"
+   },
+   "es": {
+    "title": "ENISA: ¿anónimo para quién? Una visión de ingeniería",
+    "programme": "RGPD",
+    "topic": "Protección de datos",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "type": "policy",
+   "tender": "related",
+   "url": "https://www.europarl.europa.eu/committees/en/budg/home/highlights",
+   "direct": false,
+   "en": {
+    "title": "European Parliament Committee on Budgets (BUDG) meeting",
+    "programme": "MFF 2028-2034",
+    "topic": "EU budget",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Reunión de la comisión de Presupuestos (BUDG) del Parlamento",
+    "programme": "MFP 2028-2034",
+    "topic": "Presupuesto UE",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://digital-strategy.ec.europa.eu/en/events/data-union-conference",
+   "direct": true,
+   "en": {
+    "title": "Data Union Conference",
+    "programme": "Data Union Strategy",
+    "topic": "Data and AI",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Conferencia sobre la Unión de Datos (Data Union Conference)",
+    "programme": "Estrategia de la Unión de Datos",
+    "topic": "Datos e IA",
+    "place": "Bruselas"
+   },
+   "event": "data-union-conference-2027"
+  },
+  {
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://apre.it/eventi/",
+   "direct": false,
+   "en": {
+    "title": "ERC Advanced Grant 2026 interview: preparation session",
+    "programme": "ERC",
+    "topic": "Excellent science",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Entrevista del ERC Advanced Grant 2026: sesión de preparación",
+    "programme": "ERC",
+    "topic": "Ciencia de excelencia",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-12",
+   "end": "2027-02-02",
+   "type": "training",
+   "tender": "no",
+   "url": "https://digital-strategy.ec.europa.eu/en/events/webseries-21-training-broadband-competence-offices",
+   "direct": true,
+   "en": {
+    "title": "WEBseries 21: training for Broadband Competence Offices",
+    "programme": "CEF Digital",
+    "topic": "Connectivity",
+    "place": "Online"
+   },
+   "es": {
+    "title": "WEBseries 21: formación para centros de competencia de banda ancha",
+    "programme": "CEF Digital",
+    "topic": "Conectividad",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "type": "policy",
+   "tender": "yes",
+   "url": "https://www.cor.europa.eu/en/plenaries-events/upcoming-events",
+   "direct": false,
+   "en": {
+    "title": "Stakeholder consultation on the Public Procurement Act",
+    "programme": "Public procurement reform",
+    "topic": "Public procurement",
+    "place": "Brussels and online"
+   },
+   "es": {
+    "title": "Consulta a las partes interesadas sobre la Ley de Contratación Pública (Public Procurement Act)",
+    "programme": "Reforma de la contratación pública",
+    "topic": "Contratación pública",
+    "place": "Bruselas e híbrido"
+   }
+  },
+  {
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://www.ffg.at/en/europe/events/edf-info-day_2027-01-13",
+   "direct": true,
+   "en": {
+    "title": "EDF Info Day AT 2027: international European Defence Fund day",
+    "programme": "EDF",
+    "topic": "Defence",
+    "place": "Vienna"
+   },
+   "es": {
+    "title": "EDF Info Day AT 2027: jornada internacional del Fondo Europeo de Defensa",
+    "programme": "EDF",
+    "topic": "Defensa",
+    "place": "Viena"
+   },
+   "event": "edf-info-day-austria-2027"
+  },
+  {
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://luxinnovation.lu/events",
+   "direct": false,
+   "en": {
+    "title": "Horizon Europe's EIC in 2027: from research to market",
+    "programme": "EIC",
+    "topic": "Start-ups and investment",
+    "place": "Esch-sur-Alzette"
+   },
+   "es": {
+    "title": "El EIC de Horizonte Europa en 2027: de la investigación al mercado",
+    "programme": "EIC",
+    "topic": "Startups e inversión",
+    "place": "Esch-sur-Alzette"
+   }
+  },
+  {
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://environment.ec.europa.eu/events/stakeholder-workshop-bio-based-plastic-packaging-2027-01-13_en",
+   "direct": true,
+   "en": {
+    "title": "Workshop on biobased plastic packaging",
+    "programme": "Packaging Regulation (PPWR)",
+    "topic": "Circular economy",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Taller sobre envases de plástico de origen biológico",
+    "programme": "Reglamento de Envases (PPWR)",
+    "topic": "Economía circular",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-13",
+   "end": "2027-01-14",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://research-innovation-community.ec.europa.eu/events/3zC9IT5qNjzK3t74ACHOwW/overview",
+   "direct": true,
+   "en": {
+    "title": "Horizon Europe info days: Cluster 6 (2027 calls)",
+    "programme": "Horizon Europe · Cluster 6",
+    "topic": "Food and environment",
+    "place": "Brussels and online"
+   },
+   "es": {
+    "title": "Info days de Horizonte Europa: clúster 6 (convocatoria 2027)",
+    "programme": "Horizonte Europa · clúster 6",
+    "topic": "Alimentación y medio ambiente",
+    "place": "Bruselas e híbrido"
+   },
+   "event": "horizon-europe-cluster-6-info-day"
+  },
+  {
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "type": "business",
+   "tender": "no",
+   "url": "https://eic.ec.europa.eu/events_en",
+   "direct": false,
+   "en": {
+    "title": "2nd EIC virtual talent and venture-building matchmaking",
+    "programme": "EIC",
+    "topic": "Start-ups and investment",
+    "place": "Online"
+   },
+   "es": {
+    "title": "2.º encuentro virtual de talento para creación de empresas del EIC",
+    "programme": "EIC",
+    "topic": "Startups e inversión",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "type": "committee",
+   "tender": "related",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings",
+   "direct": false,
+   "en": {
+    "title": "CEF Energy Coordination Committee",
+    "programme": "CEF Energy",
+    "topic": "Energy",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Comité de coordinación de CEF Energía",
+    "programme": "CEF Energía",
+    "topic": "Energía",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://www.interregeurope.eu/news-and-events/events",
+   "direct": false,
+   "en": {
+    "title": "Interreg Europe: closing first-call projects",
+    "programme": "Interreg Europe",
+    "topic": "Cohesion and ERDF",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Interreg Europe: cierre de proyectos de la primera convocatoria",
+    "programme": "Interreg Europe",
+    "topic": "Cohesión y FEDER",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://eventos.cdti.es/en",
+   "direct": false,
+   "en": {
+    "title": "IHI info day: calls 14 and 15",
+    "programme": "IHI JU",
+    "topic": "Health",
+    "place": "Spain"
+   },
+   "es": {
+    "title": "Jornada informativa IHI: convocatorias 14 y 15",
+    "programme": "IHI JU",
+    "topic": "Salud",
+    "place": "España"
+   }
+  },
+  {
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "type": "webinar",
+   "tender": "yes",
+   "url": "https://forum-vergabe.de/veranstaltung/gespraechskreis-digitale-transformation-public-procurement-act-ein-vergaberecht-fuer-die-digitale-transformation-online/",
+   "direct": true,
+   "en": {
+    "title": "Public Procurement Act: a procurement law for the digital transformation?",
+    "programme": "Public procurement reform",
+    "topic": "Public procurement",
+    "place": "Online, in German"
+   },
+   "es": {
+    "title": "Public Procurement Act: ¿una ley de contratación para la transformación digital?",
+    "programme": "Reforma de la contratación pública",
+    "topic": "Contratación pública",
+    "place": "En línea, en alemán"
+   }
+  },
+  {
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://www.europarl.europa.eu/committees/en/cont/home/highlights",
+   "direct": false,
+   "en": {
+    "title": "European Parliament Committee on Budgetary Control (CONT) meeting",
+    "programme": "EU funds control",
+    "topic": "EU budget",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Reunión de la comisión de Control Presupuestario (CONT) del Parlamento",
+    "programme": "Control de fondos UE",
+    "topic": "Presupuesto UE",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://interoperable-europe.ec.europa.eu/upcoming-events",
+   "direct": false,
+   "en": {
+    "title": "DCAT-AP webinar for high-value datasets",
+    "programme": "Open Data Directive",
+    "topic": "Data and AI",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Webinar DCAT-AP para conjuntos de datos de alto valor",
+    "programme": "Directiva de Datos Abiertos",
+    "topic": "Datos e IA",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "type": "brokerage",
+   "tender": "no",
+   "url": "https://bdva.eu/events/",
+   "direct": false,
+   "en": {
+    "title": "Apply AI: info day and brokerage on challenge-driven AI innovation",
+    "programme": "Digital Europe",
+    "topic": "Data and AI",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Apply AI: info day y brokerage de innovación en IA por retos",
+    "programme": "Europa Digital",
+    "topic": "Datos e IA",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "type": "brokerage",
+   "tender": "no",
+   "url": "https://bdva.eu/events/",
+   "direct": false,
+   "en": {
+    "title": "Apply AI: info day and brokerage on AI-powered robotics for industry",
+    "programme": "Digital Europe",
+    "topic": "Data and AI",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Apply AI: info day y brokerage de robótica con IA para la industria",
+    "programme": "Europa Digital",
+    "topic": "Datos e IA",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14622-Digital-Fairness-Act_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: Digital Fairness Act",
+    "programme": "Digital Fairness Act",
+    "topic": "Digital",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: Ley de Equidad Digital (Digital Fairness Act)",
+    "programme": "Digital Fairness Act",
+    "topic": "Digital",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-15",
+   "end": "2027-01-16",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://joint-research-centre.ec.europa.eu/events_en",
+   "direct": false,
+   "en": {
+    "title": "Sustainable regional economic development: resilience and sustainability",
+    "programme": "Cohesion policy",
+    "topic": "Cohesion and ERDF",
+    "place": "Casamassima"
+   },
+   "es": {
+    "title": "Desarrollo económico regional sostenible: resiliencia y sostenibilidad",
+    "programme": "Política de cohesión",
+    "topic": "Cohesión y FEDER",
+    "place": "Casamassima"
+   }
+  },
+  {
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "type": "policy",
+   "tender": "related",
+   "url": "https://www.eesc.europa.eu/en/agenda/our-events/events",
+   "direct": false,
+   "en": {
+    "title": "Public hearing: towards a consensus on the next Multiannual Financial Framework",
+    "programme": "MFF 2028-2034",
+    "topic": "EU budget",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Audiencia pública: hacia un consenso sobre el próximo Marco Financiero Plurianual",
+    "programme": "MFP 2028-2034",
+    "topic": "Presupuesto UE",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://www.cbe.europa.eu/events",
+   "direct": false,
+   "en": {
+    "title": "Bioeconomy and circular economy in Horizon Europe",
+    "programme": "CBE JU and Cluster 6",
+    "topic": "Bioeconomy",
+    "place": "Paris"
+   },
+   "es": {
+    "title": "Bioeconomía y economía circular en Horizonte Europa",
+    "programme": "CBE JU y clúster 6",
+    "topic": "Bioeconomía",
+    "place": "París"
+   }
+  },
+  {
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17992-Evaluation-of-the-EU-rules-on-health-technology-assessment_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: evaluation of the health technology rules",
+    "programme": "HTA Regulation",
+    "topic": "Health",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: evaluación de las normas de tecnologías sanitarias",
+    "programme": "Reglamento HTA",
+    "topic": "Salud",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19393-Limited-assurance-standards-for-sustainability-reporting_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: limited assurance standards for sustainability reporting",
+    "programme": "CSRD",
+    "topic": "Sustainable finance",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: normas de aseguramiento limitado de informes de sostenibilidad",
+    "programme": "CSRD",
+    "topic": "Finanzas sostenibles",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "type": "committee",
+   "tender": "no",
+   "url": "https://ec.europa.eu/transparency/expert-groups-register/screen/meetings",
+   "direct": false,
+   "en": {
+    "title": "Ecodesign Forum: textile apparel",
+    "programme": "Ecodesign (ESPR)",
+    "topic": "Circular economy",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Foro de Ecodiseño: prendas textiles",
+    "programme": "Ecodiseño (ESPR)",
+    "topic": "Economía circular",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://www.ihi.europa.eu/news-events/events",
+   "direct": false,
+   "en": {
+    "title": "IHI Call Days: calls 14 and 15",
+    "programme": "IHI JU",
+    "topic": "Health",
+    "place": "Online"
+   },
+   "es": {
+    "title": "IHI Call Days: convocatorias 14 y 15",
+    "programme": "IHI JU",
+    "topic": "Salud",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-18",
+   "end": "2027-01-21",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://www.europarl.europa.eu/plenary/en/agendas.html",
+   "direct": false,
+   "en": {
+    "title": "European Parliament plenary session",
+    "programme": "Several files",
+    "topic": "EU legislation",
+    "place": "Strasbourg"
+   },
+   "es": {
+    "title": "Pleno del Parlamento Europeo",
+    "programme": "Varias normas",
+    "topic": "Legislación UE",
+    "place": "Estrasburgo"
+   }
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://www.cbe.europa.eu/events",
+   "direct": false,
+   "en": {
+    "title": "CBE JU: national info day in Sweden",
+    "programme": "CBE JU",
+    "topic": "Bioeconomy",
+    "place": "Online"
+   },
+   "es": {
+    "title": "CBE JU: info day nacional de Suecia",
+    "programme": "CBE JU",
+    "topic": "Bioeconomía",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://www.eesc.europa.eu/en/agenda/our-events/events",
+   "direct": false,
+   "en": {
+    "title": "CCMI/272 opinion: raw materials and material circularity (Circular Economy Act)",
+    "programme": "Circular Economy Act",
+    "topic": "Circular economy",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Dictamen CCMI/272: materias primas y circularidad de materiales (Ley de Economía Circular)",
+    "programme": "Ley de Economía Circular",
+    "topic": "Economía circular",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://climate.ec.europa.eu/citizens-stakeholders/events/if26-national-info-day-austria-2027-01-19_en",
+   "direct": true,
+   "en": {
+    "title": "Innovation Fund 2026: national info day in Austria",
+    "programme": "Innovation Fund",
+    "topic": "Clean technologies",
+    "place": "Austria"
+   },
+   "es": {
+    "title": "Innovation Fund 2026: info day nacional de Austria",
+    "programme": "Innovation Fund",
+    "topic": "Tecnologías limpias",
+    "place": "Austria"
+   }
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://climate.ec.europa.eu/citizens-stakeholders/events/if26-national-info-day-czechia-2027-01-19_en",
+   "direct": true,
+   "en": {
+    "title": "Innovation Fund 2026: national info day in Czechia",
+    "programme": "Innovation Fund",
+    "topic": "Clean technologies",
+    "place": "Czechia"
+   },
+   "es": {
+    "title": "Innovation Fund 2026: info day nacional de Chequia",
+    "programme": "Innovation Fund",
+    "topic": "Tecnologías limpias",
+    "place": "Chequia"
+   }
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://climate.ec.europa.eu/citizens-stakeholders/events/if26-national-info-day-estonia-2027-01-19_en",
+   "direct": true,
+   "en": {
+    "title": "Innovation Fund 2026: national info day in Estonia",
+    "programme": "Innovation Fund",
+    "topic": "Clean technologies",
+    "place": "Estonia"
+   },
+   "es": {
+    "title": "Innovation Fund 2026: info day nacional de Estonia",
+    "programme": "Innovation Fund",
+    "topic": "Tecnologías limpias",
+    "place": "Estonia"
+   }
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://climate.ec.europa.eu/citizens-stakeholders/events/if26-smes-call-online-webinar-belgium-and-netherlands-2027-01-19_en",
+   "direct": true,
+   "en": {
+    "title": "Innovation Fund 2026: webinar for SMEs in Belgium and the Netherlands",
+    "programme": "Innovation Fund",
+    "topic": "Clean technologies",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Innovation Fund 2026: webinar para pymes de Bélgica y Países Bajos",
+    "programme": "Innovation Fund",
+    "topic": "Tecnologías limpias",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://eventos.cdti.es/en",
+   "direct": false,
+   "en": {
+    "title": "Horizon Europe Cluster 4 (Digital) and Digital Europe 2027 info day",
+    "programme": "Horizon Europe · Cluster 4 and Digital Europe",
+    "topic": "Data and AI",
+    "place": "Spain"
+   },
+   "es": {
+    "title": "Jornada de Horizonte Europa clúster 4 (Digital) y Europa Digital 2027",
+    "programme": "Horizonte Europa · clúster 4 y Europa Digital",
+    "topic": "Datos e IA",
+    "place": "España"
+   }
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://finance.ec.europa.eu/events/platform-sustainable-finance-webinar-2027-01-19_en",
+   "direct": true,
+   "en": {
+    "title": "Platform on Sustainable Finance webinar",
+    "programme": "EU Taxonomy",
+    "topic": "Sustainable finance",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Webinar de la Plataforma de Finanzas Sostenibles",
+    "programme": "Taxonomía de la UE",
+    "topic": "Finanzas sostenibles",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-20",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://bdva.eu/events/genai4eu-forum/",
+   "direct": true,
+   "en": {
+    "title": "GenAI4EU Forum",
+    "programme": "Digital Europe and Horizon Europe",
+    "topic": "Data and AI",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "GenAI4EU Forum",
+    "programme": "Europa Digital y Horizonte Europa",
+    "topic": "Datos e IA",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-21",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://www.clean-hydrogen.europa.eu/media/events/hyvolution-2027-2027-01-19_en",
+   "direct": true,
+   "en": {
+    "title": "Hyvolution 2027",
+    "programme": "Clean Hydrogen JU",
+    "topic": "Hydrogen",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Hyvolution 2027",
+    "programme": "Clean Hydrogen JU",
+    "topic": "Hidrógeno",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-19",
+   "end": "2027-01-21",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://www.euspa.europa.eu/newsroom-events/events",
+   "direct": false,
+   "en": {
+    "title": "Winter Satellite Workshop",
+    "programme": "EU Space Programme",
+    "topic": "Space",
+    "place": "Helsinki"
+   },
+   "es": {
+    "title": "Winter Satellite Workshop",
+    "programme": "Programa Espacial de la UE",
+    "topic": "Espacio",
+    "place": "Helsinki"
+   }
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://www.eesc.europa.eu/en/agenda/our-events/events",
+   "direct": false,
+   "en": {
+    "title": "Public hearing on tax reform and the single market",
+    "programme": "Single market",
+    "topic": "Taxation",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Audiencia pública sobre reforma fiscal y mercado único",
+    "programme": "Mercado único",
+    "topic": "Fiscalidad",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://research-and-innovation.ec.europa.eu/booster-info-sessions/booster-info-session-free-guidance-eu-funded-research-results-2026-10-21_en",
+   "direct": true,
+   "en": {
+    "title": "Booster: free support for EU project results",
+    "programme": "Horizon Europe",
+    "topic": "Exploitation of results",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Booster: asesoramiento gratuito para resultados de proyectos UE",
+    "programme": "Horizonte Europa",
+    "topic": "Explotación de resultados",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "rules",
+   "tender": "related",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18579-European-Health-Data-Space-common-specifications-for-the-harmonised-software-components-of-EHR-systems_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: EHDS common specifications for electronic health record systems",
+    "programme": "EHDS",
+    "topic": "Health",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: EHDS: especificaciones comunes de los sistemas de historia clínica electrónica",
+    "programme": "EHDS",
+    "topic": "Salud",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "committee",
+   "tender": "no",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings",
+   "direct": false,
+   "en": {
+    "title": "Committee on the Agricultural Funds",
+    "programme": "CAP",
+    "topic": "Agri-food",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Comité de los Fondos Agrícolas",
+    "programme": "PAC",
+    "topic": "Agroalimentación",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "committee",
+   "tender": "no",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings",
+   "direct": false,
+   "en": {
+    "title": "Horizon Europe programme committee: Marie Skłodowska-Curie Actions",
+    "programme": "Horizon Europe · MSCA",
+    "topic": "Excellent science",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Comité del programa Horizonte Europa: Acciones Marie Skłodowska-Curie",
+    "programme": "Horizonte Europa · MSCA",
+    "topic": "Ciencia de excelencia",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://climate.ec.europa.eu/citizens-stakeholders/events/if26-national-info-day-malta-2027-01-20_en",
+   "direct": true,
+   "en": {
+    "title": "Innovation Fund 2026: national info day in Malta",
+    "programme": "Innovation Fund",
+    "topic": "Clean technologies",
+    "place": "Malta"
+   },
+   "es": {
+    "title": "Innovation Fund 2026: info day nacional de Malta",
+    "programme": "Innovation Fund",
+    "topic": "Tecnologías limpias",
+    "place": "Malta"
+   }
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://climate.ec.europa.eu/citizens-stakeholders/events/if26-national-info-day-norway-2027-01-20_en",
+   "direct": true,
+   "en": {
+    "title": "Innovation Fund 2026: national info day in Norway",
+    "programme": "Innovation Fund",
+    "topic": "Clean technologies",
+    "place": "Norway"
+   },
+   "es": {
+    "title": "Innovation Fund 2026: info day nacional de Noruega",
+    "programme": "Innovation Fund",
+    "topic": "Tecnologías limpias",
+    "place": "Noruega"
+   }
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "market",
+   "tender": "yes",
+   "url": "https://www.ariaspa.it/wps/portal/Aria/Home/chi-siamo/comunicazione/notizie-ed-eventi/DettaglioNews/news2026/nws-21-dic-consultazione-vaccinazioni/nws-21-dic-consultazione-vaccinazioni",
+   "direct": true,
+   "en": {
+    "title": "ARIA market consultation closes: vaccines and value-based procurement",
+    "programme": "Healthcare procurement",
+    "topic": "Public procurement",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta al mercado de ARIA: vacunas y compra basada en valor",
+    "programme": "Compra pública sanitaria",
+    "topic": "Contratación pública",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "supplier",
+   "tender": "yes",
+   "url": "https://innovativeanskaffelser.no/kalender/digital-rundebordskonferanse-for-anskaffelse-av-velferdsteknologi/",
+   "direct": true,
+   "en": {
+    "title": "Digital round table on procuring welfare technology",
+    "programme": "Innovation procurement",
+    "topic": "Public procurement",
+    "place": "Online, in Norwegian"
+   },
+   "es": {
+    "title": "Mesa redonda digital sobre compra de tecnología asistencial",
+    "programme": "Compra pública innovadora",
+    "topic": "Contratación pública",
+    "place": "En línea, en noruego"
+   }
+  },
+  {
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://hadea.ec.europa.eu/events/entrepreneurs-dialogue-opportunities-and-challenges-ai-sector-2027-01-21_en",
+   "direct": true,
+   "en": {
+    "title": "Dialogue with entrepreneurs: opportunities and challenges in the AI sector",
+    "programme": "AI Act and Digital Europe",
+    "topic": "Data and AI",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Diálogo con emprendedores: oportunidades y retos del sector de la IA",
+    "programme": "Ley de IA y Europa Digital",
+    "topic": "Datos e IA",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "business",
+   "tender": "no",
+   "url": "https://luxinnovation.lu/events",
+   "direct": false,
+   "en": {
+    "title": "Healthtech Matchmaking Breakfast 2027",
+    "programme": "EU4Health",
+    "topic": "Health",
+    "place": "Luxembourg"
+   },
+   "es": {
+    "title": "Healthtech Matchmaking Breakfast 2027",
+    "programme": "EU4Health",
+    "topic": "Salud",
+    "place": "Luxemburgo"
+   }
+  },
+  {
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://climate.ec.europa.eu/citizens-stakeholders/events/if26-national-info-day-germany-2027-01-21_en",
+   "direct": true,
+   "en": {
+    "title": "Innovation Fund 2026: national info day in Germany",
+    "programme": "Innovation Fund",
+    "topic": "Clean technologies",
+    "place": "Germany"
+   },
+   "es": {
+    "title": "Innovation Fund 2026: info day nacional de Alemania",
+    "programme": "Innovation Fund",
+    "topic": "Tecnologías limpias",
+    "place": "Alemania"
+   }
+  },
+  {
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://climate.ec.europa.eu/citizens-stakeholders/events/if26-national-info-day-denmark-2027-01-21_en",
+   "direct": true,
+   "en": {
+    "title": "Innovation Fund 2026: national info day in Denmark",
+    "programme": "Innovation Fund",
+    "topic": "Clean technologies",
+    "place": "Denmark"
+   },
+   "es": {
+    "title": "Innovation Fund 2026: info day nacional de Dinamarca",
+    "programme": "Innovation Fund",
+    "topic": "Tecnologías limpias",
+    "place": "Dinamarca"
+   }
+  },
+  {
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://www.interregeurope.eu/news-and-events/events",
+   "direct": false,
+   "en": {
+    "title": "Interreg Europe: green finance and the EU taxonomy",
+    "programme": "Interreg Europe",
+    "topic": "Sustainable finance",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Interreg Europe: financiación verde y taxonomía de la UE",
+    "programme": "Interreg Europe",
+    "topic": "Finanzas sostenibles",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://eventos.cdti.es/en",
+   "direct": false,
+   "en": {
+    "title": "Eurostars webinars (deadline 4 March 2027)",
+    "programme": "Eurostars-3",
+    "topic": "Innovative SMEs",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Webinars para Eurostars (cierre el 4 de marzo de 2027)",
+    "programme": "Eurostars-3",
+    "topic": "Pymes innovadoras",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20037-Evaluation-of-the-Digital-Services-Act_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: evaluation of the Digital Services Act (DSA)",
+    "programme": "DSA",
+    "topic": "Digital",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: evaluación de la Ley de Servicios Digitales (DSA)",
+    "programme": "DSA",
+    "topic": "Digital",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://www.horizonteeuropa.es/save-date-infoday-nacional-eic-pathfinder-y-transitition-2027",
+   "direct": true,
+   "en": {
+    "title": "EIC Pathfinder and EIC Transition 2027 national day",
+    "programme": "EIC",
+    "topic": "Start-ups and investment",
+    "place": "Madrid"
+   },
+   "es": {
+    "title": "Jornada nacional EIC Pathfinder y EIC Transition 2027",
+    "programme": "EIC",
+    "topic": "Startups e inversión",
+    "place": "Madrid"
+   },
+   "event": "national-info-day-eic-pathfinder-transition-2027"
+  },
+  {
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14770-European-climate-resilience-and-risk-management-law_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: European climate resilience and risk management law",
+    "programme": "Climate resilience law",
+    "topic": "Climate action",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: Ley europea de resiliencia climática y gestión de riesgos",
+    "programme": "Ley de resiliencia climática",
+    "topic": "Acción por el clima",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "type": "rules",
+   "tender": "related",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14532-European-Critical-Communication-System_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: European Critical Communication System",
+    "programme": "EUCCS",
+    "topic": "Security",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: Sistema Europeo de Comunicaciones Críticas",
+    "programme": "EUCCS",
+    "topic": "Seguridad",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19073-Targeted-revision-and-simplification-of-ReFuelEU-Aviation-Regulation_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: simplification of the ReFuelEU Aviation Regulation",
+    "programme": "ReFuelEU Aviation",
+    "topic": "Transport",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: simplificación del Reglamento ReFuelEU Aviation",
+    "programme": "ReFuelEU Aviation",
+    "topic": "Transporte",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://commission.europa.eu/about/organisation/college-commissioners/calendar-items-president-and-commissioners_en",
+   "direct": false,
+   "en": {
+    "title": "Structured dialogue between Commissioner Zaharieva and the ITRE committee",
+    "programme": "FP10 and Horizon Europe",
+    "topic": "Research and innovation",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Diálogo estructurado de la comisaria Zaharieva con la comisión ITRE",
+    "programme": "FP10 y Horizonte Europa",
+    "topic": "Investigación e innovación",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-25",
+   "end": "2027-01-26",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://www.europarl.europa.eu/committees/en/cont/home/highlights",
+   "direct": false,
+   "en": {
+    "title": "European Parliament Committee on Budgetary Control (CONT) meeting",
+    "programme": "EU funds control",
+    "topic": "EU budget",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Reunión de la comisión de Control Presupuestario (CONT) del Parlamento",
+    "programme": "Control de fondos UE",
+    "topic": "Presupuesto UE",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "type": "rules",
+   "tender": "yes",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18052-Evaluation-of-the-Clean-Vehicles-Directive_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: evaluation of the Clean Vehicles Directive (public fleet procurement)",
+    "programme": "Clean Vehicles Directive",
+    "topic": "Public procurement",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: evaluación de la Directiva de Vehículos Limpios (compra pública de flotas)",
+    "programme": "Directiva de Vehículos Limpios",
+    "topic": "Contratación pública",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://environment.ec.europa.eu/events/accelerating-eu-environmental-policy-implementation-digital-age-2027-01-26_en",
+   "direct": true,
+   "en": {
+    "title": "How to accelerate EU environmental policy in the digital era",
+    "programme": "Environmental law",
+    "topic": "Environment",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Cómo acelerar la política ambiental de la UE en la era digital",
+    "programme": "Normativa ambiental",
+    "topic": "Medio ambiente",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "type": "supplier",
+   "tender": "yes",
+   "url": "https://www.pianoo.nl/nl/actueel/agenda",
+   "direct": false,
+   "en": {
+    "title": "PIANOo and VNG market day: circular school buildings",
+    "programme": "Circular procurement",
+    "topic": "Public procurement",
+    "place": "Zwolle"
+   },
+   "es": {
+    "title": "Día de mercado PIANOo y VNG: edificios escolares circulares",
+    "programme": "Compra pública circular",
+    "topic": "Contratación pública",
+    "place": "Zwolle"
+   }
+  },
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://climate.ec.europa.eu/citizens-stakeholders/events/if26-national-info-day-spain-2027-01-26_en",
+   "direct": true,
+   "en": {
+    "title": "Innovation Fund 2026: national info day in Spain",
+    "programme": "Innovation Fund",
+    "topic": "Clean technologies",
+    "place": "Spain"
+   },
+   "es": {
+    "title": "Innovation Fund 2026: info day nacional de España",
+    "programme": "Innovation Fund",
+    "topic": "Tecnologías limpias",
+    "place": "España"
+   }
+  },
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://events.theparliamentmagazine.eu/",
+   "direct": false,
+   "en": {
+    "title": "Outlook for the Lithuanian presidency of the Council",
+    "programme": "Council presidency",
+    "topic": "EU legislation",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Perspectivas de la presidencia lituana del Consejo",
+    "programme": "Presidencia del Consejo",
+    "topic": "Legislación UE",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-27",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://hadea.ec.europa.eu/events/19th-european-space-conference-2027-01-26_en",
+   "direct": true,
+   "en": {
+    "title": "19th European Space Conference",
+    "programme": "EU Space Programme",
+    "topic": "Space",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "19.ª Conferencia Espacial Europea",
+    "programme": "Programa Espacial de la UE",
+    "topic": "Espacio",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-28",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://hadea.ec.europa.eu/events/11th-raw-materials-week-2027-01-26_en",
+   "direct": true,
+   "en": {
+    "title": "11th Raw Materials Week",
+    "programme": "Critical Raw Materials Act",
+    "topic": "Raw materials",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "11.ª Semana de las Materias Primas",
+    "programme": "Ley de Materias Primas Fundamentales",
+    "topic": "Materias primas",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "type": "webinar",
+   "tender": "yes",
+   "url": "https://www.adda.se/event-webbinarier/",
+   "direct": false,
+   "en": {
+    "title": "Adda webinar: vulnerability scanning framework agreement",
+    "programme": "IT procurement",
+    "topic": "Public procurement",
+    "place": "Online, in Swedish"
+   },
+   "es": {
+    "title": "Webinar de Adda: acuerdo marco de análisis de vulnerabilidades",
+    "programme": "Compra pública TI",
+    "topic": "Contratación pública",
+    "place": "En línea, en sueco"
+   }
+  },
+  {
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://www.europarl.europa.eu/thinktank/en/events/upcoming-events",
+   "direct": false,
+   "en": {
+    "title": "STOA conference on academic freedom",
+    "programme": "FP10 and Horizon Europe",
+    "topic": "Research and innovation",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Conferencia STOA sobre libertad académica",
+    "programme": "FP10 y Horizonte Europa",
+    "topic": "Investigación e innovación",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-27",
+   "end": "2027-01-28",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://www.eesc.europa.eu/en/agenda/our-events/events",
+   "direct": false,
+   "en": {
+    "title": "611th plenary session of the European Economic and Social Committee",
+    "programme": "Several files",
+    "topic": "EU legislation",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "611.º pleno del Comité Económico y Social Europeo",
+    "programme": "Varias normas",
+    "topic": "Legislación UE",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-27",
+   "end": "2027-01-28",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://research-innovation-community.ec.europa.eu/events/4PhIAq3hqGWXVmQGgwUOXf/overview",
+   "direct": true,
+   "en": {
+    "title": "Horizon Europe info days: EU Missions",
+    "programme": "Horizon Europe · Missions",
+    "topic": "EU Missions",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Info days de Horizonte Europa: Misiones de la UE",
+    "programme": "Horizonte Europa · Misiones",
+    "topic": "Misiones UE",
+    "place": "En línea"
+   },
+   "event": "horizon-europe-info-days-eu-missions-2027"
+  },
+  {
+   "start": "2027-01-27",
+   "end": "2027-01-28",
+   "type": "policy",
+   "tender": "related",
+   "url": "https://www.europarl.europa.eu/committees/en/budg/home/highlights",
+   "direct": false,
+   "en": {
+    "title": "European Parliament Committee on Budgets (BUDG) meeting",
+    "programme": "MFF 2028-2034",
+    "topic": "EU budget",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Reunión de la comisión de Presupuestos (BUDG) del Parlamento",
+    "programme": "MFP 2028-2034",
+    "topic": "Presupuesto UE",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "type": "conference",
+   "tender": "yes",
+   "url": "https://www.ehppa.com/agenda",
+   "direct": false,
+   "en": {
+    "title": "8th Value-Based Procurement Conference (healthcare)",
+    "programme": "Healthcare procurement",
+    "topic": "Public procurement",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "8.ª Conferencia de Compra Basada en Valor (sanidad)",
+    "programme": "Compra pública sanitaria",
+    "topic": "Contratación pública",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-27",
+   "end": "2027-01-28",
+   "type": "conference",
+   "tender": "yes",
+   "url": "https://www.upphandlingsmyndigheten.se/kalendarium/upphandlingsmyndigheten-pratar-brottslighet-i-valfarden-pa-upphandlingsdagarna/",
+   "direct": true,
+   "en": {
+    "title": "Upphandlingsdagarna 2027: Swedish public procurement days",
+    "programme": "National public procurement",
+    "topic": "Public procurement",
+    "place": "Kistamässan (Sweden)"
+   },
+   "es": {
+    "title": "Upphandlingsdagarna 2027: jornadas suecas de contratación pública",
+    "programme": "Contratación pública nacional",
+    "topic": "Contratación pública",
+    "place": "Kistamässan (Suecia)"
+   }
+  },
+  {
+   "start": "2027-01-27",
+   "end": "2027-01-28",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://www.uniha.org/evenements/caih-au-cyber-show-paris-2027",
+   "direct": true,
+   "en": {
+    "title": "Cyber Show Paris 2027, with hospital IT purchasing body CAIH",
+    "programme": "IT procurement",
+    "topic": "Cybersecurity",
+    "place": "Paris"
+   },
+   "es": {
+    "title": "Cyber Show Paris 2027, con la central de compras TI hospitalaria CAIH",
+    "programme": "Compra pública TI",
+    "topic": "Ciberseguridad",
+    "place": "París"
+   }
+  },
+  {
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://www.cbe.europa.eu/events",
+   "direct": false,
+   "en": {
+    "title": "CBE JU: national info day in Poland",
+    "programme": "CBE JU",
+    "topic": "Bioeconomy",
+    "place": "Online"
+   },
+   "es": {
+    "title": "CBE JU: info day nacional de Polonia",
+    "programme": "CBE JU",
+    "topic": "Bioeconomía",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://www.eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference",
+   "direct": true,
+   "en": {
+    "title": "European Defence Agency annual conference",
+    "programme": "EDF and EDIP",
+    "topic": "Defence",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Conferencia anual de la Agencia Europea de Defensa",
+    "programme": "EDF y EDIP",
+    "topic": "Defensa",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://apre.it/eventi/",
+   "direct": false,
+   "en": {
+    "title": "ERC Synergy Grant 2027: information session",
+    "programme": "ERC",
+    "topic": "Excellent science",
+    "place": "Online"
+   },
+   "es": {
+    "title": "ERC Synergy Grant 2027: sesión informativa",
+    "programme": "ERC",
+    "topic": "Ciencia de excelencia",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://urbact.eu/events",
+   "direct": false,
+   "en": {
+    "title": "URBACT Europadag",
+    "programme": "URBACT",
+    "topic": "Cohesion and ERDF",
+    "place": "'s-Hertogenbosch"
+   },
+   "es": {
+    "title": "Europadag de URBACT",
+    "programme": "URBACT",
+    "topic": "Cohesión y FEDER",
+    "place": "Bolduque"
+   }
+  },
+  {
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://rea.ec.europa.eu/events/promotion-agricultural-products-info-days-2027-2027-01-28_en",
+   "direct": true,
+   "en": {
+    "title": "Info days on the promotion of agricultural products 2027",
+    "programme": "Agri-food promotion (AGRIP)",
+    "topic": "Agri-food",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Info days de promoción de productos agrícolas 2027",
+    "programme": "Promoción agroalimentaria (AGRIP)",
+    "topic": "Agroalimentación",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "type": "conference",
+   "tender": "yes",
+   "url": "https://innovativeanskaffelser.no/kalender/fra-pilot-til-skalering-hvordan-lykkes-vi-sammen/",
+   "direct": true,
+   "en": {
+    "title": "From pilot to scale: innovation and public procurement",
+    "programme": "Innovation procurement",
+    "topic": "Public procurement",
+    "place": "Oslo"
+   },
+   "es": {
+    "title": "Del piloto a la escala: innovación y contratación pública",
+    "programme": "Compra pública innovadora",
+    "topic": "Contratación pública",
+    "place": "Oslo"
+   }
+  },
+  {
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "type": "committee",
+   "tender": "no",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings",
+   "direct": false,
+   "en": {
+    "title": "Horizon Europe programme committee: Digital, Industry and Space (evaluation results)",
+    "programme": "Horizon Europe · Cluster 4",
+    "topic": "Data and AI",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Comité del programa Horizonte Europa: Digital, Industria y Espacio (resultados de evaluación)",
+    "programme": "Horizonte Europa · clúster 4",
+    "topic": "Datos e IA",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://single-market-economy.ec.europa.eu/events/conference-unitary-patent-system-2027-01-29_en",
+   "direct": true,
+   "en": {
+    "title": "Conference on the unitary patent system",
+    "programme": "Unitary patent",
+    "topic": "Intellectual property",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Conferencia sobre el sistema de patente unitaria",
+    "programme": "Patente unitaria",
+    "topic": "Propiedad industrial",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://interoperable-europe.ec.europa.eu/upcoming-events",
+   "direct": false,
+   "en": {
+    "title": "EU Open Source Policy Summit 2027",
+    "programme": "Interoperable Europe Act",
+    "topic": "Open source",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "EU Open Source Policy Summit 2027",
+    "programme": "Ley de Europa Interoperable",
+    "topic": "Software abierto",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://www.clean-hydrogen.europa.eu/media/events/info-day-2027-2027-01-29_en",
+   "direct": true,
+   "en": {
+    "title": "Clean Hydrogen Partnership info day 2027",
+    "programme": "Clean Hydrogen JU",
+    "topic": "Hydrogen",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Info day 2027 de Clean Hydrogen Partnership",
+    "programme": "Clean Hydrogen JU",
+    "topic": "Hidrógeno",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "type": "market",
+   "tender": "yes",
+   "url": "https://www.ariaspa.it/wps/portal/Aria/Home/bandi-convenzioni/bandi-di-gara/avvisi-sui-bandi/DettaglioAvvisoGare/avvisi-bandi-consultazione/2026/avv-21-dic-consultazione-aria-2027-018/avv-21-dic-consultazione-aria-2027-018",
+   "direct": true,
+   "en": {
+    "title": "ARIA market consultation closes: nitric oxide and delivery systems",
+    "programme": "Healthcare procurement",
+    "topic": "Public procurement",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta al mercado de ARIA: óxido nítrico y sistemas de administración",
+    "programme": "Compra pública sanitaria",
+    "topic": "Contratación pública",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-01",
+   "end": "2027-02-01",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19592-Revision-of-the-production-criteria-for-renewable-fuels-of-non-biological-origin_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: production criteria for renewable fuels (RFNBO)",
+    "programme": "Renewable Energy Directive",
+    "topic": "Hydrogen",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: criterios de producción de combustibles renovables (RFNBO)",
+    "programme": "Directiva de Energías Renovables",
+    "topic": "Hidrógeno",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-01",
+   "end": "2027-02-01",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17752-Action-plan-for-a-competitive-organic-sector_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: action plan for a competitive organic sector",
+    "programme": "CAP",
+    "topic": "Agri-food",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: plan de acción para un sector ecológico competitivo",
+    "programme": "PAC",
+    "topic": "Agroalimentación",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "type": "tender",
+   "tender": "yes",
+   "url": "https://www.consip.it/",
+   "direct": false,
+   "en": {
+    "title": "Consip tender deadline: laptops (€300 million)",
+    "programme": "Consip framework agreement",
+    "topic": "Public procurement",
+    "place": "Italy"
+   },
+   "es": {
+    "title": "Cierre de licitación Consip: ordenadores portátiles (300 M€)",
+    "programme": "Acuerdo marco Consip",
+    "topic": "Contratación pública",
+    "place": "Italia"
+   }
+  },
+  {
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://www.eacea.ec.europa.eu/news-events/events/online-info-session-call-proposals-networks-towns-2027-02-02_en",
+   "direct": true,
+   "en": {
+    "title": "Information session: Networks of Towns call",
+    "programme": "CERV",
+    "topic": "Citizens and towns",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Sesión informativa: convocatoria Redes de Ciudades",
+    "programme": "CERV",
+    "topic": "Ciudadanía y municipios",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://events.theparliamentmagazine.eu/",
+   "direct": false,
+   "en": {
+    "title": "Circular Economy Forum 2027",
+    "programme": "Circular Economy Act",
+    "topic": "Circular economy",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Circular Economy Forum 2027",
+    "programme": "Ley de Economía Circular",
+    "topic": "Economía circular",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://www.epc.eu/events/",
+   "direct": false,
+   "en": {
+    "title": "Beyond Mercosur: EU-Brazil trade and investment partnership",
+    "programme": "Trade policy",
+    "topic": "International cooperation",
+    "place": "Brussels and online"
+   },
+   "es": {
+    "title": "Más allá de Mercosur: asociación de comercio e inversión UE-Brasil",
+    "programme": "Política comercial",
+    "topic": "Cooperación internacional",
+    "place": "Bruselas e híbrido"
+   }
+  },
+  {
+   "start": "2027-02-03",
+   "end": "2027-02-04",
+   "type": "policy",
+   "tender": "related",
+   "url": "https://www.cor.europa.eu/sites/default/files/2026-05/cor_calendar_2027_0.pdf",
+   "direct": true,
+   "en": {
+    "title": "European Committee of the Regions plenary session",
+    "programme": "Cohesion policy",
+    "topic": "Cohesion and ERDF",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Pleno del Comité de las Regiones",
+    "programme": "Política de cohesión",
+    "topic": "Cohesión y FEDER",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-02-03",
+   "end": "2027-02-04",
+   "type": "training",
+   "tender": "no",
+   "url": "https://www.interregeurope.eu/news-and-events/events",
+   "direct": false,
+   "en": {
+    "title": "Peer review: skills for the defence sector",
+    "programme": "Interreg Europe",
+    "topic": "Defence",
+    "place": "Marseille"
+   },
+   "es": {
+    "title": "Revisión entre pares: competencias para el sector de la defensa",
+    "programme": "Interreg Europe",
+    "topic": "Defensa",
+    "place": "Marsella"
+   }
+  },
+  {
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "type": "committee",
+   "tender": "no",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings",
+   "direct": false,
+   "en": {
+    "title": "Market surveillance and product compliance committee",
+    "programme": "Regulation (EU) 2019/1020",
+    "topic": "Internal market",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Comité de vigilancia del mercado y conformidad de productos",
+    "programme": "Reglamento (UE) 2019/1020",
+    "topic": "Mercado interior",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "type": "committee",
+   "tender": "no",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings",
+   "direct": false,
+   "en": {
+    "title": "Horizon Europe programme committee: Health",
+    "programme": "Horizon Europe · Cluster 1",
+    "topic": "Health",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Comité del programa Horizonte Europa: Salud",
+    "programme": "Horizonte Europa · clúster 1",
+    "topic": "Salud",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://luxinnovation.lu/events",
+   "direct": false,
+   "en": {
+    "title": "European Defence Fund and AGILE info day",
+    "programme": "EDF and AGILE",
+    "topic": "Defence",
+    "place": "Esch-sur-Alzette"
+   },
+   "es": {
+    "title": "Info day del Fondo Europeo de Defensa y de AGILE",
+    "programme": "EDF y AGILE",
+    "topic": "Defensa",
+    "place": "Esch-sur-Alzette"
+   }
+  },
+  {
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://www.digitaleurope.org/events/",
+   "direct": false,
+   "en": {
+    "title": "Masters of Digital 2027",
+    "programme": "AI Act",
+    "topic": "Digital",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Masters of Digital 2027",
+    "programme": "Ley de IA",
+    "topic": "Digital",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://www.eacea.ec.europa.eu/news-events/events/online-info-session-2026-erasmus-naric-ehea-call-2027-02-04_en",
+   "direct": true,
+   "en": {
+    "title": "Information session: Erasmus+ NARIC-EHEA call",
+    "programme": "Erasmus+",
+    "topic": "Education",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Sesión informativa: convocatoria NARIC-EHEA de Erasmus+",
+    "programme": "Erasmus+",
+    "topic": "Educación",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "type": "conference",
+   "tender": "yes",
+   "url": "https://nevi.nl/evenementen/kalender/zorgcongres-2027",
+   "direct": true,
+   "en": {
+    "title": "Zorgcongres 2027: healthcare procurement with impact",
+    "programme": "Healthcare procurement",
+    "topic": "Public procurement",
+    "place": "Houten"
+   },
+   "es": {
+    "title": "Zorgcongres 2027: compras sanitarias con impacto",
+    "programme": "Compra pública sanitaria",
+    "topic": "Contratación pública",
+    "place": "Houten"
+   }
+  },
+  {
+   "start": "2027-02-04",
+   "end": "2027-02-05",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://www.uniha.org/evenements/caih-et-uniha-au-cnsih-congres-national-des-si-hospitaliers",
+   "direct": true,
+   "en": {
+    "title": "CNSIH: French congress on hospital information systems",
+    "programme": "Healthcare procurement",
+    "topic": "Health",
+    "place": "Paris"
+   },
+   "es": {
+    "title": "CNSIH: congreso francés de sistemas de información hospitalarios",
+    "programme": "Compra pública sanitaria",
+    "topic": "Salud",
+    "place": "París"
+   }
+  },
+  {
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://transport.ec.europa.eu/renewable-and-low-carbon-fuels-value-chain-industrial-alliance/renewable-and-low-carbon-fuels-value-chain-industrial-alliance-5th-general-assembly-2027-02-09_en",
+   "direct": true,
+   "en": {
+    "title": "5th assembly of the Renewable and Low-Carbon Fuels Alliance",
+    "programme": "ReFuelEU and FuelEU",
+    "topic": "Transport",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "5.ª asamblea de la Alianza de Combustibles Renovables e Hipocarbónicos",
+    "programme": "ReFuelEU y FuelEU",
+    "topic": "Transporte",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "type": "call",
+   "tender": "yes",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-05",
+   "direct": true,
+   "en": {
+    "title": "PCP call opens: climate-neutral cities (closes 7 October)",
+    "programme": "Horizon Europe · Cities Mission",
+    "topic": "Public procurement",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Apertura de la convocatoria PCP para ciudades climáticamente neutras (cierra el 7 de octubre)",
+    "programme": "Horizonte Europa · Misión Ciudades",
+    "topic": "Contratación pública",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "type": "call",
+   "tender": "yes",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-02-CANCER-05",
+   "direct": true,
+   "en": {
+    "title": "PCP call opens: solutions against cancer (closes 16 September)",
+    "programme": "Horizon Europe · Cancer Mission",
+    "topic": "Public procurement",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Apertura de la convocatoria PCP de soluciones contra el cáncer (cierra el 16 de septiembre)",
+    "programme": "Horizonte Europa · Misión Cáncer",
+    "topic": "Contratación pública",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "type": "tender",
+   "tender": "yes",
+   "url": "https://www.consip.it/",
+   "direct": false,
+   "en": {
+    "title": "Consip tender deadline: desktop computers and monitors (€371 million)",
+    "programme": "Consip framework agreement",
+    "topic": "Public procurement",
+    "place": "Italy"
+   },
+   "es": {
+    "title": "Cierre de licitación Consip: ordenadores de sobremesa y monitores (371 M€)",
+    "programme": "Acuerdo marco Consip",
+    "topic": "Contratación pública",
+    "place": "Italia"
+   }
+  },
+  {
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "type": "policy",
+   "tender": "no",
+   "url": "https://www.cor.europa.eu/en/plenaries-events/upcoming-events",
+   "direct": false,
+   "en": {
+    "title": "Committee of the Regions NAT commission meeting",
+    "programme": "CAP and natural resources",
+    "topic": "Agri-food",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Reunión de la comisión NAT del Comité de las Regiones",
+    "programme": "PAC y recursos naturales",
+    "topic": "Agroalimentación",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "type": "conference",
+   "tender": "yes",
+   "url": "https://www.bbg.gv.at/",
+   "direct": false,
+   "en": {
+    "title": "Beschaffungskompass 2027: AI in public procurement",
+    "programme": "IT procurement",
+    "topic": "Public procurement",
+    "place": "Salzburg"
+   },
+   "es": {
+    "title": "Beschaffungskompass 2027: IA en la contratación pública",
+    "programme": "Compra pública TI",
+    "topic": "Contratación pública",
+    "place": "Salzburgo"
+   }
+  },
+  {
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "type": "business",
+   "tender": "no",
+   "url": "https://eic.ec.europa.eu/events_en",
+   "direct": false,
+   "en": {
+    "title": "EIC VentureMatch: semiconductors, quantum and photonics",
+    "programme": "EIC",
+    "topic": "Semiconductors and quantum",
+    "place": "Online"
+   },
+   "es": {
+    "title": "EIC VentureMatch: semiconductores, cuántica y fotónica",
+    "programme": "EIC",
+    "topic": "Semiconductores y cuántica",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "type": "webinar",
+   "tender": "yes",
+   "url": "https://www.koinno.de/veranstaltungen/aktuell/",
+   "direct": false,
+   "en": {
+    "title": "KOINNO: public procurement of hardware and software",
+    "programme": "IT procurement",
+    "topic": "Public procurement",
+    "place": "Online, in German"
+   },
+   "es": {
+    "title": "KOINNO: compra pública de hardware y software",
+    "programme": "Compra pública TI",
+    "topic": "Contratación pública",
+    "place": "En línea, en alemán"
+   }
+  },
+  {
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "type": "training",
+   "tender": "yes",
+   "url": "https://www.pianoo.nl/nl/actueel/agenda",
+   "direct": false,
+   "en": {
+    "title": "How to tender for open source",
+    "programme": "IT procurement",
+    "topic": "Public procurement",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Cómo licitar código abierto",
+    "programme": "Compra pública TI",
+    "topic": "Contratación pública",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-02-16",
+   "end": "2027-02-16",
+   "type": "committee",
+   "tender": "no",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings",
+   "direct": false,
+   "en": {
+    "title": "Horizon Europe programme committee: Cluster 2",
+    "programme": "Horizon Europe · Cluster 2",
+    "topic": "Culture and society",
+    "place": "To be confirmed, hybrid"
+   },
+   "es": {
+    "title": "Comité del programa Horizonte Europa: clúster 2",
+    "programme": "Horizonte Europa · clúster 2",
+    "topic": "Cultura y sociedad",
+    "place": "Por confirmar e híbrido"
+   }
+  },
+  {
+   "start": "2027-02-16",
+   "end": "2027-02-19",
+   "type": "conference",
+   "tender": "yes",
+   "url": "https://procuraplus.org/",
+   "direct": false,
+   "en": {
+    "title": "13th Procura+ Conference on sustainable, circular and innovation procurement",
+    "programme": "Public procurement reform",
+    "topic": "Public procurement",
+    "place": "Barcelona"
+   },
+   "es": {
+    "title": "13.ª Conferencia Procura+ de compra pública sostenible, circular e innovadora",
+    "programme": "Reforma de la contratación pública",
+    "topic": "Contratación pública",
+    "place": "Barcelona"
+   }
+  },
+  {
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "type": "committee",
+   "tender": "no",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings",
+   "direct": false,
+   "en": {
+    "title": "Horizon Europe programme committee: Cluster 6",
+    "programme": "Horizon Europe · Cluster 6",
+    "topic": "Food and environment",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Comité del programa Horizonte Europa: clúster 6",
+    "programme": "Horizonte Europa · clúster 6",
+    "topic": "Alimentación y medio ambiente",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://economy-finance.ec.europa.eu/events/impact-ai-fiscal-policy-2027-02-17_en",
+   "direct": true,
+   "en": {
+    "title": "The impact of AI on fiscal policy",
+    "programme": "Economic governance",
+    "topic": "Data and AI",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "El impacto de la IA en la política fiscal",
+    "programme": "Gobernanza económica",
+    "topic": "Datos e IA",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-02-17",
+   "end": "2027-02-18",
+   "type": "brokerage",
+   "tender": "no",
+   "url": "https://ecs-brokerage-event.eu/",
+   "direct": true,
+   "en": {
+    "title": "ECS Brokerage Event 2027 (Chips JU calls)",
+    "programme": "Chips JU",
+    "topic": "Semiconductors and quantum",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "ECS Brokerage Event 2027 (convocatorias de Chips JU)",
+    "programme": "Chips JU",
+    "topic": "Semiconductores y cuántica",
+    "place": "Bruselas"
+   },
+   "event": "ecs-brokerage-event-2027-chips-ju"
+  },
+  {
+   "start": "2027-02-17",
+   "end": "2027-02-19",
+   "type": "training",
+   "tender": "yes",
+   "url": "https://www.era.int/event/eu-resilience-in-practice-defence-policy-investments-and-market-protection/",
+   "direct": true,
+   "en": {
+    "title": "EU resilience in defence: State aid, competition and public procurement",
+    "programme": "Defence procurement",
+    "topic": "Defence",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Resiliencia de la UE en defensa: ayudas de Estado, competencia y contratación pública",
+    "programme": "Contratación en defensa",
+    "topic": "Defensa",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://circulareconomy.europa.eu/platform/en/news-and-events/all-events",
+   "direct": false,
+   "en": {
+    "title": "Circular talk: a fair and circular future for textiles",
+    "programme": "Ecodesign (ESPR)",
+    "topic": "Circular economy",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Charla circular: un futuro justo y circular para el textil",
+    "programme": "Ecodiseño (ESPR)",
+    "topic": "Economía circular",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://www.interregeurope.eu/news-and-events/events",
+   "direct": false,
+   "en": {
+    "title": "Interreg Europe: third-call pilot actions",
+    "programme": "Interreg Europe",
+    "topic": "Cohesion and ERDF",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Interreg Europe: acciones piloto de la tercera convocatoria",
+    "programme": "Interreg Europe",
+    "topic": "Cohesión y FEDER",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "type": "webinar",
+   "tender": "yes",
+   "url": "https://www.koinno.de/veranstaltungen/aktuell/",
+   "direct": false,
+   "en": {
+    "title": "KOINNO: procurement of clean vehicles",
+    "programme": "Clean Vehicles Directive",
+    "topic": "Public procurement",
+    "place": "Online, in German"
+   },
+   "es": {
+    "title": "KOINNO: compra de vehículos limpios",
+    "programme": "Directiva de Vehículos Limpios",
+    "topic": "Contratación pública",
+    "place": "En línea, en alemán"
+   }
+  },
+  {
+   "start": "2027-02-18",
+   "end": "2027-02-19",
+   "type": "training",
+   "tender": "no",
+   "url": "https://www.era.int/event/unwrapping-the-digital-sovereignty-package/",
+   "direct": true,
+   "en": {
+    "title": "Digital sovereignty in practice: the digital sovereignty package",
+    "programme": "Digital sovereignty package",
+    "topic": "Digital",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Soberanía digital en la práctica: el paquete de soberanía digital",
+    "programme": "Paquete de soberanía digital",
+    "topic": "Digital",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14608-European-Research-Area-ERA-Act_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: European Research Area Act (ERA Act)",
+    "programme": "ERA Act",
+    "topic": "Research and innovation",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: Ley del Espacio Europeo de Investigación (ERA Act)",
+    "programme": "ERA Act",
+    "topic": "Investigación e innovación",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19498-EU-rules-on-biobased-feedstock-in-plastic-packaging_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: biobased feedstock in plastic packaging",
+    "programme": "Packaging Regulation (PPWR)",
+    "topic": "Circular economy",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: materias primas biológicas en envases de plástico",
+    "programme": "Reglamento de Envases (PPWR)",
+    "topic": "Economía circular",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "type": "rules",
+   "tender": "related",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511-Revision-of-the-Standardisation-Regulation_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: revision of the Standardisation Regulation",
+    "programme": "Standardisation Regulation",
+    "topic": "Internal market",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: revisión del Reglamento de Normalización",
+    "programme": "Reglamento de Normalización",
+    "topic": "Mercado interior",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14807-Revision-of-Regulation-EU-2019-1020-on-market-surveillance-and-compliance-of-products_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: market surveillance and product compliance",
+    "programme": "Regulation (EU) 2019/1020",
+    "topic": "Internal market",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: vigilancia del mercado y conformidad de los productos",
+    "programme": "Reglamento (UE) 2019/1020",
+    "topic": "Mercado interior",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "type": "tender",
+   "tender": "yes",
+   "url": "https://www.consip.it/",
+   "direct": false,
+   "en": {
+    "title": "Consip tender deadline: servers, including for AI (€994 million)",
+    "programme": "Consip framework agreement",
+    "topic": "Public procurement",
+    "place": "Italy"
+   },
+   "es": {
+    "title": "Cierre de licitación Consip: servidores, también para IA (994 M€)",
+    "programme": "Acuerdo marco Consip",
+    "topic": "Contratación pública",
+    "place": "Italia"
+   }
+  },
+  {
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "type": "webinar",
+   "tender": "yes",
+   "url": "https://forum-vergabe.de/veranstaltung/die-reform-der-uvgo-und-ihre-auswirkungen-auf-die-it-vergabe/",
+   "direct": true,
+   "en": {
+    "title": "Reform of Germany's UVgO rules and its effect on IT tenders",
+    "programme": "UVgO (Germany)",
+    "topic": "Public procurement",
+    "place": "Online, in German"
+   },
+   "es": {
+    "title": "Reforma del reglamento alemán UVgO y su efecto en las licitaciones TI",
+    "programme": "UVgO (Alemania)",
+    "topic": "Contratación pública",
+    "place": "En línea, en alemán"
+   }
+  },
+  {
+   "start": "2027-02-22",
+   "end": "2027-02-24",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://energy-poverty.ec.europa.eu/epah-annual-conference-27",
+   "direct": true,
+   "en": {
+    "title": "Affordable housing and energy poverty forum 2027",
+    "programme": "LIFE Clean Energy Transition",
+    "topic": "Energy",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Foro de vivienda asequible y pobreza energética 2027",
+    "programme": "LIFE Transición Energética",
+    "topic": "Energía",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-02-22",
+   "end": "2027-03-08",
+   "type": "training",
+   "tender": "yes",
+   "url": "https://www.koinno.de/veranstaltungen/aktuell/",
+   "direct": false,
+   "en": {
+    "title": "KOINNO for SMEs: how to win innovation contracts",
+    "programme": "Innovation procurement",
+    "topic": "Public procurement",
+    "place": "Online, in German"
+   },
+   "es": {
+    "title": "KOINNO para pymes: cómo ganar contratos innovadores",
+    "programme": "Compra pública innovadora",
+    "topic": "Contratación pública",
+    "place": "En línea, en alemán"
+   }
+  },
+  {
+   "start": "2027-02-22",
+   "end": "2027-03-12",
+   "type": "training",
+   "tender": "no",
+   "url": "https://www.horizonteeuropa.es/39a-edicion-del-programa-de-especializacion-de-gestores-ultimas-convocatorias-de-horizonte-europa-y",
+   "direct": true,
+   "en": {
+    "title": "39th edition of the CDTI-SOST PEG programme",
+    "programme": "Horizon Europe and FP10",
+    "topic": "Proposal writing",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "39.ª edición del programa PEG de CDTI-SOST",
+    "programme": "Horizonte Europa y FP10",
+    "topic": "Preparación de propuestas",
+    "place": "Bruselas"
+   },
+   "event": "cdti-sost-peg-39-managers-specialisation-programme-2027"
+  },
+  {
+   "start": "2027-02-23",
+   "end": "2027-02-24",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://cinea.ec.europa.eu/news-events/events/rtr2027-road-transport-research-conference-2027-2027-02-23_en",
+   "direct": true,
+   "en": {
+    "title": "RTR2027: road transport research conference",
+    "programme": "Horizon Europe · Cluster 5",
+    "topic": "Transport",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "RTR2027: conferencia de investigación en transporte por carretera",
+    "programme": "Horizonte Europa · clúster 5",
+    "topic": "Transporte",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-02-24",
+   "end": "2027-02-25",
+   "type": "conference",
+   "tender": "yes",
+   "url": "https://www.koinno.de/veranstaltungen/aktuell/",
+   "direct": false,
+   "en": {
+    "title": "German Procurement Law Day 2027",
+    "programme": "Public procurement reform",
+    "topic": "Public procurement",
+    "place": "Online, in German"
+   },
+   "es": {
+    "title": "Jornada Alemana de Derecho de la Contratación 2027",
+    "programme": "Reforma de la contratación pública",
+    "topic": "Contratación pública",
+    "place": "En línea, en alemán"
+   }
+  },
+  {
+   "start": "2027-02-24",
+   "end": "2027-02-25",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://www.cnis.es/",
+   "direct": false,
+   "en": {
+    "title": "CNIS 2027: Spain's 17th National Congress on Innovation and Public Services",
+    "programme": "Public sector innovation",
+    "topic": "Digital",
+    "place": "Madrid"
+   },
+   "es": {
+    "title": "CNIS 2027: XVII Congreso Nacional de Innovación y Servicios Públicos",
+    "programme": "Innovación pública",
+    "topic": "Digital",
+    "place": "Madrid"
+   }
+  },
+  {
+   "start": "2027-02-24",
+   "end": "2027-02-25",
+   "type": "business",
+   "tender": "related",
+   "url": "https://www.upphandlingsmyndigheten.se/kalendarium/upphandlingsmyndigheten-guidar-ratt-i-offentlig-upphandling-pa-stockholm-business-expo/",
+   "direct": true,
+   "en": {
+    "title": "Stockholm Business Expo: public procurement guidance for SMEs",
+    "programme": "National public procurement",
+    "topic": "Public procurement",
+    "place": "Stockholm"
+   },
+   "es": {
+    "title": "Stockholm Business Expo: guía de contratación pública para pymes",
+    "programme": "Contratación pública nacional",
+    "topic": "Contratación pública",
+    "place": "Estocolmo"
+   }
+  },
+  {
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://www.euspa.europa.eu/newsroom-events/events",
+   "direct": false,
+   "en": {
+    "title": "GOVSATCOM Conference",
+    "programme": "GOVSATCOM and IRIS²",
+    "topic": "Space",
+    "place": "Luxembourg"
+   },
+   "es": {
+    "title": "Conferencia GOVSATCOM",
+    "programme": "GOVSATCOM e IRIS²",
+    "topic": "Espacio",
+    "place": "Luxemburgo"
+   }
+  },
+  {
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://rail-research.europa.eu/events/",
+   "direct": false,
+   "en": {
+    "title": "Europe's Rail webinar: digital automatic coupling (DAC) from development to deployment",
+    "programme": "Europe's Rail JU",
+    "topic": "Transport",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Webinar de Europe's Rail: del desarrollo al despliegue del acoplador digital (DAC)",
+    "programme": "Europe's Rail JU",
+    "topic": "Transporte",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "type": "training",
+   "tender": "yes",
+   "url": "https://portal.dvnw.de/",
+   "direct": false,
+   "en": {
+    "title": "DVNW: Germany's new UVgO rules 2027",
+    "programme": "UVgO (Germany)",
+    "topic": "Public procurement",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "DVNW: el nuevo reglamento alemán UVgO 2027",
+    "programme": "UVgO (Alemania)",
+    "topic": "Contratación pública",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17873-Ecodesign-requirements-on-product-repairability_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: ecodesign, product reparability",
+    "programme": "Ecodesign (ESPR)",
+    "topic": "Circular economy",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: ecodiseño: reparabilidad de los productos",
+    "programme": "Ecodiseño (ESPR)",
+    "topic": "Economía circular",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://eic.ec.europa.eu/events_en",
+   "direct": false,
+   "en": {
+    "title": "EIC pavilion at MWC Barcelona",
+    "programme": "EIC",
+    "topic": "Connectivity",
+    "place": "Barcelona"
+   },
+   "es": {
+    "title": "Pabellón del EIC en el MWC de Barcelona",
+    "programme": "EIC",
+    "topic": "Conectividad",
+    "place": "Barcelona"
+   }
+  },
+  {
+   "start": "2027-03-02",
+   "end": "2027-03-03",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://www.eit.europa.eu/news-events/events",
+   "direct": false,
+   "en": {
+    "title": "EIT Education and Skills Days 2027",
+    "programme": "EIT",
+    "topic": "Education",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "EIT Education and Skills Days 2027",
+    "programme": "EIT",
+    "topic": "Educación",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://digital-strategy.ec.europa.eu/en/events/digital-resilience-eu-eastern-border-connected-frontier-digital-innovation-regional-prosperity-and",
+   "direct": true,
+   "en": {
+    "title": "Digital resilience on the EU's eastern border",
+    "programme": "CEF Digital",
+    "topic": "Connectivity",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Resiliencia digital en la frontera oriental de la UE",
+    "programme": "CEF Digital",
+    "topic": "Conectividad",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "type": "webinar",
+   "tender": "no",
+   "url": "https://ec.europa.eu/research/participants/docs/h2020-funding-guide/other/event270304.htm",
+   "direct": true,
+   "en": {
+    "title": "Lump sum funding: how it works and how to write the proposal",
+    "programme": "Horizon Europe",
+    "topic": "Proposal writing",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Financiación a tanto alzado (lump sum): cómo funciona y cómo redactar la propuesta",
+    "programme": "Horizonte Europa",
+    "topic": "Preparación de propuestas",
+    "place": "En línea"
+   },
+   "event": "lump-sum-funding-horizon-europe-webinar-march-2027"
+  },
+  {
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "type": "rules",
+   "tender": "no",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116-Ecodesign-requirements-for-sustainable-and-circular-apparel-textiles_en",
+   "direct": true,
+   "en": {
+    "title": "Consultation closes: ecodesign for textile apparel",
+    "programme": "Ecodesign (ESPR)",
+    "topic": "Circular economy",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Cierre de la consulta: ecodiseño de prendas textiles",
+    "programme": "Ecodiseño (ESPR)",
+    "topic": "Economía circular",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://research-innovation-community.ec.europa.eu/events/4Wd4cZnQkx5PELY8HIIPvT/overview",
+   "direct": true,
+   "en": {
+    "title": "Horizon Europe info days: Cluster 2",
+    "programme": "Horizon Europe · Cluster 2",
+    "topic": "Culture and society",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Info days de Horizonte Europa: clúster 2",
+    "programme": "Horizonte Europa · clúster 2",
+    "topic": "Cultura y sociedad",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-03-09",
+   "end": "2027-03-10",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://gaia-x.eu/events/",
+   "direct": false,
+   "en": {
+    "title": "Data Spaces Symposium 2027",
+    "programme": "Data Union Strategy",
+    "topic": "Data and AI",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Data Spaces Symposium 2027",
+    "programme": "Estrategia de la Unión de Datos",
+    "topic": "Datos e IA",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://research-innovation-community.ec.europa.eu/events/1CaP6o8w1usJ7PZRPyxMb9/overview",
+   "direct": true,
+   "en": {
+    "title": "Research Infrastructures info day",
+    "programme": "Horizon Europe · Infrastructures",
+    "topic": "Research infrastructures",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Info day de Infraestructuras de Investigación",
+    "programme": "Horizonte Europa · Infraestructuras",
+    "topic": "Infraestructuras de investigación",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-03-11",
+   "end": "2027-03-11",
+   "type": "conference",
+   "tender": "yes",
+   "url": "https://www.bbg.gv.at/",
+   "direct": false,
+   "en": {
+    "title": "Beschaffungskompass 2027 in St. Pölten",
+    "programme": "IT procurement",
+    "topic": "Public procurement",
+    "place": "St. Pölten"
+   },
+   "es": {
+    "title": "Beschaffungskompass 2027 en St. Pölten",
+    "programme": "Compra pública TI",
+    "topic": "Contratación pública",
+    "place": "St. Pölten"
+   }
+  },
+  {
+   "start": "2027-03-11",
+   "end": "2027-03-11",
+   "type": "supplier",
+   "tender": "yes",
+   "url": "https://www.euspa.europa.eu/newsroom-events/events",
+   "direct": false,
+   "en": {
+    "title": "EUSPA Industry Day 2027",
+    "programme": "EU Space Programme",
+    "topic": "Space",
+    "place": "Czechia"
+   },
+   "es": {
+    "title": "EUSPA Industry Day 2027",
+    "programme": "Programa Espacial de la UE",
+    "topic": "Espacio",
+    "place": "Chequia"
+   }
+  },
+  {
+   "start": "2027-03-16",
+   "end": "2027-03-16",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://events.theparliamentmagazine.eu/",
+   "direct": false,
+   "en": {
+    "title": "Digital and AI Summit 2027",
+    "programme": "AI Act",
+    "topic": "Data and AI",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Digital and AI Summit 2027",
+    "programme": "Ley de IA",
+    "topic": "Datos e IA",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-03-16",
+   "end": "2027-03-16",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://reforms-investments.ec.europa.eu/events/nextgenerationeu-achievements-lessons-and-way-forward-2027-03-16_en",
+   "direct": true,
+   "en": {
+    "title": "NextGenerationEU: achievements, lessons and future",
+    "programme": "Recovery Facility (RRF)",
+    "topic": "EU budget",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "NextGenerationEU: logros, lecciones y futuro",
+    "programme": "Mecanismo de Recuperación (MRR)",
+    "topic": "Presupuesto UE",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-03-16",
+   "end": "2027-03-17",
+   "type": "business",
+   "tender": "no",
+   "url": "https://www.eit.europa.eu/news-events/events",
+   "direct": false,
+   "en": {
+    "title": "EIT Urban Mobility Community Days",
+    "programme": "EIT",
+    "topic": "Transport",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Community Days de EIT Urban Mobility",
+    "programme": "EIT",
+    "topic": "Transporte",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-03-16",
+   "end": "2027-03-17",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://cinea.ec.europa.eu/news-events/events/waterborne-days-2027-2027-03-16_en",
+   "direct": true,
+   "en": {
+    "title": "Waterborne Days 2027",
+    "programme": "Horizon Europe · Cluster 5",
+    "topic": "Maritime transport",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Waterborne Days 2027",
+    "programme": "Horizonte Europa · clúster 5",
+    "topic": "Transporte marítimo",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-03-16",
+   "end": "2027-03-19",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://www.euspa.europa.eu/newsroom-events/events",
+   "direct": false,
+   "en": {
+    "title": "New Space & Solutions",
+    "programme": "EU Space Programme",
+    "topic": "Space",
+    "place": "Seville"
+   },
+   "es": {
+    "title": "New Space & Solutions",
+    "programme": "Programa Espacial de la UE",
+    "topic": "Espacio",
+    "place": "Sevilla"
+   }
+  },
+  {
+   "start": "2027-03-18",
+   "end": "2027-03-18",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://circulareconomy.europa.eu/platform/en/news-and-events/all-events",
+   "direct": false,
+   "en": {
+    "title": "European Recycling Conference",
+    "programme": "Circular Economy Act",
+    "topic": "Circular economy",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "European Recycling Conference",
+    "programme": "Ley de Economía Circular",
+    "topic": "Economía circular",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-03-18",
+   "end": "2027-03-19",
+   "type": "conference",
+   "tender": "yes",
+   "url": "https://euagenda.eu/events/2027/03/18/annual-conference-on-european-public-procurement-law",
+   "direct": true,
+   "en": {
+    "title": "Annual Conference on European Public Procurement Law",
+    "programme": "Public procurement reform",
+    "topic": "Public procurement",
+    "place": "Trier and online"
+   },
+   "es": {
+    "title": "Conferencia anual de Derecho europeo de la contratación pública",
+    "programme": "Reforma de la contratación pública",
+    "topic": "Contratación pública",
+    "place": "Tréveris e híbrido"
+   }
+  },
+  {
+   "start": "2027-03-23",
+   "end": "2027-03-26",
+   "type": "business",
+   "tender": "no",
+   "url": "https://agriculture.ec.europa.eu/media/events/eu-agri-food-business-mission-vietnam-2027-03-23_en",
+   "direct": true,
+   "en": {
+    "title": "EU agri-food business mission to Vietnam",
+    "programme": "Agri-food promotion (AGRIP)",
+    "topic": "Agri-food",
+    "place": "Vietnam"
+   },
+   "es": {
+    "title": "Misión empresarial agroalimentaria de la UE a Vietnam",
+    "programme": "Promoción agroalimentaria (AGRIP)",
+    "topic": "Agroalimentación",
+    "place": "Vietnam"
+   }
+  },
+  {
+   "start": "2027-04-11",
+   "end": "2027-04-13",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://www.eurohpc-ju.europa.eu/media-events/events/eurohpc-summit-2027-2027-04-11_en",
+   "direct": true,
+   "en": {
+    "title": "EuroHPC Summit 2027",
+    "programme": "EuroHPC JU",
+    "topic": "Data and AI",
+    "place": "Vilnius"
+   },
+   "es": {
+    "title": "EuroHPC Summit 2027",
+    "programme": "EuroHPC JU",
+    "topic": "Datos e IA",
+    "place": "Vilna"
+   }
+  },
+  {
+   "start": "2027-04-12",
+   "end": "2027-04-14",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://oceans-and-fisheries.ec.europa.eu/events/eu-arctic-forum-indigenous-peoples-dialogue-and-arctic-youth-dialogue-2027-04-12_en",
+   "direct": true,
+   "en": {
+    "title": "EU Arctic Forum",
+    "programme": "Maritime policy",
+    "topic": "Blue economy",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Foro Ártico de la UE",
+    "programme": "Política marítima",
+    "topic": "Economía azul",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-04-14",
+   "end": "2027-04-15",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://bdva.eu/events/",
+   "direct": false,
+   "en": {
+    "title": "ETSI conference on AI and data",
+    "programme": "AI Act",
+    "topic": "Data and AI",
+    "place": "Sophia Antipolis"
+   },
+   "es": {
+    "title": "Conferencia ETSI sobre IA y datos",
+    "programme": "Ley de IA",
+    "topic": "Datos e IA",
+    "place": "Sophia Antipolis"
+   }
+  },
+  {
+   "start": "2027-04-19",
+   "end": "2027-04-19",
+   "type": "info-day",
+   "tender": "no",
+   "url": "https://www.cbe.europa.eu/events",
+   "direct": false,
+   "en": {
+    "title": "CBE JU Info Day 2027",
+    "programme": "CBE JU",
+    "topic": "Bioeconomy",
+    "place": "Brussels and online"
+   },
+   "es": {
+    "title": "CBE JU Info Day 2027",
+    "programme": "CBE JU",
+    "topic": "Bioeconomía",
+    "place": "Bruselas e híbrido"
+   }
+  },
+  {
+   "start": "2027-04-20",
+   "end": "2027-04-20",
+   "type": "brokerage",
+   "tender": "no",
+   "url": "https://www.cbe.europa.eu/events",
+   "direct": false,
+   "en": {
+    "title": "CBE JU: networking event 2027",
+    "programme": "CBE JU",
+    "topic": "Bioeconomy",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "CBE JU: encuentro de networking 2027",
+    "programme": "CBE JU",
+    "topic": "Bioeconomía",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-04-20",
+   "end": "2027-04-21",
+   "type": "business",
+   "tender": "related",
+   "url": "https://international-partnerships.ec.europa.eu/eu-business-fora/eu-mauritania-business-forum-2027-2027-04-20_en",
+   "direct": true,
+   "en": {
+    "title": "EU-Mauritania Business Forum 2027",
+    "programme": "Global Gateway",
+    "topic": "International cooperation",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Foro empresarial UE-Mauritania 2027",
+    "programme": "Global Gateway",
+    "topic": "Cooperación internacional",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-04-21",
+   "end": "2027-04-22",
+   "type": "policy",
+   "tender": "related",
+   "url": "https://www.cor.europa.eu/sites/default/files/2026-05/cor_calendar_2027_0.pdf",
+   "direct": true,
+   "en": {
+    "title": "European Committee of the Regions plenary session",
+    "programme": "Cohesion policy",
+    "topic": "Cohesion and ERDF",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Pleno del Comité de las Regiones",
+    "programme": "Política de cohesión",
+    "topic": "Cohesión y FEDER",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-04-21",
+   "end": "2027-04-23",
+   "type": "business",
+   "tender": "related",
+   "url": "https://international-partnerships.ec.europa.eu/eu-business-fora/first-eu-esa-regional-business-and-investment-forum-2027-04-21_en",
+   "direct": true,
+   "en": {
+    "title": "First EU-ESA regional business and investment forum",
+    "programme": "Global Gateway",
+    "topic": "International cooperation",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Primer foro regional de negocios e inversión UE-ESA",
+    "programme": "Global Gateway",
+    "topic": "Cooperación internacional",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-04-26",
+   "end": "2027-04-28",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://iclei-europe.org/calendar/",
+   "direct": false,
+   "en": {
+    "title": "ChangeNOW 2027: urban public-private collaboration",
+    "programme": "Sustainable procurement",
+    "topic": "Public procurement",
+    "place": "Paris"
+   },
+   "es": {
+    "title": "ChangeNOW 2027: colaboración público-privada urbana",
+    "programme": "Compra pública sostenible",
+    "topic": "Contratación pública",
+    "place": "París"
+   }
+  },
+  {
+   "start": "2027-04-27",
+   "end": "2027-04-27",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://www.enisa.europa.eu/events",
+   "direct": false,
+   "en": {
+    "title": "11th Cybersecurity Standardisation Conference",
+    "programme": "Cyber Resilience Act (CRA)",
+    "topic": "Cybersecurity",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "11.ª Conferencia de normalización en ciberseguridad",
+    "programme": "Ley de Ciberresiliencia (CRA)",
+    "topic": "Ciberseguridad",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-05-05",
+   "end": "2027-05-05",
+   "type": "call",
+   "tender": "yes",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-SSRI-03",
+   "direct": true,
+   "en": {
+    "title": "Demand-driven security innovation call opens (closes 4 November)",
+    "programme": "Horizon Europe · Cluster 3",
+    "topic": "Public procurement",
+    "place": "Online"
+   },
+   "es": {
+    "title": "Apertura de la convocatoria de innovación en seguridad basada en la demanda (cierra el 4 de noviembre)",
+    "programme": "Horizonte Europa · clúster 3",
+    "topic": "Contratación pública",
+    "place": "En línea"
+   }
+  },
+  {
+   "start": "2027-05-19",
+   "end": "2027-05-20",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://economy-finance.ec.europa.eu/events_en",
+   "direct": false,
+   "en": {
+    "title": "Brussels Economic Forum 2027",
+    "programme": "Economic governance",
+    "topic": "EU budget",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Foro Económico de Bruselas 2027",
+    "programme": "Gobernanza económica",
+    "topic": "Presupuesto UE",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-05-20",
+   "end": "2027-05-21",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://www.sodercan.es/ultima-semana-para-presentar-propuestas-de-workshops-al-european-maritime-day-2027/",
+   "direct": true,
+   "en": {
+    "title": "European Maritime Day 2027",
+    "programme": "Maritime policy",
+    "topic": "Blue economy",
+    "place": "Santander"
+   },
+   "es": {
+    "title": "Día Marítimo Europeo 2027",
+    "programme": "Política marítima",
+    "topic": "Economía azul",
+    "place": "Santander"
+   },
+   "event": "european-maritime-day-2027-santander"
+  },
+  {
+   "start": "2027-06-01",
+   "end": "2027-06-01",
+   "type": "conference",
+   "tender": "yes",
+   "url": "https://www.koinno.de/veranstaltungen/aktuell/",
+   "direct": false,
+   "en": {
+    "title": "Public Buyers' Day 2027",
+    "programme": "Innovation procurement",
+    "topic": "Public procurement",
+    "place": "Berlin"
+   },
+   "es": {
+    "title": "Día de los Compradores Públicos 2027",
+    "programme": "Compra pública innovadora",
+    "topic": "Contratación pública",
+    "place": "Berlín"
+   }
+  },
+  {
+   "start": "2027-06-17",
+   "end": "2027-06-17",
+   "type": "webinar",
+   "tender": "yes",
+   "url": "https://www.koinno.de/veranstaltungen/aktuell/",
+   "direct": false,
+   "en": {
+    "title": "KOINNO: tendering for open source software",
+    "programme": "IT procurement",
+    "topic": "Public procurement",
+    "place": "Online, in German"
+   },
+   "es": {
+    "title": "KOINNO: licitación de software de código abierto",
+    "programme": "Compra pública TI",
+    "topic": "Contratación pública",
+    "place": "En línea, en alemán"
+   }
+  },
+  {
+   "start": "2027-06-23",
+   "end": "2027-06-24",
+   "type": "policy",
+   "tender": "related",
+   "url": "https://www.cor.europa.eu/sites/default/files/2026-05/cor_calendar_2027_0.pdf",
+   "direct": true,
+   "en": {
+    "title": "European Committee of the Regions plenary session",
+    "programme": "Cohesion policy",
+    "topic": "Cohesion and ERDF",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Pleno del Comité de las Regiones",
+    "programme": "Política de cohesión",
+    "topic": "Cohesión y FEDER",
+    "place": "Bruselas"
+   }
+  },
+  {
+   "start": "2027-06-23",
+   "end": "2027-06-25",
+   "type": "conference",
+   "tender": "no",
+   "url": "https://cinea.ec.europa.eu/news-events/events/european-sustainable-energy-week-eusew-2027-2027-06-23_en",
+   "direct": true,
+   "en": {
+    "title": "European Sustainable Energy Week (EUSEW) 2027",
+    "programme": "LIFE and CEF Energy",
+    "topic": "Energy",
+    "place": "To be confirmed"
+   },
+   "es": {
+    "title": "Semana Europea de la Energía Sostenible (EUSEW) 2027",
+    "programme": "LIFE y CEF Energía",
+    "topic": "Energía",
+    "place": "Por confirmar"
+   }
+  },
+  {
+   "start": "2027-07-15",
+   "end": "2027-07-15",
+   "type": "webinar",
+   "tender": "yes",
+   "url": "https://www.koinno.de/veranstaltungen/aktuell/",
+   "direct": false,
+   "en": {
+    "title": "KOINNO: AI in the procurement procedure",
+    "programme": "IT procurement",
+    "topic": "Public procurement",
+    "place": "Online, in German"
+   },
+   "es": {
+    "title": "KOINNO: IA en el procedimiento de contratación",
+    "programme": "Compra pública TI",
+    "topic": "Contratación pública",
+    "place": "En línea, en alemán"
+   }
+  },
+  {
+   "start": "2027-09-15",
+   "end": "2027-09-16",
+   "type": "conference",
+   "tender": "yes",
+   "url": "https://www.beschaffungskonferenz.de/en/28th-procurement-conference-2027",
+   "direct": false,
+   "en": {
+    "title": "28th Beschaffungskonferenz on public procurement",
+    "programme": "Public procurement reform",
+    "topic": "Public procurement",
+    "place": "Berlin"
+   },
+   "es": {
+    "title": "28.ª Beschaffungskonferenz de compra pública",
+    "programme": "Reforma de la contratación pública",
+    "topic": "Contratación pública",
+    "place": "Berlín"
+   }
+  },
+  {
+   "start": "2027-10-11",
+   "end": "2027-10-14",
+   "type": "conference",
+   "tender": "related",
+   "url": "https://www.cor.europa.eu/sites/default/files/2026-05/cor_calendar_2027_0.pdf",
+   "direct": true,
+   "en": {
+    "title": "European Week of Regions and Cities 2027 and Committee of the Regions plenary",
+    "programme": "Cohesion policy",
+    "topic": "Cohesion and ERDF",
+    "place": "Brussels"
+   },
+   "es": {
+    "title": "Semana Europea de las Regiones y Ciudades 2027 y pleno del Comité de las Regiones",
+    "programme": "Política de cohesión",
+    "topic": "Cohesión y FEDER",
+    "place": "Bruselas"
+   }
+  }
+ ]
+}

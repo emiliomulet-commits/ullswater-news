@@ -30,3 +30,9 @@ The site is bilingual: English at `/`, Spanish at `/es/` (same paths with the `/
 
 ## External links open in a new tab (Nov 2026)
 `src/extlinks.py` runs at the end of every build: links outside the Ullswater network get `target="_blank" rel="noopener noreferrer"`, a small ↗ icon and a hidden "(opens in a new tab)" label. Links between our own sites (`*.ullswaterinvestments.com`) stay in the same tab. Check any folder with `python3 src/extlinks.py docs --check`. The same file is used in www, calls, news and the project landings.
+
+## EU Agenda calendar (Dec 2026)
+- `/calendar/` and `/es/calendar/` show the whole European agenda (consultations, institutional and committee meetings, info days, conferences, tenders and supplier events) as a month grid and a list, with filters. Code: `src/agenda_page.py`. Calendar files: `/agenda.ics` and `/es/agenda.ics`; `/calendar.ics` keeps only the events with their own page.
+- Data: `src/agenda/agenda.json`. `checked` is the date the sources were last read. Each item: `start`, `end`, `type` (rules, policy, committee, info-day, webinar, training, call, tender, market, supplier, conference, brokerage, business), `tender` (yes, related, no), `url`, `direct` (true when the link is the event's own page), optional `event` (slug in `src/events/`, so the title links to our page) and the blocks `en` and `es`, both mandatory, with `title`, `programme`, `topic`, `place`.
+- The master list is the "Eventos" tab of Emilio's sheet. Upcoming events of `src/events/` that are not linked by an agenda item are added automatically. Past items disappear at build time.
+- Same rule as for events: nothing new is published without Emilio's OK.
