@@ -1,0 +1,85 @@
+{
+  "slug": "eib-150-million-pge-battery-storage-poland",
+  "date": "2026-12-23",
+  "category": "climate-energy",
+  "title": "EIB lends PGE about €150m for two large battery storage plants",
+  "dek": "The PLN 650 million agreement finances battery energy storage at Żarnowiec and Gryfino in northern Poland, expected to store about 492 GWh a year.",
+  "key_facts": [
+    [
+      "Borrower",
+      "PGE Polska Grupa Energetyczna, Poland"
+    ],
+    [
+      "EIB financing",
+      "PLN 650 million (about €150 million)"
+    ],
+    [
+      "Żarnowiec",
+      "313 MW, up to 1,020 MWh, completion in 2027"
+    ],
+    [
+      "Gryfino",
+      "Up to 400 MW, at least 800 MWh, completion in 2028"
+    ],
+    [
+      "Expected storage",
+      "About 492 GWh a year"
+    ]
+  ],
+  "body": [
+    "The European Investment Bank and PGE Polska Grupa Energetyczna signed on 23 December 2026 a financing agreement of PLN 650 million, about €150 million, for two battery energy storage facilities in northern Poland. It is the eighth financing agreement between the EIB and PGE, Poland's largest utility.",
+    "The Żarnowiec facility will have 313 MW of power and up to 1,020 MWh of capacity, with construction due to finish in 2027. The Gryfino facility will reach up to 400 MW and at least 800 MWh, with completion planned for 2028. Together they are expected to store about 492 GWh a year, roughly the consumption of 270,000 households, and both projects have long-term contracts for difference.",
+    "EIB Vice-President Marko Primorac described large-scale storage as key to a reliable supply of clean energy regardless of the weather, while PGE president Dariusz Lubera said the group aims for 18 GWh of storage capacity by 2035. The EIB recalls that it allocated €57 billion to climate and environment projects last year, including €5.5 billion in Poland."
+  ],
+  "why": "Ullswater Investments analysis: after the EIB's support for Iberdrola's electrification plan, this loan shows that grid flexibility and storage are a core lending priority for the bank. Large utility storage programmes create demand for battery integrators, power electronics, energy management software and grid services, which technology SMEs can address as suppliers or partners. Developers of innovative storage solutions can also look at the Innovation Fund and Horizon Europe energy calls, where a link to a utility deploying at scale strengthens the case for demonstration and market uptake.",
+  "tags": [
+    "EIB",
+    "PGE",
+    "Energy storage",
+    "Batteries",
+    "Poland",
+    "Grid flexibility"
+  ],
+  "source_name": "European Investment Bank",
+  "source_url": "https://www.eib.org/en/press/all/2026-537-eib-supports-with-c-eur150-million-construction-of-large-scale-energy-storage-by-poland-s-largest-utility-pge",
+  "es": {
+    "title": "El BEI presta a PGE unos 150 millones para dos grandes plantas de baterías",
+    "dek": "El acuerdo de 650 millones de zlotys financia almacenamiento en baterías en Żarnowiec y Gryfino, en el norte de Polonia, con unos 492 GWh almacenados al año previstos.",
+    "key_facts": [
+      [
+        "Prestatario",
+        "PGE Polska Grupa Energetyczna, Polonia"
+      ],
+      [
+        "Financiación del BEI",
+        "650 millones de zlotys (unos 150 millones de euros)"
+      ],
+      [
+        "Żarnowiec",
+        "313 MW, hasta 1.020 MWh, finalización en 2027"
+      ],
+      [
+        "Gryfino",
+        "Hasta 400 MW, al menos 800 MWh, finalización en 2028"
+      ],
+      [
+        "Almacenamiento previsto",
+        "Unos 492 GWh al año"
+      ]
+    ],
+    "body": [
+      "El Banco Europeo de Inversiones y PGE Polska Grupa Energetyczna firmaron el 23 de diciembre de 2026 un acuerdo de financiación de 650 millones de zlotys, unos 150 millones de euros, para dos instalaciones de almacenamiento de energía en baterías en el norte de Polonia. Es el octavo acuerdo de financiación entre el BEI y PGE, la mayor empresa eléctrica de Polonia.",
+      "La instalación de Żarnowiec tendrá 313 MW de potencia y hasta 1.020 MWh de capacidad, y su construcción terminará en 2027. La de Gryfino alcanzará hasta 400 MW y al menos 800 MWh, con finalización prevista en 2028. En conjunto se espera que almacenen unos 492 GWh al año, aproximadamente el consumo de 270.000 hogares, y ambos proyectos cuentan con contratos por diferencias a largo plazo.",
+      "El vicepresidente del BEI Marko Primorac calificó el almacenamiento a gran escala como clave para un suministro fiable de energía limpia con independencia del tiempo, mientras que el presidente de PGE, Dariusz Lubera, señaló que el grupo aspira a 18 GWh de capacidad de almacenamiento en 2035. El BEI recuerda que destinó 57.000 millones de euros a proyectos de clima y medio ambiente el año pasado, de ellos 5.500 millones en Polonia."
+    ],
+    "why": "Análisis de Ullswater Investments: tras el apoyo del BEI al plan de electrificación de Iberdrola, este préstamo muestra que la flexibilidad de la red y el almacenamiento son una prioridad central de financiación del banco. Los grandes programas de almacenamiento de las eléctricas generan demanda de integradores de baterías, electrónica de potencia, software de gestión energética y servicios de red, a la que las pymes tecnológicas pueden responder como proveedores o socios. Quienes desarrollan soluciones innovadoras de almacenamiento pueden mirar también el Innovation Fund y las convocatorias de energía de Horizonte Europa, donde el vínculo con una eléctrica que despliega a gran escala refuerza la demostración y la llegada al mercado.",
+    "tags": [
+      "BEI",
+      "PGE",
+      "Almacenamiento de energía",
+      "Baterías",
+      "Polonia",
+      "Flexibilidad de red"
+    ]
+  }
+}

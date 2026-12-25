@@ -41,6 +41,26 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## EIB lends PGE about €150m for two large battery storage plants
+URL: https://news.ullswaterinvestments.com/2026/12/eib-150-million-pge-battery-storage-poland/
+Date: 2026-12-23 · Category: Climate & Energy · Source: European Investment Bank (https://www.eib.org/en/press/all/2026-537-eib-supports-with-c-eur150-million-construction-of-large-scale-energy-storage-by-poland-s-largest-utility-pge)
+
+The PLN 650 million agreement finances battery energy storage at Żarnowiec and Gryfino in northern Poland, expected to store about 492 GWh a year.
+
+- Borrower: PGE Polska Grupa Energetyczna, Poland
+- EIB financing: PLN 650 million (about €150 million)
+- Żarnowiec: 313 MW, up to 1,020 MWh, completion in 2027
+- Gryfino: Up to 400 MW, at least 800 MWh, completion in 2028
+- Expected storage: About 492 GWh a year
+
+The European Investment Bank and PGE Polska Grupa Energetyczna signed on 23 December 2026 a financing agreement of PLN 650 million, about €150 million, for two battery energy storage facilities in northern Poland. It is the eighth financing agreement between the EIB and PGE, Poland's largest utility.
+The Żarnowiec facility will have 313 MW of power and up to 1,020 MWh of capacity, with construction due to finish in 2027. The Gryfino facility will reach up to 400 MW and at least 800 MWh, with completion planned for 2028. Together they are expected to store about 492 GWh a year, roughly the consumption of 270,000 households, and both projects have long-term contracts for difference.
+EIB Vice-President Marko Primorac described large-scale storage as key to a reliable supply of clean energy regardless of the weather, while PGE president Dariusz Lubera said the group aims for 18 GWh of storage capacity by 2035. The EIB recalls that it allocated €57 billion to climate and environment projects last year, including €5.5 billion in Poland.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: after the EIB's support for Iberdrola's electrification plan, this loan shows that grid flexibility and storage are a core lending priority for the bank. Large utility storage programmes create demand for battery integrators, power electronics, energy management software and grid services, which technology SMEs can address as suppliers or partners. Developers of innovative storage solutions can also look at the Innovation Fund and Horizon Europe energy calls, where a link to a utility deploying at scale strengthens the case for demonstration and market uptake.
+
+---
+
 ## Spain gets €21.3bn final recovery payment; seven milestones held back
 URL: https://news.ullswaterinvestments.com/2026/12/spain-21-3-billion-final-rrf-payment-seven-milestones-withheld/
 Date: 2026-12-22 · Category: Spain · Source: European Commission – Press Corner (https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2905)
@@ -97,6 +117,26 @@ At its meeting on 21 December 2026, Spain's Council of Ministers gave the Instit
 The 2027 call falls under the Strategic Lines of Health Research for 2024-2027. The Council's agreement sets only the overall ceiling and the procedure: it does not detail the instruments, eligibility rules or deadlines, which will be set out in the call itself when ISCIII publishes it.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the Council's authorisation is the step that allows ISCIII to bring out the AES call, and the advance-processing route means preparations can move ahead without waiting for the new budget year. Hospitals, health research institutes, universities and companies working with them should use the coming weeks to update their project ideas, check team composition and gather supporting documents, so they are ready once the call text and its deadlines are published. Because the detailed rules are not yet known, applicants should compare them carefully with previous AES calls when they appear.
+
+---
+
+## EDIP awards €61.2m to first five common defence procurement projects
+URL: https://news.ullswaterinvestments.com/2026/12/edip-common-procurement-61-million-five-projects/
+Date: 2026-12-21 · Category: EIC, Defence & Equity · Source: European Commission – DG Defence Industry and Space (https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en)
+
+The first EDIP Common Procurement Action call funds five projects on counter-drone systems and munitions, while a second €150 million call stays open until 16 February 2027.
+
+- Programme: European Defence Industry Programme (EDIP) – Common Procurement Action
+- Grants awarded: €61.2 million (€61,175,000) to five projects
+- Participants: 16 Member States and Norway, plus OCCAR
+- Expected leverage: At least €11.22 billion in common procurement
+- Second call: €150 million, open until 16 February 2027
+
+The European Commission announced on 21 December 2026 that it has allocated €61.2 million to the first five projects selected under the Common Procurement Action of the European Defence Industry Programme (EDIP). The action builds on and extends EDIRPA, and aims to reduce fragmentation in the European defence market, improve interoperability between the armed forces of Member States and Norway, and use aggregated demand to help adapt, modernise and develop the European defence industrial base.
+The first call closed on 13 October 2026 and targeted the joint purchase of counter-drone systems and of ammunition, missiles and other explosive weapons. The five winning proposals were submitted by 16 Member States and Norway together with one international organisation, OCCAR. Of the €61,175,000 in grants, 81% goes to ammunition, missiles and other explosive weapons and the rest to counter-drone systems. The Commission expects the projects to leverage at least €11.22 billion in common procurement of missiles, counter-drone systems, torpedoes and naval mines.
+The grants use financing not linked to costs, with payments released once predefined milestones are reached. A second call with a dedicated budget of €150 million remains open until 16 February 2027 and covers three priority areas: air and missile defence systems, ground and naval platforms and systems, and C5ISR and other space-related products.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: EDIP common procurement money goes to groups of Member States rather than to companies, but it shapes the order books that industry competes for. Manufacturers and their suppliers in air and missile defence, ground and naval platforms, or C5ISR and space should speak now with the defence ministries and procurement agencies likely to join the second call, so that their products are considered in the joint purchases before the February deadline. SMEs can use these signals to position themselves as subcontractors to the primes that are likely to win the resulting contracts.
 
 ---
 
@@ -982,46 +1022,5 @@ Each researcher can receive up to €1 million, a ceiling that rises to €1.2 m
 Universities host 36.8% of the grants, the CSIC 23.7% and other R&D centres 39.5%. By region, Catalonia leads with 29.5%, followed by the Community of Madrid (18.4%), Galicia (13.5%) and Andalusia (12.7%). The AEI evaluated 219 applications, 30.6% of them from women.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: ATRAE is aimed at research centres rather than companies, but it matters for anyone building Horizon Europe or ERC proposals from Spain. Senior researchers arriving with strong international networks often become the scientific anchor of new European consortia, so companies and technology centres should map who is joining which institution in their field and approach them early. For host institutions, a successful ATRAE hire is also a strong argument in the capacity and team sections of future EU applications.
-
----
-
-## SEKUENS seeks an anchor company for the Carrio agri-food innovation hub in a former mine
-URL: https://news.ullswaterinvestments.com/2026/12/sekuens-carrio-agrifood-innovation-hub-anchor-project-call/
-Date: 2026-12-02 · Category: Spain · Source: IDEPA / SEKUENS (https://www.idepa.es/detalle-noticia/-/asset_publisher/ffsyxGQomDym/content/sekuens-abre-la-convocatoria-para-seleccionar-el-proyecto-empresarial-tractor-que-impulsara-el-polo-de-innovacion-de-carrio)
-
-Asturian SMEs and self-employed innovators can apply until 18 December to install a bioprocess project in over 1,000 m² at the former Carrio mine, under the Just Transition Fund.
-
-- Agency: SEKUENS (Asturias)
-- Site: Former Carrio mining well, Laviana (Nalón valley): two workshop buildings, over 1,000 m²
-- Fund: Just Transition Fund
-- Who can apply: SMEs, micro-enterprises and self-employed professionals
-- Projects: Innovative agri-food bioprocess projects, e.g. precision fermentation, probiotics, functional ingredients, bioreactors, encapsulation
-- Deadline: 18 December 2026
-
-Asturias's innovation agency SEKUENS has opened a call to select the anchor business project for a new agri-food technology innovation centre at the former Carrio mining well in Laviana, in the Nalón coalfield. The initiative is part of Asturias's Just Transition Fund actions. The selected project will use two former machinery workshops of about 283 and 746 m², more than 1,000 m² in total.
-SMEs, micro-enterprises and self-employed professionals can apply with innovative projects with a strong technological or industrial component, such as pre-industrial bioprocesses for precision fermentation, probiotics, functional ingredients, bioreactors or micro- and nano-encapsulation. The project must have an anchor effect that helps smaller companies invest in new capabilities. Applications are open until 18 December 2026.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Just Transition Fund projects in former mining areas combine facilities, regional aid and EU co-funding. Agri-food biotech start-ups looking for pilot-scale space in Spain should consider the call, and can later link it with CDTI and EU funding for scale-up.
-
----
-
-## SAFE second call: nine Member States ask for over €12.1bn in defence loans
-URL: https://news.ullswaterinvestments.com/2026/12/safe-second-call-nine-member-states-12-1-billion/
-Date: 2026-12-02 · Category: EIC, Defence & Equity · Source: European Commission – DG Defence Industry and Space (https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en)
-
-Cyprus, Czechia, Denmark, Greece, Hungary, Lithuania, Romania, Slovakia and Slovenia want extra SAFE loans; a quarter is planned for defence cooperation with Ukraine.
-
-- Instrument: Security Action for Europe (SAFE), second call
-- Available: €21.3 billion in remaining loans
-- Requested: More than €12.1 billion by nine Member States
-- Countries: Cyprus, Czechia, Denmark, Greece, Hungary, Lithuania, Romania, Slovakia, Slovenia
-- Ukraine share: About a quarter, close to €3.2 billion
-- Next step: Tentative allocations announced within two weeks
-
-The European Commission has received expressions of interest from nine Member States for the loans still available under SAFE, the EU's long-maturity loan instrument for defence investment. Cyprus, Czechia, Denmark, Greece, Hungary, Lithuania, Romania, Slovakia and Slovenia are together asking for more than €12.1 billion in additional financial assistance, out of the €21.3 billion offered in the second call opened in October.
-According to the Commission, about 75% of the amount requested will go to strengthening the countries' own national capabilities. The remaining quarter, close to €3.2 billion, is planned for defence cooperation with Ukraine through collaboration, investments and donations. The Commission is also still assessing the validity of other plans it received.
-The Commission will now assess the investment plans in order of priority and decide on tentative allocations for the interested countries, which it says it will announce within two weeks. The money comes from Member States that asked for less than initially planned when they submitted their defence industry plans in the first round.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: SAFE lends to governments, not companies, but the money ends up in procurement contracts. With requests below the €21.3 billion available, the second round should be fully served, and the priorities set for it (air and missile defence, drones and counter-drone systems, ammunition) show where demand will grow. Suppliers in Spain and elsewhere should map which of these nine countries buy in their segment and team up with prime contractors already involved in joint procurements.
 
 ---
