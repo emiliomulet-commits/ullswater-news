@@ -111,7 +111,8 @@ function mv(n){var d=new Date(+M.slice(0,4),M.slice(5)-1+n,1);M=iso(d).slice(0,7
 $('prev').onclick=function(){mv(-1)};$('next').onclick=function(){mv(1)};$('vm').onclick=function(){view='m';draw()};$('vl').onclick=function(){view='l';draw()};
 $('chips').onclick=function(v){var b=v.target.closest('button');if(!b)return;var g=b.dataset.g,p;if(g=='ten'){p=ten=!ten}else{if(on[g])delete on[g];else on[g]=1;p=!!on[g]}b.setAttribute('aria-pressed',p);draw()};
 $('grid').onclick=function(v){var b=v.target.closest('[data-d]');if(!b)return;var k=b.dataset.d;sel=sel==k?null:k;draw();$('grid').querySelector('[data-d="'+k+'"]').focus()};
-$('q').oninput=$('topic').onchange=draw;draw();
+function hash(){var h=location.hash.slice(1);if(/^\d{4}-\d\d$/.test(h)&&h>=lo&&h<=hi){M=h;sel=null;view='m'}else if(h=='tenders'){ten=true;view='l';$('chips').querySelector('[data-g=ten]').setAttribute('aria-pressed',true)}else return;draw();R.scrollIntoView()}
+window.addEventListener('hashchange',hash);$('q').oninput=$('topic').onchange=draw;draw();hash();
 })()</script>"""
 
 def body(items, checked, lang, months, nice, url_of, cta):
