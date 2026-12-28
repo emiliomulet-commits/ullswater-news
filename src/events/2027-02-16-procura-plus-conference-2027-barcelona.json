@@ -1,0 +1,44 @@
+{
+  "slug": "procura-plus-conference-2027-barcelona",
+  "title": "13th Procura+ Conference 2027",
+  "start": "2027-02-16",
+  "end": "2027-02-19",
+  "type": "conference",
+  "programme": "other",
+  "mode": "onsite",
+  "city": "Barcelona",
+  "location": "Carrer de Sant Adrià 20, Sant Andreu, Barcelona",
+  "organiser": "ICLEI Europe and Barcelona City Council",
+  "status": "scheduled",
+  "summary": "The 13th edition of the Procura+ Conference on sustainable and innovation procurement, hosted by Barcelona City Council and ICLEI Europe.",
+  "details": [
+    "The four-day conference builds on more than 30 years of cooperation between Barcelona City Council and ICLEI Europe on sustainable and innovation procurement. Its programme sets out to use the momentum of the revision of the EU Procurement Directives to argue for a bold use of strategic public procurement across Europe.",
+    "It also showcases good practice in strategic procurement from Europe and beyond, and develops scenarios, together with industry and business, for its uptake in support of sustainable economic development, in particular clean industries and social enterprises. Registration is open through an online form."
+  ],
+  "why": "Suppliers bidding for public contracts with green, social or innovation criteria can learn here how contracting authorities intend to apply them as the procurement rules are revised. Scenarios built with industry also give companies an early view of where public demand may be heading.",
+  "tags": [
+    "Public procurement",
+    "Tenders",
+    "Sustainable procurement",
+    "Innovation procurement"
+  ],
+  "registration_url": "https://procuraplus.org/events/barcelona-2027",
+  "source_name": "Procura+ Network (ICLEI Europe)",
+  "source_url": "https://procuraplus.org/events/barcelona-2027",
+  "es": {
+    "title": "13.ª Conferencia Procura+ 2027",
+    "summary": "La 13.ª edición de la Conferencia Procura+ sobre compra pública sostenible e innovadora, organizada por el Ayuntamiento de Barcelona e ICLEI Europa.",
+    "details": [
+      "La conferencia, de cuatro días, se apoya en más de 30 años de cooperación entre el Ayuntamiento de Barcelona e ICLEI Europa en compra pública sostenible e innovadora. Su programa quiere aprovechar el impulso de la revisión de las directivas europeas de contratación pública para defender un uso ambicioso de la compra pública estratégica en toda Europa.",
+      "También muestra buenas prácticas de compra estratégica de Europa y de otros lugares, y elabora escenarios, junto con la industria y las empresas, para su adopción en apoyo de un desarrollo económico sostenible, en particular de las industrias limpias y las empresas de economía social. La inscripción está abierta mediante un formulario en línea."
+    ],
+    "why": "Los proveedores que licitan contratos públicos con criterios verdes, sociales o de innovación pueden conocer aquí cómo piensan aplicarlos los poderes adjudicadores mientras se revisan las normas de contratación. Los escenarios elaborados con la industria dan además a las empresas una primera idea de hacia dónde puede ir la demanda pública.",
+    "tags": [
+      "Contratación pública",
+      "Licitaciones",
+      "Compra pública sostenible",
+      "Compra pública innovadora"
+    ],
+    "location": "Carrer de Sant Adrià 20, Sant Andreu, Barcelona"
+  }
+}
