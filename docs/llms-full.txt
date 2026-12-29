@@ -1,5 +1,26 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## Galicia opens €5m Igape aid for AI-based industrial innovation
+URL: https://news.ullswaterinvestments.com/2026/12/galicia-igape-5-million-ai-industrial-innovation-2027-2028/
+Date: 2026-12-29 · Category: Spain · Source: Diario Oficial de Galicia (Igape) (https://xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-161226-0006_es.pdf)
+
+Igape's Innovación Galicia call (IG407A) backs AI product, process and service innovation by industrial SMEs and large firms, with applications from 21 January 2027.
+
+- Programme: Innovación Galicia, AI-based industrial innovation projects (procedure IG407A)
+- Budget: €5 million: €3 million in 2027 and €2 million in 2028
+- Split: Equal shares under de minimis and Regulation 651 each year
+- Beneficiaries: SMEs and large companies based or with a permanent workplace in Galicia
+- Deadline: 21 January 2027 (09:00) to 22 February 2027 (14:00)
+
+The Galician Institute for Economic Promotion (Igape) published in the Official Journal of Galicia on 29 December 2026 the call for its Innovación Galicia grants for industrial innovation projects based on artificial intelligence, covering 2027 and 2028 under competitive procedure IG407A. The resolution approving the rules and the call is dated 22 December 2026.
+The aid supports product, process or service innovation projects based on AI promoted by SMEs and large companies in Galician industry. The stated aim is to improve competitiveness by developing new AI solutions and by building AI-based solutions into production processes across industrial value chains.
+Applicants must be commercial companies based in Galicia, or with a permanent workplace there where the project is carried out, and must work in or supply Galician industry: metalworking, automotive, shipbuilding, forestry, ICT, logistics, food, textiles and construction, including granite and tile manufacturing but excluding purely extractive activity. Emerging sectors such as biotechnology, defence and energy are also covered, within the limits of the chosen aid regime.
+The budget is €1.5 million under the de minimis regime and €1.5 million under Regulation 651 for 2027, plus €1 million under each regime for 2028. Applications open on 21 January 2027 at 09:00 and close on 22 February 2027 at 14:00.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the budget is modest, so the call will favour well-defined projects that show a concrete industrial use case for AI rather than broad digitalisation plans. Galician manufacturers and their technology suppliers have a few weeks to scope projects before the window opens, and should decide early which aid regime suits them, since the choice determines how large companies and SMEs are treated. Projects designed here can also serve as a first step towards larger national or European AI calls.
+
+---
+
 ## EIB lends Fincantieri €40m for AI-based smart-ship platform
 URL: https://news.ullswaterinvestments.com/2026/12/eib-40-million-fincantieri-ai-digital-smart-ships/
 Date: 2026-12-23 · Category: EIC, Defence & Equity · Source: European Investment Bank (https://www.eib.org/en/press/all/2026-536-eib-and-fincantieri-announce-eur40-million-financing-to-accelerate-digital-transformation-and-technological-innovation-in-the-shipbuilding-sector)
@@ -58,6 +79,27 @@ The Żarnowiec facility will have 313 MW of power and up to 1,020 MWh of capacit
 EIB Vice-President Marko Primorac described large-scale storage as key to a reliable supply of clean energy regardless of the weather, while PGE president Dariusz Lubera said the group aims for 18 GWh of storage capacity by 2035. The EIB recalls that it allocated €57 billion to climate and environment projects last year, including €5.5 billion in Poland.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: after the EIB's support for Iberdrola's electrification plan, this loan shows that grid flexibility and storage are a core lending priority for the bank. Large utility storage programmes create demand for battery integrators, power electronics, energy management software and grid services, which technology SMEs can address as suppliers or partners. Developers of innovative storage solutions can also look at the Innovation Fund and Horizon Europe energy calls, where a link to a utility deploying at scale strengthens the case for demonstration and market uptake.
+
+---
+
+## CDTI pilots simplified R&D funding route for first-time SMEs
+URL: https://news.ullswaterinvestments.com/2026/12/cdti-mi-primer-proyecto-pilot-first-time-sme-rd-funding/
+Date: 2026-12-23 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/mi-primer-proyecto-cdti-financiacion-pymes-convocatoria)
+
+"Mi primer proyecto CDTI" offers a self-assessment, personal support and a lighter technical report for SMEs with no CDTI application in the past ten years.
+
+- Programme: Mi primer proyecto CDTI (pilot within CDTI R&D Projects)
+- Eligible budget: €175,000 to €350,000 per project, 12 to 36 months
+- Funding: Up to 85% of the approved budget; non-repayable tranche up to 33% of the aid
+- Eligibility: SMEs at least four years old with no CDTI application in the previous ten years
+- Deadline: Open until 30 June 2027 or the first 100 applications; processing from the second half of January 2027
+
+Spain's innovation agency CDTI announced on 23 December 2026 a pilot called "Mi primer proyecto CDTI", aimed at small and medium-sized companies approaching its funding instruments for the first time. The pilot runs on an experimental basis during the first half of 2027 and stays open until 30 June 2027 or until the first 100 funding applications have been submitted. CDTI will start handling applications in the second half of January 2027.
+The route starts with a free, automatic self-assessment form on the CDTI website that tells a company whether its idea looks like a fundable R&D project and whether its financial position allows it to carry it out. Companies with a favourable result send the generated document to CDTI, receive a validation code to apply through the agency's electronic office, and get an online information session, weekly meetings with CDTI staff and a simplified technical report template. Admitted companies have a maximum of two months from the invitation to submit their application. The self-assessment is only indicative and does not commit CDTI to fund the project.
+The scheme is a variant of CDTI's R&D Projects line. Projects must be individual, with an eligible budget of between €175,000 and €350,000 and a duration of 12 to 36 months. Funding can reach 85% of the approved budget as a partially repayable loan, with a non-repayable tranche of up to 33% of the aid. Only SMEs at least four years old that have not applied for any CDTI aid in the previous ten years can take part; they must apply directly, without intermediaries. Companies that file consolidated accounts or belong to groups that do, and national cooperation or international projects, are excluded.
+CDTI links the pilot to its 2024-2027 Strategic Plan, which put active innovative companies at 14.6% of Spanish firms with more than ten employees, against an EU average of 23.4%. After the pilot, the agency will assess whether the self-assessment tool, support and simplified documents should be extended to other instruments.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is a genuine door-opener for established SMEs that have never worked with CDTI, but the conditions are tight and the window is first come, first served, so companies that fit should run the self-assessment early rather than wait for June. Because applications must be filed directly by the company, internal ownership of the R&D narrative, budget and financial ratios matters from the start. For firms with a group structure or a cooperative project in mind, the ordinary CDTI lines remain the right route.
 
 ---
 
@@ -981,46 +1023,5 @@ Spain's Council of Ministers has approved a royal decree on the energy sustainab
 Digital sovereignty requirements apply regardless of size to systems rated HIGH under Spain's National Security Framework: the most sensitive data must stay in the European Economic Area, staff and resources must be in the EU or EEA, and access from third countries must be effectively controlled. The decree sets transitional water and energy efficiency limits (WUE of 0.1 or lower and PUE of 1.25 or lower), requires centres above 500 kW to report energy data each year, and gives projects already in process six months to comply.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the rules turn hourly renewable matching and EU data residency into conditions for building large data centres in Spain. This creates demand for local renewable power purchase agreements, storage and sovereign cloud services, areas where EU funding for clean energy and data infrastructure can help.
-
----
-
-## CE Oficinas 2.0: €10m to fund community transformation offices for energy communities
-URL: https://news.ullswaterinvestments.com/2026/12/spain-ce-oficinas-2-0-10-million-energy-community-offices/
-Date: 2026-12-02 · Category: Climate & Energy · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-abre-a-audiencia-publica-un-nuevo-programa-para-la-pro.html)
-
-IDAE consults on a new programme for offices that promote and support energy communities across municipalities, provinces and regions.
-
-- Programme: CE Oficinas 2.0 (Oficinas de Transformación Comunitaria)
-- Budget: €10 million (first call)
-- Funding: Extraordinary credit under Royal Decree-Law 7/2026
-- Beneficiaries: Public bodies or non-profit private entities
-- Coverage: Municipality of 175,000+, area or island of 100,000+, province or region; plus national offices on industry and energy poverty
-- Consultation: Open until 22 December 2026
-
-Spain's Ministry for the Ecological Transition has opened a public consultation on CE Oficinas 2.0, a €10 million programme to fund Community Transformation Offices (OTC) that promote and support energy communities. IDAE will award non-repayable grants competitively. The money comes from an extraordinary credit created by Royal Decree-Law 7/2026.
-Beneficiaries must be public bodies or non-profit private entities. Each office must serve a municipality of at least 175,000 inhabitants; a district, association of municipalities, metropolitan area or island of at least 100,000; a province; or an autonomous community. National offices specialised in industry and in energy poverty are also eligible, with one beneficiary for each. Comments on the draft can be sent until 22 December 2026.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: these offices are the local entry point for citizens, SMEs and councils that want to set up energy communities, and they help them access EU and national funding. Local agencies and associations already active in community energy should check whether they meet the population thresholds.
-
----
-
-## Spain's ATRAE 2026: €39.4m to bring 38 top researchers to Spain
-URL: https://news.ullswaterinvestments.com/2026/12/spain-atrae-2026-39-4-million-38-researchers/
-Date: 2026-12-02 · Category: Spain · Source: La Moncloa – Ministry of Science, Innovation and Universities (https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/ciencia-innovacion-universidades/Paginas/2026/021226-ciencia-investigadores-excelencia.aspx)
-
-The AEI's proposed resolution for ATRAE 2026 awards €39.4 million to hire 38 internationally recognised researchers, with up to €1.2 million each for those coming from the US.
-
-- Programme: ATRAE 2026 (State Research Agency, Ministry of Science, Innovation and Universities)
-- Stage: Proposed resolution published on 2 December 2026
-- Budget: €39.4 million for 38 researchers; up 1.3% on 2025 (€38.9 million) and 31.4% on 2024 (€30 million)
-- Per researcher: Up to €1 million, or up to €1.2 million for researchers coming from the United States
-- Hosts: Universities 36.8%, CSIC 23.7%, other R&D centres 39.5%
-- Applications: 219 evaluated
-
-Spain's Ministry of Science, Innovation and Universities, through the State Research Agency (AEI), published on 2 December 2026 the proposed resolution of the 2026 ATRAE programme, which helps Spanish centres recruit established research talent that has spent a significant period working abroad. The call allocates €39.4 million to hire 38 researchers of international standing, 1.3% more than in 2025 (€38.9 million) and 31.4% more than in 2024 (€30 million).
-Each researcher can receive up to €1 million, a ceiling that rises to €1.2 million for those coming from the United States. Of the beneficiaries, 57.9% are foreign nationals; by country of origin, the United States accounts for 28.9%, the United Kingdom for 26.3% and Germany for 18.4%. Physics is the field with the largest share of grants (18.4%), followed by biomedicine, biosciences and biotechnology (10.5%) and environmental sciences and technologies (7.9%).
-Universities host 36.8% of the grants, the CSIC 23.7% and other R&D centres 39.5%. By region, Catalonia leads with 29.5%, followed by the Community of Madrid (18.4%), Galicia (13.5%) and Andalusia (12.7%). The AEI evaluated 219 applications, 30.6% of them from women.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: ATRAE is aimed at research centres rather than companies, but it matters for anyone building Horizon Europe or ERC proposals from Spain. Senior researchers arriving with strong international networks often become the scientific anchor of new European consortia, so companies and technology centres should map who is joining which institution in their field and approach them early. For host institutions, a successful ATRAE hire is also a strong argument in the capacity and team sections of future EU applications.
 
 ---
