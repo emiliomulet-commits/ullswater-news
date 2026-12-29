@@ -70,7 +70,8 @@ CSS = """<style>
 .ag :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .ag i.dot{width:11px;height:11px;border-radius:50%;flex:none;display:inline-block;background:var(--c)}
 .ag-nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0 12px}.ag-nav h2{margin:0;flex:1 1 200px;font-size:24px;color:var(--navy)}
-.ag-nav button{background:#fff;border:1px solid #9aa3b2;border-radius:6px;padding:0 14px;cursor:pointer}.ag-nav button:disabled{opacity:.4;cursor:default}
+.ag-nav button{background:#fff;border:1px solid #9aa3b2;border-radius:6px;padding:0 14px;cursor:pointer}
+.ag-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}.ag-tabs button{background:#fff;border:1px solid #9aa3b2;border-radius:6px;padding:0 14px;font-size:16px;font-weight:600;cursor:pointer;white-space:nowrap}.ag-tabs small{font-size:14px;font-weight:400;margin-left:6px}
 .ag-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid #cdd3dd;border-width:1px 0 0 1px}
 .ag-grid>*{border:1px solid #cdd3dd;border-width:0 1px 1px 0}.ag-grid .h{padding:6px 8px;font-size:14px;font-weight:600;background:var(--bg)}
 .ag .ag-day{min-height:108px;padding:6px;text-align:left;background:#fff;display:flex;flex-direction:column;gap:3px;cursor:pointer}.ag-day.out{background:var(--bg);cursor:default}
@@ -82,7 +83,7 @@ CSS = """<style>
 .agi .t{font-weight:700;font-size:17px;line-height:1.35}.agi p{margin:3px 0 0;font-size:15px;color:var(--muted)}.agi .add{font-size:14px;white-space:nowrap}
 .agi .tn{background:var(--gold);color:var(--navy2);font-size:13px;font-weight:700;border-radius:4px;padding:1px 7px}
 .ag-none{padding:18px 0}.ag-note{font-size:14px;color:var(--muted);margin-top:24px}
-@media(max-width:640px){.ag-chips{flex-wrap:nowrap;overflow-x:auto;padding:3px 3px 8px}.ag-chips button{flex:none}.ag .ag-day{min-height:58px;padding:3px;flex-direction:row;flex-wrap:wrap;align-content:flex-start;gap:4px}.ag-day b{width:100%}.ag-day.now b{width:auto}.ag-day em,.ag-day .more{display:none}.ag-day i.dot{width:9px;height:9px}.ag-grid .h{padding:4px 2px;font-size:12px;text-align:center}.agi{grid-template-columns:minmax(0,1fr)}.agi .add{padding:8px 0}}
+@media(max-width:640px){.ag-tabs{flex-wrap:nowrap;overflow-x:auto;padding:3px 3px 8px}.ag-tabs button{flex:none}.ag-chips{flex-wrap:nowrap;overflow-x:auto;padding:3px 3px 8px}.ag-chips button{flex:none}.ag .ag-day{min-height:58px;padding:3px;flex-direction:row;flex-wrap:wrap;align-content:flex-start;gap:4px}.ag-day b{width:100%}.ag-day.now b{width:auto}.ag-day em,.ag-day .more{display:none}.ag-day i.dot{width:9px;height:9px}.ag-grid .h{padding:4px 2px;font-size:12px;text-align:center}.agi{grid-template-columns:minmax(0,1fr)}.agi .add{padding:8px 0}}
 </style>"""
 
 JS = r"""<script>(function(){
@@ -92,6 +93,7 @@ var f=function(s,o){var t=D(s).toLocaleDateString(L,o);return t.charAt(0).toUppe
 var now=iso(new Date()),A=[].map.call(R.querySelectorAll('.agi'),function(n){var d=n.dataset;return{n:n,s:d.s,e:d.e,g:d.g,t:d.t,o:d.o,q:nor(n.textContent),c:n.querySelector('.dot').style.getPropertyValue('--c'),l:n.querySelector('.t').firstChild.textContent}});
 A=A.filter(function(a){if(a.e<now){a.n.remove();return false}return true});if(!A.length)return;
 var secs=[].slice.call(R.querySelectorAll('.ag-m')),on={},ten=false,view='m',sel=null,lo=[now,A[0].s].sort()[1].slice(0,7),hi=A.reduce(function(m,a){return a.e>m?a.e:m},'').slice(0,7),M=lo;
+var T=[];for(var q=lo;q<=hi;q=iso(new Date(+q.slice(0,4),+q.slice(5),1)).slice(0,7)){if(q!=lo&&!A.some(function(a){return a.s.slice(0,7)<=q&&a.e.slice(0,7)>=q}))continue;var tb=document.createElement('button');tb.type='button';tb.dataset.m=q;tb.textContent=f(q+'-01',{month:'long'})+(q.slice(0,4)==lo.slice(0,4)?'':' '+q.slice(0,4));tb.appendChild(document.createElement('small'));$('tabs').appendChild(tb);T.push(tb)}
 $('tools').hidden=false;
 function hit(a){var k=Object.keys(on);return(!k.length||on[a.g])&&(!ten||a.t!='no')&&(!$('topic').value||a.o==$('topic').value)&&nor($('q').value).trim().split(/\s+/).every(function(w){return a.q.indexOf(w)>=0})}
 function draw(){var y=+M.slice(0,4),m=M.slice(5)-1,a0=M+'-01',a1=iso(new Date(y,m+1,0)),H=A.filter(hit),I=H.filter(function(a){return a.s<=a1&&a.e>=a0}),mon=view=='m',n=0;
@@ -99,7 +101,7 @@ var pick=mon?(sel?I.filter(function(a){return a.s<=sel&&a.e>=sel}):I):H;
 A.forEach(function(a){a.n.hidden=pick.indexOf(a)<0;if(!a.n.hidden)n++});secs.forEach(function(s){s.hidden=!s.querySelector('.agi:not([hidden])');s.firstElementChild.hidden=mon});
 $('none').hidden=n>0;$('title').textContent=mon?f(a0,{month:'long',year:'numeric'}):n+' '+(n==1?X.one:X.many);
 $('sub').hidden=!mon;$('sub').textContent=mon?(sel?f(sel,{weekday:'long',day:'numeric',month:'long'}):X.month)+' ('+n+')':'';
-$('grid').hidden=$('prev').hidden=$('next').hidden=!mon;$('prev').disabled=M<=lo;$('next').disabled=M>=hi;$('vm').setAttribute('aria-pressed',mon);$('vl').setAttribute('aria-pressed',!mon);
+$('grid').hidden=$('tabs').hidden=!mon;T.forEach(function(b){var k=b.dataset.m,c=H.filter(function(a){return a.s.slice(0,7)<=k&&a.e.slice(0,7)>=k}).length;b.setAttribute('aria-pressed',k==M);b.lastChild.textContent=c;b.setAttribute('aria-label',f(k+'-01',{month:'long',year:'numeric'})+', '+c+' '+(c==1?X.one:X.many))});$('vm').setAttribute('aria-pressed',mon);$('vl').setAttribute('aria-pressed',!mon);
 if(!mon)return;var g=$('grid'),off=(new Date(y,m,1).getDay()+6)%7,last=+a1.slice(8);g.textContent='';
 for(var i=0;i<7;i++){var h=document.createElement('div');h.className='h';h.textContent=new Date(2024,0,1+i).toLocaleDateString(L,{weekday:'short'});g.appendChild(h)}
 for(i=0;i<Math.ceil((off+last)/7)*7;i++){var d=i-off+1;if(d<1||d>last){h=document.createElement('div');h.className='ag-day out';g.appendChild(h);continue}
@@ -107,11 +109,12 @@ var k=M+'-'+pad(d),Z=I.filter(function(a){return a.s<=k&&a.e>=k&&((D(a.e)-D(a.s)
 b.style.background='#fff';b.style.color='inherit';b.setAttribute('aria-label',f(k,{day:'numeric',month:'long'})+', '+Z.length+' '+(Z.length==1?X.one:X.many));var t=document.createElement('b');t.textContent=d;b.appendChild(t);
 Z.slice(0,3).forEach(function(a){var s=document.createElement('span'),o=document.createElement('i'),e=document.createElement('em');o.className='dot';o.style.setProperty('--c',a.c);e.textContent=a.l.replace(X.strip,'');s.appendChild(o);s.appendChild(e);b.appendChild(s)});
 if(Z.length>3){t=document.createElement('span');t.className='more';t.textContent='+'+(Z.length-3);b.appendChild(t)}g.appendChild(b)}}
-function mv(n){var d=new Date(+M.slice(0,4),M.slice(5)-1+n,1);M=iso(d).slice(0,7);sel=null;draw()}
-$('prev').onclick=function(){mv(-1)};$('next').onclick=function(){mv(1)};$('vm').onclick=function(){view='m';draw()};$('vl').onclick=function(){view='l';draw()};
+$('tabs').onclick=function(v){var b=v.target.closest('button');if(!b)return;M=b.dataset.m;sel=null;draw();show()};
+function show(){var w=$('tabs'),b=w.querySelector('[data-m="'+M+'"]');if(b)w.scrollLeft=b.offsetLeft-w.offsetLeft-(w.clientWidth-b.offsetWidth)/2}
+$('vm').onclick=function(){view='m';draw()};$('vl').onclick=function(){view='l';draw()};
 $('chips').onclick=function(v){var b=v.target.closest('button');if(!b)return;var g=b.dataset.g,p;if(g=='ten'){p=ten=!ten}else{if(on[g])delete on[g];else on[g]=1;p=!!on[g]}b.setAttribute('aria-pressed',p);draw()};
 $('grid').onclick=function(v){var b=v.target.closest('[data-d]');if(!b)return;var k=b.dataset.d;sel=sel==k?null:k;draw();$('grid').querySelector('[data-d="'+k+'"]').focus()};
-function hash(){var h=location.hash.slice(1);if(/^\d{4}-\d\d$/.test(h)&&h>=lo&&h<=hi){M=h;sel=null;view='m'}else if(h=='tenders'){ten=true;view='l';$('chips').querySelector('[data-g=ten]').setAttribute('aria-pressed',true)}else return;draw();R.scrollIntoView()}
+function hash(){var h=location.hash.slice(1);if(/^\d{4}-\d\d$/.test(h)&&h>=lo&&h<=hi){M=h;sel=null;view='m'}else if(h=='tenders'){ten=true;view='l';$('chips').querySelector('[data-g=ten]').setAttribute('aria-pressed',true)}else return;draw();show();R.scrollIntoView()}
 window.addEventListener('hashchange',hash);$('q').oninput=$('topic').onchange=draw;draw();hash();
 })()</script>"""
 
@@ -149,7 +152,7 @@ def body(items, checked, lang, months, nice, url_of, cta):
             f'<div class="actions"><a class="btn" href="{"/es" if es else ""}/agenda.ics">{t("Download calendar file", "Descargar el archivo de calendario")}</a><a class="btn ghost" href="/calendar.ics">{t("Only the events we feature", "Solo los eventos destacados")}</a></div></div></section>')
     tools = (f'<div id="ag-tools" hidden><div class="ag-bar"><input id="ag-q" type="search" placeholder="{t("Search event, programme or rule", "Buscar evento, programa o norma")}" aria-label="{t("Search", "Buscar")}">'
              f'<select id="ag-topic" aria-label="{t("Topic", "Tema")}"><option value="">{t("All topics", "Todos los temas")}</option>{"".join(f"<option>{E(o)}</option>" for o in topics)}</select></div><div class="ag-chips" id="ag-chips">{chips}</div>'
-             f'<div class="ag-nav"><h2 id="ag-title" aria-live="polite"></h2><button type="button" id="ag-prev" aria-label="{t("Previous month", "Mes anterior")}">{t("Previous", "Anterior")}</button><button type="button" id="ag-next" aria-label="{t("Next month", "Mes siguiente")}">{t("Next", "Siguiente")}</button>'
+             f'<div class="ag-tabs" id="ag-tabs" role="group" aria-label="{t("Choose a month", "Elige el mes")}"></div><div class="ag-nav"><h2 id="ag-title" aria-live="polite"></h2>'
              f'<button type="button" id="ag-vm" aria-pressed="true">{t("Month", "Mes")}</button><button type="button" id="ag-vl" aria-pressed="false">{t("List", "Lista")}</button></div><div class="ag-grid" id="ag-grid"></div><h3 id="ag-sub" style="margin:22px 0 8px;font-size:18px;color:var(--navy)"></h3></div>')
     note = t(f"Dates read from the linked sources on {nice(checked)}. They can change: always confirm on the linked page.", f"Fechas leídas en las fuentes enlazadas el {nice(checked)}. Pueden cambiar: confirma siempre en la página enlazada.")
     return (f'{CSS}{head}<div class="wrap ag" id="ag">{tools}<p class="ag-none" id="ag-none" hidden>{t("No dates match these filters.", "No hay citas con estos filtros.")}</p>{"".join(out)}<p class="ag-note">{note}</p>{cta}</div>'
