@@ -82,6 +82,27 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## CDTI resolves NEOTEC 2026: €20m goes to dual-use start-up projects
+URL: https://news.ullswaterinvestments.com/2026/12/cdti-neotec-2026-final-resolution-dual-use-women-led/
+Date: 2026-12-23 · Category: Spain · Source: CDTI Innovación – NEOTEC 2026 final resolution (https://www.cdti.es/sites/default/files/2026-12/neotec_2026_resolucion_definitiva_firmado.pdf)
+
+CDTI's final NEOTEC 2026 resolution funds 66 dual-use, 59 general and 17 women-led projects from new technology companies within a €43.38 million call.
+
+- Programme: NEOTEC 2026, CDTI grants for new business projects of innovative companies
+- Call budget: Up to €43,383,300, of which €20 million for dual-use technology areas
+- Dual-use (defence) strand: 66 applications funded, €20,000,000 in grants
+- General strand: 59 applications funded, €17,936,296.85 in grants
+- Women-led reserve: 17 applications funded, €5,038,981.40 in grants (reserve of €5 million)
+
+CDTI Innovación has published the final resolution of its NEOTEC 2026 call, signed on 23 December 2026. The call, approved by a CDTI presidency resolution of 6 April 2026 under the Innovation Programme of Spain's State Plan for Scientific, Technical and Innovation Research 2024-2027, funds new business projects of innovative companies, with call extracts published in the Official State Gazette on 8 April, 12 September and 27 October 2026.
+The maximum budget of the call is €43,383,300. Of this, €20 million is earmarked for dual-use technology areas, and a reserve of €5 million out of the remaining €23,383,300 is set aside for companies led by women, under the terms of Annex IV of the call.
+The resolution grants aid to the applications listed as approved in three blocks. In the defence-funded block, 66 applications receive €20,000,000, against total project budgets of €26,325,595. In the general block, 59 applications receive €17,936,296.85 for budgets of €23,200,383, and in the women-led reserve, 17 applications receive €5,038,981.40 for budgets of €6,270,328. Separate training aid of €199,800 and €183,200 is awarded in the defence and general blocks respectively.
+The resolution also rejects or records as withdrawn the applications listed in its annexes. Beneficiaries must use the grant only for the funded activity, and eligible spending on the training aid starts on 1 December 2026.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the dual-use strand used its full allocation, which confirms that defence and security have become a central pillar of Spain's start-up funding rather than a niche. Young technology companies with technologies that can serve both civil and defence markets should take note for the next NEOTEC round and for related European instruments. The dedicated reserve for women-led companies also remains a real route in, and founders who qualify should plan their application around it. Companies that were not funded this year can use the evaluation feedback to strengthen a new proposal.
+
+---
+
 ## CDTI pilots simplified R&D funding route for first-time SMEs
 URL: https://news.ullswaterinvestments.com/2026/12/cdti-mi-primer-proyecto-pilot-first-time-sme-rd-funding/
 Date: 2026-12-23 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/mi-primer-proyecto-cdti-financiacion-pymes-convocatoria)
@@ -1003,25 +1024,5 @@ Spain's Ministry of Science, Innovation and Universities and the European Invest
 Deep Start invests as a limited partner in venture capital funds that back spin-offs from Spanish research at pre-seed, seed and start-up stage. Eligible funds must focus on technology transfer and deep tech, invest in intellectual property of Spanish origin and secure at least 15% private commitments. Priority areas include artificial intelligence, aerospace, life sciences and health, robotics, the blue economy and agri-food. The increase is part of Spain's Deep Tech Strategy, which aims to mobilise more than €8 billion by 2030.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Deep Start does not fund companies directly, but it increases the capital available to the funds that do. University and research-centre spin-offs, and fund managers raising deep-tech vehicles, should track which funds join the programme, because they will be among the most active seed investors in Spain over the next few years.
-
----
-
-## Spain's data-centre decree: 80% hourly-matched renewables and digital sovereignty rules
-URL: https://news.ullswaterinvestments.com/2026/12/spain-data-centres-royal-decree-80-percent-hourly-renewables/
-Date: 2026-12-02 · Category: Digital & AI · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-el-real-decreto-para-la-sostenibilidad-energ.html)
-
-Centres above 10 MW must prove hourly renewable supply to obtain grid access, and high-security systems must keep sensitive data in the EEA.
-
-- Approved: Council of Ministers, 20 November 2026 (implements Royal Decree-law 7/2026)
-- Scope: Grid access requirements for data centres above 10 MW
-- Renewables: 80% of consumption matched hourly with renewables added within 36 months
-- Digital sovereignty: For systems rated HIGH under the National Security Framework: sensitive data in the EEA, EU/EEA staff and control of third-country access
-- Efficiency: Transitional limits WUE ≤ 0.1 and PUE ≤ 1.25
-- Reporting: Centres above 500 kW report energy data to MITECO annually
-
-Spain's Council of Ministers has approved a royal decree on the energy sustainability of data centres. To obtain grid access and connection rights, centres above 10 MW must show that 80% of their consumption is matched hour by hour with renewable generation added to the grid no more than 36 months before they start operating, until renewables exceed 90% of the national mix. For five years, centres that accept priority disconnection can follow an alternative route based on peak-hour renewable shares.
-Digital sovereignty requirements apply regardless of size to systems rated HIGH under Spain's National Security Framework: the most sensitive data must stay in the European Economic Area, staff and resources must be in the EU or EEA, and access from third countries must be effectively controlled. The decree sets transitional water and energy efficiency limits (WUE of 0.1 or lower and PUE of 1.25 or lower), requires centres above 500 kW to report energy data each year, and gives projects already in process six months to comply.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the rules turn hourly renewable matching and EU data residency into conditions for building large data centres in Spain. This creates demand for local renewable power purchase agreements, storage and sovereign cloud services, areas where EU funding for clean energy and data infrastructure can help.
 
 ---
