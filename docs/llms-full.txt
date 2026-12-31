@@ -1,5 +1,66 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## CDTI closes NEOTEC, Cervera and Misiones 2026 with €259m in grants
+URL: https://news.ullswaterinvestments.com/2026/12/cdti-2026-neotec-cervera-misiones-259-million-dual-use/
+Date: 2026-12-30 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/cdti-innovacion-convocatorias-2026-neotec-cervera-misiones-ciencia-innovacion-259-millones-euros)
+
+CDTI's final resolutions fund 191 R&D projects across three instruments, with 57% of the grants going to dual-use and security and defence projects.
+
+- Total grants: €259 million for 191 projects (total budget €346.1 million)
+- Misiones Ciencia e Innovación: €148 million for 35 consortium projects
+- Cervera technology centres: €67.6 million for 14 projects
+- NEOTEC: €43.4 million for 142 technology-based start-ups
+- Dual-use and defence: 93 projects, 57% of the grants
+
+Spain's innovation agency CDTI announced on 30 December 2026 the final resolutions of its 2026 calls for three instruments: NEOTEC, the Cervera grants for technology centres and Misiones Ciencia e Innovación. Together they award €259 million in competitive grants to 191 projects with a combined budget of €346.1 million, involving 288 companies and 43 technology centres. Credit increases approved in September and October raised the joint allocation from an initial €100.4 million to €262.9 million.
+Misiones is the largest line, with €148 million for 35 business-led consortium projects worth €222.7 million in total. Consortia have between 3 and 6 companies including at least one SME, projects start in 2027, last 3 or 4 years and must subcontract at least 15% of their budget to research organisations. The strategic autonomy in security and defence mission receives €80 million for 17 projects, followed by aeronautics with €26 million and the energy system with €23.7 million.
+Cervera grants €67.6 million to 14 cooperative projects run by networks of 4 to 7 technology centres, funded at 100% of the budget; 10 projects worth €48.1 million focus on security and defence technologies such as digital twins, quantum sensors and hypersonic flight. NEOTEC awards €43.4 million to 142 technology-based companies no more than 3 years old, with grants of up to 70% of the project budget and €250,000, rising to 85% and €325,000 when the company hires a PhD.
+Across the three instruments, 93 dual-use and security and defence projects receive 57% of the grants. Projects are spread over 15 regions, led by Madrid (23%), Catalonia (18%) and the Basque Country (15%).
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the weight of dual-use and defence topics across all three instruments confirms that Spanish R&D funding is now firmly tied to the security and defence industrial plan, so companies with technologies that have both civil and defence uses should frame their proposals accordingly. The large credit increases during the year also show that demand matters: well-prepared consortia that apply even when the initial budget looks small can benefit when funding is topped up. Unsuccessful applicants should use the feedback to prepare for the 2027 editions.
+
+---
+
+## Basque Hazitek 2027 opens €137m for industrial R&D from 4 January
+URL: https://news.ullswaterinvestments.com/2026/12/basque-hazitek-2027-137-million-industrial-rd/
+Date: 2026-12-30 · Category: Spain · Source: SPRI (Basque Government) (https://www.spri.eus/es/blog/tecnologia-comunicacion/137-me-en-ayudas-a-la-investigacion-industrial-para-las-empresas-vascas)
+
+SPRI's Hazitek 2027 offers Basque SMEs, large firms and business associations €137m in grants of up to 50%, with applications from 4 January to 25 February 2027.
+
+- Programme: Hazitek 2027 (SPRI, Basque Government)
+- Budget: €137 million in grants, €18 million more than the previous call
+- Aid intensity: Up to 50% of eligible costs
+- Project types: Competitive (min. €100,000 a year), strategic (min. €4 million), transformative (min. €20 million)
+- Deadline: 4 January to 25 February 2027
+
+The Basque business development agency SPRI announced on 30 December 2026 the Hazitek 2027 programme, which makes €137 million in non-repayable grants available for industrial research and experimental development by Basque SMEs, large companies and business associations. The budget is €18 million higher than in the previous call, and grants cover up to 50% of eligible costs depending on the type of project and activity.
+Hazitek has three lines. Competitive projects, individual or in cooperation, develop new or significantly improved products, processes or services, with a minimum budget of €100,000 a year. Strategic projects are cooperative research and development initiatives meant to pull the Basque economy forward, involve SMEs and ease access to Horizon Europe, with a minimum budget of €4 million. Transformative projects are large industrial leadership initiatives that also contribute to European strategic autonomy, with a minimum budget of €20 million, and may include test and experimentation infrastructure such as test benches, pilot lines or demonstrators.
+Eligible costs include research, technical and support staff, equipment, materials, specialised consulting and engineering services and industrial property rights. In 2026 the programme supported 654 competitive, 38 strategic and 5 transformative projects. Applications are open from 4 January to 25 February 2027.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: with the window opening on 4 January and closing in late February, Basque companies have only a few weeks to prepare, so project scope, partners and budgets should be settled now. The strategic line is explicitly framed as a route towards Horizon Europe, which makes it a useful way to mature a consortium and a technology before a European proposal.
+
+---
+
+## Ports 4.0 opens €11.25m call for pre-commercial port innovation
+URL: https://news.ullswaterinvestments.com/2026/12/ports-4-0-2026-pre-commercial-call-11-25-million/
+Date: 2026-12-29 · Category: Spain · Source: Puertos del Estado (https://www.puertos.es/comunicacion/puertos-del-estado-lanza-una-nueva-convocatoria-de-ayudas-de-ports-40-para-proyectos-pre-comerciales-por-1125-millones-de-euros)
+
+Puertos del Estado's new Ports 4.0 call funds up to 60% of innovation costs, capped at €1m per project, for TRL 3–6 port and logistics solutions until 29 March 2027.
+
+- Programme: Ports 4.0, pre-commercial projects (Puertos del Estado)
+- Budget: €11.25 million
+- Funding: Up to 60% of eligible innovation costs, max. €1 million per project
+- Maturity: TRL 3, 4, 5 or 6, aiming at TRL 7 or higher
+- Deadline: 29 March 2027
+
+Spain's state ports agency Puertos del Estado and the port authorities opened a new Ports 4.0 call for pre-commercial projects, published in the Official State Gazette (BOE) on 29 December 2026, with a budget of €11.25 million. The call supports the development and validation of innovative technology solutions for the logistics and port sector, whether new products, services and processes or existing technologies improved with innovative components.
+Pre-commercial projects must have passed the proof-of-concept stage and sit at technology readiness level 3, 4, 5 or 6. The funding is meant to take them through technology development, pilots and validation in port and logistics environments so they can demonstrate technical, economic and operational viability and reach TRL 7 or higher. Topics include logistics efficiency and port operations, environmental and energy sustainability, digitalisation and automation, smart platforms and security, including cybersecurity, as well as solutions for nautical and fishing ports.
+Grants cover up to 60% of the eligible costs of the innovation component, with a maximum of €1 million per project. The innovation component must be clearly identified and represent at least 50% of the total project budget. Applications can be submitted for three months, until 29 March 2027.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Ports 4.0 is one of the few Spanish schemes aimed specifically at the port and logistics sector, and its pre-commercial line suits technology companies that already have a working prototype and need a real port environment to validate it. Because funding applies only to the innovation component, applicants should separate clearly what is new from what is standard equipment or integration work. A validated port pilot can later strengthen applications to larger EU calls on transport, digitalisation or maritime security.
+
+---
+
 ## Galicia opens €5m Igape aid for AI-based industrial innovation
 URL: https://news.ullswaterinvestments.com/2026/12/galicia-igape-5-million-ai-industrial-innovation-2027-2028/
 Date: 2026-12-29 · Category: Spain · Source: Diario Oficial de Galicia (Igape) (https://xunta.gal/dog/Publicados/2026/20261229/AnuncioO92-161226-0006_es.pdf)
@@ -964,65 +1025,5 @@ Spain's Council of Ministers has approved a royal decree-law that completes the 
 The transposition is a condition for Spain to access the EU Social Climate Fund, from which it could receive more than €6.8 billion between 2026 and 2032. With 25% national co-financing, the government expects to mobilise about €9 billion for the measures in its Social Climate Plan, which support decarbonisation and vulnerable households and groups. Future ETS2 auction revenue could also fund energy and climate transition actions.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the Social Climate Fund will become one of the largest new sources of EU money for building renovation, clean transport and support for vulnerable groups from 2026. Municipalities, social organisations and companies in these markets should follow the Social Climate Plan closely, because it will define the calls.
-
----
-
-## Spain drafts aid covering up to 100% of energy upgrades in vulnerable households
-URL: https://news.ullswaterinvestments.com/2026/12/spain-energy-efficiency-aid-vulnerable-households-consultation/
-Date: 2026-12-02 · Category: Climate & Energy · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-impulsa-un-nuevo-programa-de-ayudas-para-mejorar-la-ef.html)
-
-A new IDAE programme under the 2026–2030 energy poverty strategy, possibly backed by the Social Climate Fund, is open for consultation until 14 January 2027.
-
-- Programme: Energy-efficiency aid for homes of vulnerable consumers
-- Framework: National Strategy against Energy Poverty 2026–2030
-- Funding: State budget, possibly with Social Climate Fund resources
-- Aid: Up to 100% of eligible costs, with caps per home set in each call
-- Delivery: Third-sector non-profits and local public entities identify households and carry out the works
-- Consultation: Until 14 January 2027
-
-Spain's Ministry for the Ecological Transition has opened a consultation on a draft order for a new IDAE programme to improve the energy efficiency of homes occupied by vulnerable consumers, whether owners or tenants. It falls under the National Strategy against Energy Poverty 2026–2030 and will be funded from the state budget, possibly with resources from the EU Social Climate Fund. The consultation is open until 14 January 2027.
-The aid can cover up to 100% of eligible costs, with maximum amounts per home set in each call. It funds insulation of facades, roofs and floors, new windows, solar shading, upgrades to heating, lighting and equipment, self-consumption solar PV, solar thermal, heat pumps and efficient appliances, as well as training for the professionals involved. Non-profit social organisations and local public entities will identify the households and carry out the works, and grants will be awarded competitively.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: this is one of the first Spanish schemes that could channel Social Climate Fund money, which starts flowing as ETS2 approaches. Social organisations, municipal housing companies and installers should prepare delivery partnerships now.
-
----
-
-## Spain approves its 2030 electricity grid plan: €17.1bn and 47 GW of new demand
-URL: https://news.ullswaterinvestments.com/2026/12/spain-electricity-grid-plan-2030-17-billion/
-Date: 2026-12-02 · Category: Climate & Energy · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-la-planificacion-electrica-en-el-horizonte-2.html)
-
-The binding transmission plan adds about 15,000 km of new or upgraded lines and 193 substations to connect industry, hydrogen, transport and 154 GW of renewables.
-
-- Approved: Council of Ministers, 20 November 2026
-- Investment: €17,142 million: €15,133m national grid and €2,010m interconnections
-- Infrastructure: 193 new substations, 6,707 km of new lines and upgrades on 8,164 existing lines
-- New demand: 47 GW for industry, hydrogen, transport, ports and electrified homes
-- Renewables: Supports 154 GW planned for 2030
-- Savings: More than €3.5 billion a year, according to Red Eléctrica
-
-Spain's Council of Ministers has approved the electricity transmission plan to 2030, a binding plan derived from the National Energy and Climate Plan 2023–2030. It foresees €17,142 million of investment: €15,133 million to reinforce the national transmission grid and €2,010 million for international interconnections. It includes 193 new substations, 6,707 km of new lines and capacity increases on 8,164 existing lines, close to 15,000 km in total.
-The plan enables 47 GW of new electricity demand, linked to industry, hydrogen, transport, port electrification and about three million highly electrified homes, and is designed for demand growth of 50% compared with 2025. It supports 154 GW of renewable generation planned for 2030 and aims to cut curtailment. According to Red Eléctrica, it will save more than €3.5 billion a year. The final plan followed 2,566 public submissions and two rounds of consultation with the regions.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: grid access is now the main bottleneck for new industrial and hydrogen projects in Spain. Companies planning electro-intensive investments should check where new capacity will appear in the plan before choosing sites, and align any EU or national funding application with those connection dates.
-
----
-
-## Spain and the EIF expand Deep Start to €470.7m for deep-tech VC funds
-URL: https://news.ullswaterinvestments.com/2026/12/spain-eif-deep-start-470-million-deep-tech-funds/
-Date: 2026-12-02 · Category: Spain · Source: Ministry of Science, Innovation and Universities (https://www.ciencia.gob.es/Noticias/2026/noviembre/dotacion-programa-Deep-Start-Innvierte.html)
-
-CDTI's Innvierte and the European Investment Fund raise the Deep Start fund-of-funds programme by a third, to €470.7 million, to back spin-offs from Spanish research.
-
-- Programme: Innvierte Deep Start (CDTI Innovación – Innvierte, with the EIF)
-- New size: €470.7 million (previously €353 million, +33%)
-- Contributions: MICIU via CDTI: €400m (+€100m); EIF: €70.7m (+€17.7m)
-- Invests in: Venture capital funds backing pre-seed, seed and start-up spin-offs
-- Fund criteria: Tech transfer and deep tech, Spanish-origin IP, at least 15% private commitment
-- Announced: 27 November 2026
-
-Spain's Ministry of Science, Innovation and Universities and the European Investment Fund (EIF) have increased the Innvierte Deep Start programme from €353 million to €470.7 million. The ministry, through CDTI's investment company Innvierte, raises its share from €300 million to €400 million, and the EIF adds €17.7 million to reach €70.7 million, keeping the original split of about 85% public Spanish money and 15% EIF.
-Deep Start invests as a limited partner in venture capital funds that back spin-offs from Spanish research at pre-seed, seed and start-up stage. Eligible funds must focus on technology transfer and deep tech, invest in intellectual property of Spanish origin and secure at least 15% private commitments. Priority areas include artificial intelligence, aerospace, life sciences and health, robotics, the blue economy and agri-food. The increase is part of Spain's Deep Tech Strategy, which aims to mobilise more than €8 billion by 2030.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Deep Start does not fund companies directly, but it increases the capital available to the funds that do. University and research-centre spin-offs, and fund managers raising deep-tech vehicles, should track which funds join the programme, because they will be among the most active seed investors in Spain over the next few years.
 
 ---
