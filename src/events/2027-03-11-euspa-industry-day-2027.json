@@ -1,0 +1,44 @@
+{
+  "slug": "euspa-industry-day-2027",
+  "title": "EUSPA Industry Day 2027",
+  "start": "2027-03-11",
+  "end": "2027-03-11",
+  "type": "conference",
+  "programme": "other",
+  "mode": "onsite",
+  "city": "Prague",
+  "location": "Prague",
+  "organiser": "EU Agency for the Space Programme (EUSPA)",
+  "status": "scheduled",
+  "summary": "EUSPA's day for industry, in Prague, on the agency's objectives, upcoming developments and latest calls for tenders.",
+  "details": [
+    "Industry Day 2027 gives participants an overview of the objectives and future developments of EUSPA and the components of the EU Space Programme, together with the agency's latest calls for tenders.",
+    "The day includes networking with industry leaders and a question-and-answer session with experts from EUSPA's legal and procurement department. Registration will open soon."
+  ],
+  "why": "Hearing directly what the agency plans to procure, and asking its procurement team how bids are assessed, is a clear advantage before preparing an offer. Companies in satellite navigation, Earth observation services or secure communications should attend before the next tenders are published.",
+  "tags": [
+    "EUSPA",
+    "Space",
+    "Tenders",
+    "Supplier day"
+  ],
+  "registration_url": "https://euspa-idays.eu/",
+  "source_name": "EU Agency for the Space Programme (EUSPA)",
+  "source_url": "https://www.euspa.europa.eu/newsroom-events/events",
+  "es": {
+    "title": "EUSPA Industry Day 2027",
+    "summary": "La jornada de EUSPA para la industria, en Praga, sobre los objetivos de la agencia, sus próximos desarrollos y sus últimas licitaciones.",
+    "details": [
+      "El Industry Day 2027 ofrece a los participantes una visión de los objetivos y la evolución futura de EUSPA y de los componentes del Programa Espacial de la UE, junto con las últimas licitaciones de la agencia.",
+      "La jornada incluye networking con líderes del sector y una sesión de preguntas y respuestas con expertos del departamento jurídico y de contratación de EUSPA. La inscripción se abrirá en breve."
+    ],
+    "why": "Saber de primera mano qué piensa contratar la agencia y preguntar a su equipo de contratación cómo evalúa las ofertas es una ventaja clara antes de preparar una oferta. Las empresas de navegación por satélite, servicios de observación de la Tierra o comunicaciones seguras deberían asistir antes de que se publiquen las próximas licitaciones.",
+    "tags": [
+      "EUSPA",
+      "Espacio",
+      "Licitaciones",
+      "Jornada de proveedores"
+    ],
+    "location": "Praga"
+  }
+}

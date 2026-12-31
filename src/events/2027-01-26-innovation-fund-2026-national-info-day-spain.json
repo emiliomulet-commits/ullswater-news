@@ -1,0 +1,47 @@
+{
+  "slug": "innovation-fund-2026-national-info-day-spain",
+  "title": "Innovation Fund 2026 National Info Day for Spain",
+  "start": "2027-01-26",
+  "end": "2027-01-26",
+  "type": "info-day",
+  "programme": "other",
+  "mode": "online",
+  "city": "",
+  "location": "Online",
+  "organiser": "Spanish Climate Change Office (MITECO), with DG CLIMA, CINEA and the European Investment Bank",
+  "summary": "An online national info day run by Spain's Climate Change Office on the five Innovation Fund calls that opened in December 2026, with the option of bilateral meetings for a limited number of projects.",
+  "details": [
+    "The session covers all five open calls: Net-Zero Technologies, the SME call, the Maritime call, the Heat Auction and the Hydrogen Auction. Representatives of the Commission's DG CLIMA, CINEA and the European Investment Bank take part, and the Commission's event page gives the time as 10:00 to 13:15 CET.",
+    "Besides the general presentation, a limited group of projects can hold bilateral meetings. Registration is needed: until 12 January 2027 to request a bilateral meeting and until 21 January 2027 to attend the day."
+  ],
+  "why": "A bilateral slot is a rare chance to test a project against the Commission's reading of the rules before the deadline. Spanish promoters of decarbonisation projects should decide early whether to ask for one, because the request closes two weeks before the session.",
+  "tags": [
+    "Innovation Fund",
+    "Net zero",
+    "Spain",
+    "Decarbonisation"
+  ],
+  "registration_url": "https://forma.administracionelectronica.gob.es/form/open/corp/b65d4f47-c119-4138-b97d-9a9f673179da/UiMz",
+  "source_name": "MITECO (Spanish Ministry for the Ecological Transition)",
+  "source_url": "https://www.miteco.gob.es/es/cambio-climatico/temas/comercio-de-derechos-de-emision/fondo-innovacion.html",
+  "status": "scheduled",
+  "series": "innovation-fund-2026-info-days",
+  "series_title": "Innovation Fund 2026 info days",
+  "es": {
+    "title": "Jornada informativa nacional del Fondo de Innovación 2026 para España",
+    "summary": "Jornada informativa nacional en línea organizada por la Oficina Española de Cambio Climático sobre las cinco convocatorias del Fondo de Innovación abiertas en diciembre de 2026, con posibilidad de reuniones bilaterales para un número limitado de proyectos.",
+    "details": [
+      "La sesión abarca las cinco convocatorias abiertas: Net-Zero Technologies, la convocatoria para pymes, la convocatoria Maritime, la Heat Auction y la Hydrogen Auction. Participan representantes de la DG CLIMA de la Comisión, de CINEA y del Banco Europeo de Inversiones, y la página del evento de la Comisión indica un horario de 10:00 a 13:15 CET.",
+      "Además de la presentación general, un grupo limitado de proyectos puede celebrar reuniones bilaterales. Es necesario inscribirse: hasta el 12 de enero de 2027 para solicitar una reunión bilateral y hasta el 21 de enero de 2027 para asistir a la jornada."
+    ],
+    "why": "Una reunión bilateral es una ocasión poco frecuente de contrastar un proyecto con la lectura que hace la Comisión de las reglas antes del plazo. Los promotores españoles de proyectos de descarbonización deberían decidir pronto si la solicitan, porque la petición se cierra dos semanas antes de la sesión.",
+    "tags": [
+      "Fondo de Innovación",
+      "Cero emisiones netas",
+      "España",
+      "Descarbonización"
+    ],
+    "location": "En línea",
+    "series_title": "Jornadas informativas del Fondo de Innovación 2026"
+  }
+}

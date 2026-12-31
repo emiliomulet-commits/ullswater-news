@@ -1,0 +1,44 @@
+{
+  "slug": "clean-hydrogen-partnership-info-day-2027",
+  "title": "Clean Hydrogen Partnership Info Day 2027",
+  "start": "2027-01-29",
+  "end": "2027-01-29",
+  "type": "info-day",
+  "programme": "cluster-5",
+  "mode": "onsite",
+  "city": "Brussels",
+  "location": "Centre de Conférences Albert Borschette, Brussels",
+  "organiser": "Clean Hydrogen Partnership",
+  "status": "scheduled",
+  "summary": "The Clean Hydrogen Partnership presents its Work Programme 2027 and the topics of its 2027 call at an info day in Brussels.",
+  "details": [
+    "The programme runs from 08:30 to 14:30 and walks through the 2027 call content by area: renewable hydrogen production, storage and distribution, end uses, cross-cutting activities and hydrogen valleys. Hydrogen Europe and Hydrogen Europe Research, the partnership's private members, explain their role and how they work.",
+    "A session on preparing a proposal for the joint undertaking covers Horizon Europe requirements, the legal framework and the lump-sum model, and communication, dissemination and exploitation. A networking lunch closes the day, and participation requires registration."
+  ],
+  "why": "Partnership calls reward proposals that match the programme's priorities closely, and the private members shape those priorities. Attending in person gives applicants the chance to test project ideas with the hydrogen community and to understand the lump-sum rules before drafting.",
+  "tags": [
+    "Clean Hydrogen Partnership",
+    "Hydrogen",
+    "Horizon Europe",
+    "Lump sum"
+  ],
+  "registration_url": "https://www.clean-hydrogen.europa.eu/media/events/info-day-2027-2027-01-29_en",
+  "source_name": "Clean Hydrogen Partnership",
+  "source_url": "https://www.clean-hydrogen.europa.eu/media/events/info-day-2027-2027-01-29_en",
+  "es": {
+    "title": "Jornada informativa 2027 de la Clean Hydrogen Partnership",
+    "summary": "La Clean Hydrogen Partnership presenta su programa de trabajo 2027 y los temas de su convocatoria 2027 en una jornada informativa en Bruselas.",
+    "details": [
+      "El programa va de 08:30 a 14:30 y recorre el contenido de la convocatoria 2027 por áreas: producción de hidrógeno renovable, almacenamiento y distribución, usos finales, actividades transversales y valles del hidrógeno. Hydrogen Europe y Hydrogen Europe Research, los miembros privados del partenariado, explican su papel y su forma de trabajar.",
+      "Una sesión sobre cómo preparar una propuesta para la empresa común trata los requisitos de Horizonte Europa, el marco jurídico y el modelo de tanto alzado (lump sum), y la comunicación, difusión y explotación. Un almuerzo de networking cierra la jornada, y para participar hay que inscribirse."
+    ],
+    "why": "Las convocatorias del partenariado premian las propuestas que se ajustan bien a sus prioridades, y los miembros privados influyen en esas prioridades. Asistir en persona permite contrastar ideas de proyecto con la comunidad del hidrógeno y entender las reglas del tanto alzado antes de redactar.",
+    "tags": [
+      "Clean Hydrogen Partnership",
+      "Hidrógeno",
+      "Horizonte Europa",
+      "Tanto alzado"
+    ],
+    "location": "Centre de Conférences Albert Borschette, Bruselas"
+  }
+}

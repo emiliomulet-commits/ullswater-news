@@ -1,0 +1,44 @@
+{
+  "slug": "ihi-call-days-calls-14-15-2027",
+  "title": "IHI Call Days: calls 14 and 15",
+  "start": "2027-01-18",
+  "end": "2027-01-26",
+  "type": "info-day",
+  "programme": "cluster-1",
+  "mode": "online",
+  "city": "",
+  "location": "Online",
+  "organiser": "Innovative Health Initiative (IHI)",
+  "status": "scheduled",
+  "summary": "A series of online sessions from 18 to 26 January in which IHI explains its calls 14 and 15 to potential applicants, topic by topic.",
+  "details": [
+    "Call 14 is a single-stage call and call 15 a two-stage call, and each opens with a session on its own rules and procedures. Topic sessions follow, among them new non-animal approaches for drug discovery and development, predictive approaches for personalised healthtech, integrated and scalable patient care, manufacturing and clinical centre readiness for ATMPs, equitable patient access to compassionate use, and surrogate endpoint evidence.",
+    "Further sessions cover the financial side of a proposal and the role of IHI contributing partners. Registration is free but required, and IHI points applicants to a brokerage platform for call 14 to find partners and build consortia."
+  ],
+  "why": "IHI topics are written jointly with industry, so hearing the topic owners explain their expectations is the quickest way to judge fit before committing to a consortium. Companies weighing a two-stage call 15 proposal should use the sessions to plan the short first-stage submission.",
+  "tags": [
+    "IHI",
+    "Health",
+    "Horizon Europe",
+    "Public-private partnership"
+  ],
+  "registration_url": "https://www.ihi.europa.eu/news-events/events/ihi-call-days-calls-14-15",
+  "source_name": "Innovative Health Initiative (IHI)",
+  "source_url": "https://www.ihi.europa.eu/news-events/events/ihi-call-days-calls-14-15",
+  "es": {
+    "title": "IHI Call Days: convocatorias 14 y 15",
+    "summary": "Una serie de sesiones en línea del 18 al 26 de enero en las que la IHI explica sus convocatorias 14 y 15 a los posibles solicitantes, tema por tema.",
+    "details": [
+      "La convocatoria 14 es de una sola fase y la 15 de dos fases, y cada una se abre con una sesión sobre sus normas y procedimientos. Después llegan las sesiones por tema, entre ellas nuevos enfoques sin animales para el descubrimiento y desarrollo de fármacos, enfoques predictivos para la tecnología sanitaria personalizada, una atención al paciente integrada y escalable, la preparación de la fabricación y de los centros clínicos para los ATMP, el acceso equitativo de los pacientes al uso compasivo y la evidencia sobre variables subrogadas.",
+      "Otras sesiones tratan la parte financiera de la propuesta y el papel de los socios contribuyentes de la IHI. La inscripción es gratuita pero obligatoria, y la IHI remite a los solicitantes a una plataforma de brokerage para la convocatoria 14 donde buscar socios y formar consorcios."
+    ],
+    "why": "Los temas de la IHI se redactan junto con la industria, así que escuchar a sus responsables explicar lo que esperan es la forma más rápida de valorar el encaje antes de comprometerse con un consorcio. Las empresas que estudien una propuesta a la convocatoria 15, de dos fases, deberían aprovechar las sesiones para preparar la breve propuesta de la primera fase.",
+    "tags": [
+      "IHI",
+      "Salud",
+      "Horizonte Europa",
+      "Partenariado público-privado"
+    ],
+    "location": "En línea"
+  }
+}

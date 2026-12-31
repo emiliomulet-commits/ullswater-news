@@ -1,0 +1,44 @@
+{
+  "slug": "promotion-agricultural-products-info-days-2027",
+  "title": "Promotion of Agricultural Products: Info Days 2027",
+  "start": "2027-01-28",
+  "end": "2027-01-29",
+  "type": "info-day",
+  "programme": "other",
+  "mode": "hybrid",
+  "city": "Brussels",
+  "location": "Albert Borschette Congress Center, Brussels, and online",
+  "organiser": "European Research Executive Agency (REA)",
+  "status": "scheduled",
+  "summary": "Two half-days in Brussels and online on the EU policy for the promotion of agricultural products and the calls for proposals to be launched in 2027.",
+  "details": [
+    "The info days run from 13:30 on 28 January to 13:00 on 29 January and are aimed at agri-food sector representatives. The European Commission explains the promotion policy and the new calls, with sessions available in English, French, German, Spanish, Italian and Polish.",
+    "The policy co-funds two kinds of programmes: MULTI programmes, submitted by at least two national organisations from at least two Member States or by one or more European organisations, and SIMPLE programmes, submitted by one or more organisations from the same Member State."
+  ],
+  "why": "Promotion grants suit producer organisations and trade bodies rather than research consortia, and the choice between a SIMPLE and a MULTI programme shapes the whole application. Attending before the 2027 calls open leaves time to line up partners from other Member States if a MULTI programme is the better fit.",
+  "tags": [
+    "Agri-food",
+    "Promotion",
+    "REA",
+    "Info day"
+  ],
+  "registration_url": "https://rea.ec.europa.eu/events/promotion-agricultural-products-info-days-2027-2027-01-28_en",
+  "source_name": "European Research Executive Agency (REA)",
+  "source_url": "https://rea.ec.europa.eu/events/promotion-agricultural-products-info-days-2027-2027-01-28_en",
+  "es": {
+    "title": "Promoción de productos agrícolas: jornadas informativas 2027",
+    "summary": "Dos medias jornadas en Bruselas y en línea sobre la política de la UE de promoción de productos agrícolas y las convocatorias que se abrirán en 2027.",
+    "details": [
+      "Las jornadas van desde las 13:30 del 28 de enero hasta las 13:00 del 29 de enero y se dirigen a representantes del sector agroalimentario. La Comisión Europea explica la política de promoción y las nuevas convocatorias, con sesiones disponibles en inglés, francés, alemán, español, italiano y polaco.",
+      "La política cofinancia dos tipos de programas: los programas MULTI, presentados por al menos dos organizaciones nacionales de al menos dos Estados miembros o por una o varias organizaciones europeas, y los programas SIMPLE, presentados por una o varias organizaciones del mismo Estado miembro."
+    ],
+    "why": "Las ayudas a la promoción encajan mejor con organizaciones de productores e interprofesionales que con consorcios de investigación, y elegir entre un programa SIMPLE y uno MULTI condiciona toda la solicitud. Asistir antes de que se abran las convocatorias 2027 deja tiempo para buscar socios de otros Estados miembros si conviene un programa MULTI.",
+    "tags": [
+      "Agroalimentación",
+      "Promoción",
+      "REA",
+      "Jornada informativa"
+    ],
+    "location": "Albert Borschette Congress Center, Bruselas, y en línea"
+  }
+}

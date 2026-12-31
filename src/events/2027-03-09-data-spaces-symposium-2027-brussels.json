@@ -1,0 +1,44 @@
+{
+  "slug": "data-spaces-symposium-2027-brussels",
+  "title": "Data Spaces Symposium 2027: Value at Scale, Trust by Design",
+  "start": "2027-03-09",
+  "end": "2027-03-10",
+  "type": "conference",
+  "programme": "other",
+  "mode": "onsite",
+  "city": "Brussels",
+  "location": "The EGG, Brussels",
+  "organiser": "Data Spaces Support Centre and partners, including BDVA, Gaia-X and IDSA",
+  "summary": "The fifth edition of the data spaces community's main gathering, two days in Brussels on the business value of data spaces, how they scale and their role as a trusted data layer for industrial AI.",
+  "details": [
+    "Day one presents real cases with their figures and lessons, live demonstrations of the Blueprint and the Toolbox, and closes with data spaces for AI and the European Data Space Awards. Day two looks at what scaling takes: capital, sector orchestration, as-a-service offerings and legal certainty.",
+    "Three tracks run across both days: Impact (business cases and adoption), Build (technical tools and services) and Trust (trustworthy data for AI, legal questions and the economics of trust). The programme ends with a joint roadmap, the Scale Pact 2028, agreed on stage by data spaces, user companies, technology providers, the European Commission and the DSSC."
+  ],
+  "why": "Data spaces appear across Digital Europe and Horizon Europe topics, and evaluators increasingly expect proposals to build on the common Blueprint rather than invent their own architecture. The symposium is a practical place to meet operators and sector orchestrators who could join a consortium.",
+  "tags": [
+    "Data spaces",
+    "Data",
+    "Artificial intelligence",
+    "Digital"
+  ],
+  "registration_url": "https://www.data-spaces-symposium.eu/registration?pp_lang=EN",
+  "source_name": "Data Spaces Symposium 2027 (official website)",
+  "source_url": "https://www.data-spaces-symposium.eu",
+  "status": "scheduled",
+  "es": {
+    "title": "Data Spaces Symposium 2027: Value at Scale, Trust by Design",
+    "summary": "Quinta edición del principal encuentro de la comunidad de espacios de datos: dos días en Bruselas sobre el valor empresarial de los espacios de datos, cómo crecen y su papel como capa de datos de confianza para la IA industrial.",
+    "details": [
+      "El primer día presenta casos reales con sus cifras y lecciones, demostraciones en directo del Blueprint y el Toolbox, y se cierra con los espacios de datos para la IA y los European Data Space Awards. El segundo día trata de lo que exige crecer: capital, orquestación sectorial, ofertas como servicio y seguridad jurídica.",
+      "Tres líneas recorren los dos días: Impact (casos de negocio y adopción), Build (herramientas y servicios técnicos) y Trust (datos fiables para la IA, cuestiones jurídicas y economía de la confianza). El programa termina con una hoja de ruta conjunta, el Scale Pact 2028, que firman en el escenario espacios de datos, empresas usuarias, proveedores de tecnología, la Comisión Europea y el DSSC."
+    ],
+    "why": "Los espacios de datos aparecen en muchos temas de Europa Digital y de Horizonte Europa, y los evaluadores esperan cada vez más que las propuestas se apoyen en el Blueprint común en lugar de inventar su propia arquitectura. El simposio es un lugar práctico para conocer a operadores y orquestadores sectoriales que podrían sumarse a un consorcio.",
+    "tags": [
+      "Espacios de datos",
+      "Datos",
+      "Inteligencia artificial",
+      "Digital"
+    ],
+    "location": "The EGG, Bruselas"
+  }
+}

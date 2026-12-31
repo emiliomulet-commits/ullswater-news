@@ -1,0 +1,46 @@
+{
+  "slug": "koinno-winning-innovative-public-contracts-seminar-2027",
+  "title": "KOINNO online seminar: winning innovative public contracts",
+  "start": "2027-02-22",
+  "end": "2027-03-08",
+  "type": "training",
+  "programme": "other",
+  "mode": "online",
+  "city": "",
+  "location": "Online (in German)",
+  "organiser": "KOINNO, the German Competence Centre for Innovative Procurement",
+  "summary": "A three-part online seminar in German for companies, start-ups and innovative SMEs that want to bid in public tenders, held on three Mondays from 22 February to 8 March 2027.",
+  "details": [
+    "Each module lasts two hours, from 10:00 to 12:00. Module 1 (22 February) introduces public procurement, how it differs from private sales and the main procedures. Module 2 (1 March) deals with working through a tender: analysing the documents, handling them efficiently and safely, and bidder questions and complaints.",
+    "Module 3 (8 March) looks at the particular opportunities and obstacles for start-ups and innovative SMEs, including a short look at the innovation partnership and the dos and don'ts of business development before a tender is published. The speaker is Thomas Ferber, an author and trainer on procurement law. A second run is planned for November 2027."
+  ],
+  "why": "Many innovative SMEs lose public contracts on form rather than substance. Firms planning to bid in Germany, or to pair a grant-funded product with a first public customer, will find the module on tender documents and bidder questions the most directly useful.",
+  "tags": [
+    "Public procurement",
+    "Tenders",
+    "SMEs",
+    "Innovation procurement",
+    "Germany"
+  ],
+  "registration_url": "https://www.koinno.de/veranstaltungen/aktuell/detail/koinno-online-seminar-erfolgreich-innovative-auftraege-gewinnen-4/",
+  "source_name": "KOINNO (Kompetenzzentrum innovative Beschaffung)",
+  "source_url": "https://www.koinno.de/veranstaltungen/aktuell/detail/koinno-online-seminar-erfolgreich-innovative-auftraege-gewinnen-4/",
+  "status": "scheduled",
+  "es": {
+    "title": "Seminario en línea de KOINNO: cómo ganar contratos públicos innovadores",
+    "summary": "Seminario en línea en alemán, en tres partes, para empresas, startups y pymes innovadoras que quieren presentarse a licitaciones públicas, en tres lunes del 22 de febrero al 8 de marzo de 2027.",
+    "details": [
+      "Cada módulo dura dos horas, de 10:00 a 12:00. El módulo 1 (22 de febrero) introduce la contratación pública, en qué se diferencia de la venta privada y los principales procedimientos. El módulo 2 (1 de marzo) trata del trabajo durante una licitación: analizar los pliegos, tramitarlos de forma eficiente y segura, y las preguntas y reclamaciones de los licitadores.",
+      "El módulo 3 (8 de marzo) aborda las oportunidades y obstáculos propios de startups y pymes innovadoras, con una breve mirada a la asociación para la innovación y a lo que conviene hacer y evitar en la prospección comercial antes de que se publique una licitación. El ponente es Thomas Ferber, autor y formador en derecho de la contratación pública. Hay una segunda edición prevista para noviembre de 2027."
+    ],
+    "why": "Muchas pymes innovadoras pierden contratos públicos por la forma y no por el fondo. A las empresas que piensan licitar en Alemania, o combinar un producto financiado con una ayuda con un primer cliente público, les resultará más útil el módulo sobre pliegos y preguntas de los licitadores.",
+    "tags": [
+      "Contratación pública",
+      "Licitaciones",
+      "Pymes",
+      "Compra pública de innovación",
+      "Alemania"
+    ],
+    "location": "En línea (en alemán)"
+  }
+}
