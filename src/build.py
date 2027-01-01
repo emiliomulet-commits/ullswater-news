@@ -276,11 +276,11 @@ def page(title, desc, path, body, ld=None, og_type="website", extra_head="", cur
 <body>
 <header class="site"><div class="wrap"><a class="brand" href="{P('/')}" aria-label="Ullswater Investments · {E(S('short'))}"><img src="/assets/logo.svg" alt="Ullswater Investments" width="212" height="28"><span>{E(S('short'))}</span></a>
 <div class="hdr-r"><nav class="top-links" aria-label="Ullswater Investments">{network("News")}</nav>{switch}</div></div>
-<div class="mailbar"><div class="wrap"><a href="mailto:{SITE['email']}">✉ {SITE['email']}</a></div></div></header>
+<div class="mailbar"><div class="wrap"><!--email_off--><a href="mailto:{SITE['email']}">✉ {SITE['email']}</a><!--/email_off--></div></div></header>
 <nav class="cats" aria-label="{T('Categories')}"><div class="wrap">{navs}</div></nav>
 <main>{body}</main>
 <footer class="site"><div class="wrap">
-<div><img class="flogo" src="/assets/logo.svg" alt="Ullswater Investments" width="212" height="28" loading="lazy"><strong style="color:#fff">{E(SITE['org_legal'])}</strong><br>{T("EU Funding Advisors")} · Madrid: {E(SITE['address'])} · Brussels: {E(SITE['address_brussels'])}<br><a href="mailto:{SITE['email']}">{SITE['email']}</a></div>
+<div><img class="flogo" src="/assets/logo.svg" alt="Ullswater Investments" width="212" height="28" loading="lazy"><strong style="color:#fff">{E(SITE['org_legal'])}</strong><br>{T("EU Funding Advisors")} · Madrid: {E(SITE['address'])} · Brussels: {E(SITE['address_brussels'])}<br><!--email_off--><a href="mailto:{SITE['email']}">{SITE['email']}</a><!--/email_off--></div>
 <div><a href="{SITE['org_url']}{'/es/' if ES() else ''}">ullswaterinvestments.com</a> · <a href="{P('/about/')}">{T("Editorial policy")}</a> · <a href="{P('/feed.xml')}">RSS</a> · <a href="/sitemap.xml">Sitemap</a><br>© {year} {E(SITE['org_legal'])}</div>
 </div></footer>
 <script src="https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js" defer data-site="news"></script>
@@ -399,7 +399,7 @@ def lang_pages(arts, vids, live):
     """All reader-facing pages in the current LANG (English paths, /es prefix for Spanish)."""
     url = lambda path: SITE["url"] + P(path)
     book = S("book_url")
-    cta = (f'<aside class="cta"><div><strong>{T("Preparing a proposal?")}</strong><p>{T("Ullswater Investments helps companies match, prepare and submit EU funding applications.")}</p><p><a class="mail" href="mailto:{SITE["email"]}">{SITE["email"]}</a></p></div>'
+    cta = (f'<aside class="cta"><div><strong>{T("Preparing a proposal?")}</strong><p>{T("Ullswater Investments helps companies match, prepare and submit EU funding applications.")}</p><p><!--email_off--><a class="mail" href="mailto:{SITE["email"]}">{SITE["email"]}</a><!--/email_off--></p></div>'
            f'<a class="btn" href="{book}">Investment Readiness →</a></aside>')
     only_en = lambda a: '' if (not ES() or has_es(a)) else f'<p class="notice" lang="es">{T("This news item is only available in English for now.")}</p>'
 
@@ -547,7 +547,7 @@ def lang_pages(arts, vids, live):
     my = arts[:20]
     auth = (f'<div class="about"><p class="kicker">{T("Author")}</p><h1>{E(AUTHOR["name"])}</h1><p class="lead">{E(A("role"))}</p>'
             + "".join(f"<p>{E(p)}</p>" for p in A("bio"))
-            + f'<p>{T("Contact")}: <a href="mailto:{SITE["email"]}">{SITE["email"]}</a> · <a href="{SITE["org_url"]}{"/es/" if ES() else ""}">ullswaterinvestments.com</a> · <a href="https://www.linkedin.com/in/emilio-mulet-esade/" target="_blank" rel="noopener me">LinkedIn ↗</a></p>'
+            + f'<p>{T("Contact")}: <!--email_off--><a href="mailto:{SITE["email"]}">{SITE["email"]}</a><!--/email_off--> · <a href="{SITE["org_url"]}{"/es/" if ES() else ""}">ullswaterinvestments.com</a> · <a href="https://www.linkedin.com/in/emilio-mulet-esade/" target="_blank" rel="noopener me">LinkedIn ↗</a></p>'
             + f'<h2>{T("Latest articles")}</h2><ul>' + "".join(f'<li><a href="{P(a["path"])}">{E(F(a, "title"))}</a> <span class="meta">· {nice(a["d"])}</span></li>' for a in my) + '</ul></div>')
     adesc = (f"{AUTHOR['name']}, {A('role')}: asesor de financiación europea especializado en Horizonte Europa, ayudas españolas de I+D y espacios de datos federados." if ES()
              else f"{AUTHOR['name']}, {AUTHOR['role']}: EU funding advisor specialised in Horizon Europe, Spanish R&D grants and federated data spaces.")
@@ -564,7 +564,7 @@ def lang_pages(arts, vids, live):
 <li>Las cifras, fechas y plazos se comprueban con esa fuente antes de publicar. No publicamos estimaciones como si fueran hechos.</li>
 <li>Las noticias están redactadas con palabras propias. La sección «Por qué importa» es el análisis de Ullswater Investments y está claramente separada de los hechos.</li>
 <li>Cada noticia se publica en inglés y en español; la versión en español es una traducción fiel de la inglesa.</li>
-<li>Si nos equivocamos, lo corregimos y actualizamos la fecha de modificación de la noticia. Correcciones: <a href="mailto:{SITE['email']}">{SITE['email']}</a>.</li>
+<li>Si nos equivocamos, lo corregimos y actualizamos la fecha de modificación de la noticia. Correcciones: <!--email_off--><a href="mailto:{SITE['email']}">{SITE['email']}</a><!--/email_off-->.</li>
 <li>Confirma siempre la elegibilidad, los presupuestos y los plazos en la página oficial de la convocatoria antes de solicitar.</li>
 </ul></div>"""
         atitle, adesc = f"Quiénes somos y política editorial · {S('short')}", "Quién publica Noticias de financiación europea y cómo se documentan, verifican y corrigen las noticias."
@@ -577,7 +577,7 @@ def lang_pages(arts, vids, live):
 <li>Figures, dates and deadlines are checked against that source before publication. We do not publish estimates as facts.</li>
 <li>Articles are written in our own words. The “Why it matters” section is Ullswater Investments' analysis and is clearly separated from the facts.</li>
 <li>Every article is published in English and Spanish; the Spanish version is a faithful translation of the English one.</li>
-<li>If we get something wrong, we correct it and update the article's modification date. Corrections: <a href="mailto:{SITE['email']}">{SITE['email']}</a>.</li>
+<li>If we get something wrong, we correct it and update the article's modification date. Corrections: <!--email_off--><a href="mailto:{SITE['email']}">{SITE['email']}</a><!--/email_off-->.</li>
 <li>Always confirm eligibility, budgets and deadlines on the official call page before applying.</li>
 </ul></div>"""
         atitle, adesc = f"About & editorial policy · {SITE['short']}", "Who publishes EU Funding News and how articles are sourced, verified and corrected."
