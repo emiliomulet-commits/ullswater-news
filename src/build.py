@@ -149,7 +149,11 @@ a{color:var(--navy)}a:hover{color:var(--navy2)}
 header.site{background:var(--navy);color:#fff}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
 .brand{color:#fff;text-decoration:none;font-weight:800;font-size:18px;letter-spacing:.01em}
-.brand span{color:var(--gold);font-weight:600}
+.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.brand img{display:block;width:212px;height:auto}
+.brand span{color:var(--gold);font-weight:600;font-size:16px;border-left:1px solid rgba(255,255,255,.35);padding-left:12px}
+header.site>.wrap{padding-top:12px;padding-bottom:10px}
+.mailbar{border-top:1px solid rgba(255,255,255,.14);font-size:13px}.mailbar .wrap{min-height:0!important;padding-top:5px;padding-bottom:5px;justify-content:flex-end!important}.mailbar a{color:#fff;text-decoration:none}.mailbar a:hover{text-decoration:underline}
+.flogo{display:block;width:212px;height:auto;margin-bottom:12px}.cta .mail{color:#fff;font-weight:600}
 nav.cats{background:var(--navy2)}
 nav.cats .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:6px;padding-bottom:6px}
 nav.cats a{color:#dbe2f5;text-decoration:none;font-size:14px;padding:6px 10px;border-radius:6px;white-space:nowrap}
@@ -209,7 +213,7 @@ nav.cats a.dnav{color:var(--gold);font-weight:700}
 .vthumb{display:block;position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000}.vthumb img{width:100%;height:100%;object-fit:cover;display:block}
 .vthumb span{position:absolute;left:12px;bottom:12px;width:48px;height:34px;border-radius:12px;background:rgba(200,0,0,.9);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px}
 .player{position:relative;aspect-ratio:16/9;margin:20px 0;border-radius:10px;overflow:hidden;background:#000}.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-@media(max-width:640px){.hdr-r{width:100%;justify-content:space-between}h1,article.post h1{font-size:28px}.facts dl{grid-template-columns:1fr}.top-links{display:flex;overflow-x:auto;width:100%;padding-bottom:6px}.top-links a{margin:0 14px 0 0;white-space:nowrap}}
+@media(max-width:640px){.hdr-r{width:100%;justify-content:space-between}.mailbar .wrap{justify-content:flex-start!important}.brand{gap:4px 12px}.brand span{border:0;padding:0;width:100%}h1,article.post h1{font-size:28px}.facts dl{grid-template-columns:1fr}.top-links{display:flex;overflow-x:auto;width:100%;padding-bottom:6px}.top-links a{margin:0 14px 0 0;white-space:nowrap}}
 """
 
 def org_ld():
@@ -270,12 +274,13 @@ def page(title, desc, path, body, ld=None, og_type="website", extra_head="", cur
 {extra_head}{ld_html}
 </head>
 <body>
-<header class="site"><div class="wrap"><a class="brand" href="{P('/')}">Ullswater Investments <span>· {E(S('short'))}</span></a>
-<div class="hdr-r"><nav class="top-links" aria-label="Ullswater Investments">{network("News")}</nav>{switch}</div></div></header>
+<header class="site"><div class="wrap"><a class="brand" href="{P('/')}" aria-label="Ullswater Investments · {E(S('short'))}"><img src="/assets/logo.svg" alt="Ullswater Investments" width="212" height="28"><span>{E(S('short'))}</span></a>
+<div class="hdr-r"><nav class="top-links" aria-label="Ullswater Investments">{network("News")}</nav>{switch}</div></div>
+<div class="mailbar"><div class="wrap"><a href="mailto:{SITE['email']}">✉ {SITE['email']}</a></div></div></header>
 <nav class="cats" aria-label="{T('Categories')}"><div class="wrap">{navs}</div></nav>
 <main>{body}</main>
 <footer class="site"><div class="wrap">
-<div><strong style="color:#fff">{E(SITE['org_legal'])}</strong><br>{T("EU Funding Advisors")} · Madrid: {E(SITE['address'])} · Brussels: {E(SITE['address_brussels'])}<br><a href="mailto:{SITE['email']}">{SITE['email']}</a></div>
+<div><img class="flogo" src="/assets/logo.svg" alt="Ullswater Investments" width="212" height="28" loading="lazy"><strong style="color:#fff">{E(SITE['org_legal'])}</strong><br>{T("EU Funding Advisors")} · Madrid: {E(SITE['address'])} · Brussels: {E(SITE['address_brussels'])}<br><a href="mailto:{SITE['email']}">{SITE['email']}</a></div>
 <div><a href="{SITE['org_url']}{'/es/' if ES() else ''}">ullswaterinvestments.com</a> · <a href="{P('/about/')}">{T("Editorial policy")}</a> · <a href="{P('/feed.xml')}">RSS</a> · <a href="/sitemap.xml">Sitemap</a><br>© {year} {E(SITE['org_legal'])}</div>
 </div></footer>
 <script src="https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js" defer data-site="news"></script>
@@ -394,7 +399,7 @@ def lang_pages(arts, vids, live):
     """All reader-facing pages in the current LANG (English paths, /es prefix for Spanish)."""
     url = lambda path: SITE["url"] + P(path)
     book = S("book_url")
-    cta = (f'<aside class="cta"><div><strong>{T("Preparing a proposal?")}</strong><p>{T("Ullswater Investments helps companies match, prepare and submit EU funding applications.")}</p></div>'
+    cta = (f'<aside class="cta"><div><strong>{T("Preparing a proposal?")}</strong><p>{T("Ullswater Investments helps companies match, prepare and submit EU funding applications.")}</p><p><a class="mail" href="mailto:{SITE["email"]}">{SITE["email"]}</a></p></div>'
            f'<a class="btn" href="{book}">Investment Readiness →</a></aside>')
     only_en = lambda a: '' if (not ES() or has_es(a)) else f'<p class="notice" lang="es">{T("This news item is only available in English for now.")}</p>'
 
