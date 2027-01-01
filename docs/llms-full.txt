@@ -1,5 +1,25 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## New EU state aid rules in force: innovation aid up to 75% for SMEs
+URL: https://news.ullswaterinvestments.com/2026/12/new-gber-state-aid-rules-innovation-aid-75-percent-smes/
+Date: 2026-12-31 · Category: Research Policy · Source: EUR-Lex – Official Journal of the European Union (https://eur-lex.europa.eu/eli/reg/2026/2814/oj)
+
+The new General Block Exemption Regulation, published on 31 December and in force from 1 January 2027, raises R&D and innovation aid limits and opens them to small mid-caps.
+
+- Instrument: Commission Regulation (EU) 2026/2814 (new GBER), adopted 16 December 2026, published in the Official Journal on 31 December 2026
+- In force: 1 January 2027, applies until 31 December 2034
+- Innovation aid: Up to 75% of costs for SMEs and 50% for small mid-caps; up to 100% if aid does not exceed €880,000 per undertaking per project
+- R&D projects: Optional single 'applied research' category at 35% aid intensity, alongside 50% for industrial research and 25% for experimental development
+- Infrastructure: Research and testing infrastructure: 50% of investment costs (60% with two or more Member States or EU-level selection), up to €44 million per infrastructure
+
+Commission Regulation (EU) 2026/2814, the new General Block Exemption Regulation (GBER), was published in the Official Journal of the EU on 31 December 2026 and entered into force on 1 January 2027. Adopted by the Commission on 16 December, it replaces Regulation (EU) No 651/2014 and will apply until 31 December 2034. The GBER sets the categories of State aid that Member States can grant without notifying the Commission in advance, so it frames most national and regional R&D and innovation grant schemes.
+For research and development projects, granting authorities keep the classic intensities of 100% for fundamental research, 50% for industrial research and 25% for experimental development, but may instead use a single 'applied research' category covering both industrial research and experimental development at 35%. Bonuses can lift intensities up to a maximum of 80%. Innovation aid, which can now explicitly cover digitalisation costs, is open to small mid-cap enterprises as well as SMEs: it can reach 75% of eligible costs for SMEs and 50% for small mid-caps, rising to 100% where the aid does not exceed €880,000 per undertaking per project, with a block-exemption ceiling of €17 million per undertaking per project. A small mid-cap is defined as a non-SME employing fewer than 750 people with a turnover of up to €150 million or a balance sheet of up to €129 million.
+Research infrastructure and testing and experimentation infrastructure are now covered by one article: aid can reach 50% of investment costs, or 60% if at least two Member States provide the funding or the infrastructure was evaluated and selected at Union level, with a ceiling of €44 million per infrastructure. Innovative start-ups can receive aid within ten years from registration unless they are subject to collective insolvency proceedings. Several thresholds rise again from 1 January 2031, for example to €950,000 for 100% innovation aid and €18.4 million for the innovation aid ceiling. Individual aid granted before 1 July 2027 under schemes exempted by the old regulation remains compatible.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the new GBER does not create new money, but it changes how much of a project national and regional agencies can fund. Companies preparing applications to CDTI, regional R&D programmes or national innovation schemes in 2027 should expect bases and calls to be updated progressively, and small mid-caps in particular should check whether innovation and digitalisation support that was previously reserved for SMEs now becomes available to them.
+
+---
+
 ## CDTI closes NEOTEC, Cervera and Misiones 2026 with €259m in grants
 URL: https://news.ullswaterinvestments.com/2026/12/cdti-2026-neotec-cervera-misiones-259-million-dual-use/
 Date: 2026-12-30 · Category: Spain · Source: CDTI Innovación (https://www.cdti.es/noticias/cdti-innovacion-convocatorias-2026-neotec-cervera-misiones-ciencia-innovacion-259-millones-euros)
@@ -1005,25 +1025,5 @@ Spain's Ministry for the Ecological Transition (MITECO) has opened a public cons
 The programme has two lines. The first supports the manufacturing of products or components for STEP technologies, including new plants, capacity expansions and innovative conversion of existing lines; it excludes deployment of commercial technology, mobility batteries, storage installations and renewable power plants. The second supports innovative technology development for key enabling products or components on the EU-approved list. Covered technologies include renewables, hydrogen, storage, demand management, electricity grids and heat pumps. IDAE will manage the competitive calls. Comments on the draft can be sent until 22 December 2026.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: manufacturers of clean-tech equipment and components should use the consultation window to check whether their product lines fit the STEP list and to prepare investment plans, because the regional split means projects in less developed regions will compete for the largest share of the budget.
-
----
-
-## Spain transposes ETS2, opening the way to over €6.8bn from the Social Climate Fund
-URL: https://news.ullswaterinvestments.com/2026/12/spain-ets2-transposition-social-climate-fund-6-8-billion/
-Date: 2026-12-02 · Category: Climate & Energy · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-la-transposicion-de-la-normativa-europea-que.html)
-
-A royal decree-law completes the transposition of the EU emissions trading reforms, including ETS2 for buildings and road transport fuels from 2028.
-
-- Approved: Council of Ministers, 20 November 2026
-- Instrument: Royal Decree-law transposing the latest EU ETS reforms, including ETS2
-- ETS2 scope: CO₂ from fuels used in buildings and road transport; obligations on fuel suppliers
-- Allowance surrender: From 1 January 2028
-- Social Climate Fund: Spain could receive more than €6.8 billion in 2026–2032 (25% national co-financing)
-- Mobilisation: About €9 billion for the Social Climate Plan
-
-Spain's Council of Ministers has approved a royal decree-law that completes the transposition of the latest reforms of the EU Emissions Trading System, including the new ETS2. ETS2 covers CO₂ emissions from fuels used in buildings and road transport. The obligations fall on the companies that sell and supply fuels, not on final consumers: they have monitored and reported emissions since 2024 and must surrender allowances from 1 January 2028. The decree also updates the rules for industry and power generation, adjusts aviation and fully includes maritime transport.
-The transposition is a condition for Spain to access the EU Social Climate Fund, from which it could receive more than €6.8 billion between 2026 and 2032. With 25% national co-financing, the government expects to mobilise about €9 billion for the measures in its Social Climate Plan, which support decarbonisation and vulnerable households and groups. Future ETS2 auction revenue could also fund energy and climate transition actions.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the Social Climate Fund will become one of the largest new sources of EU money for building renovation, clean transport and support for vulnerable groups from 2026. Municipalities, social organisations and companies in these markets should follow the Social Climate Plan closely, because it will define the calls.
 
 ---
