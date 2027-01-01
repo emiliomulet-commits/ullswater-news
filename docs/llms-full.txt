@@ -1,5 +1,29 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## Who could join the €225m 6G call? 626 names in 36 countries
+URL: https://news.ullswaterinvestments.com/2027/01/6g-call-2027-company-fit-directory/
+Date: 2027-01-02 · Category: Digital & AI · Source: SNS JU – Research and Innovation Work Programme 2027 (https://smart-networks.europa.eu/wp-content/uploads/2026/12/20261215_sns_ri_wp2027_final.pdf)
+
+Our free directory lists 626 manufacturers, users and research centres that could fit the SNS JU 2027 topics. For 185 of them it explains why.
+
+- Call: HORIZON-JU-SNS-2027 (Horizon Europe)
+- EU funding: €225 million
+- Names in the directory: 626, in 36 countries
+- With a written argument: 185
+- Topics covered: 17 of 19
+- Info day and brokerage: 20 January 2027, online
+- Deadline: 15 April 2027, 17:00 Brussels time
+
+Ullswater Investments has published an open directory of companies and organisations that could take part in the 2027 call of the Smart Networks and Services Joint Undertaking (SNS JU). It lists 626 names from 36 countries and can be searched by topic, country or product.
+For 185 of them, the directory links a product or a track record to what the topic asks for and suggests what they could deliver. Another 441 are matched by capability: they appear in a sector list, such as the members of ETSI, O-RAN ALLIANCE, 6G-IA or the photonics association EPIC, and their field matches a topic.
+The topics range from smart factories, satellite networks and drone detection to quantum-safe security, optical links for AI data centres and radio chips. The two coordination topics are left out because they do not fund technology.
+Each topic shows only names from countries its rules accept. Companies based in Japan, South Korea, Canada or the United Kingdom can apply to any of them, because those countries are associated to Horizon Europe. Companies based in the United States appear only in the seven research topics open to OECD countries, and Taiwanese ones only in the topic on cooperation with Taiwan. Control from another country can still exclude an applicant.
+The directory is a starting point for building consortia. The names are suggestions by Ullswater based on public information. The companies have not been contacted about this call, and a mention does not imply interest, endorsement or eligibility.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: many companies with the right technology do not know this call exists, and many consortia do not know those companies. If yours is on the list, or should be, talk to our team before the brokerage event on 20 January.
+
+---
+
 ## Ullswater study: 100 Spanish organisations that fit the €225m 6G call
 URL: https://news.ullswaterinvestments.com/2027/01/ullswater-study-sns-ju-2027-6g-call-225-million/
 Date: 2027-01-01 · Category: Digital & AI · Source: SNS JU – Research and Innovation Work Programme 2027 (https://smart-networks.europa.eu/wp-content/uploads/2026/12/20261215_sns_ri_wp2027_final.pdf)
@@ -1018,25 +1042,5 @@ Spain's Ministry for the Ecological Transition has put out for consultation INNO
 The call will fund the energy-efficient refurbishment and modernisation of municipal buildings, installations and infrastructure, smart technologies for monitoring, automation and optimisation, and innovative solutions for flexible demand management. Projects must have eligible costs of at least €1 million and can receive non-repayable grants of up to €3 million, awarded competitively. They must show final energy savings and are rated on innovation and replicability. Projects in areas facing depopulation or in just transition areas get extra points. Works must be completed within 24 months.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the €1 million threshold points to medium and large municipalities, or to groups of facilities bundled into one project. Councils and energy service companies should use the consultation period to prepare technical studies, because projects with measured baselines will be faster to submit.
-
----
-
-## ICO's new statutes build in the €13.7 billion España Crece fund
-URL: https://news.ullswaterinvestments.com/2026/12/spain-ico-statutes-espana-crece-fund-13-7-billion/
-Date: 2026-12-02 · Category: Spain · Source: Plan de Recuperación (PRTR) (https://planderecuperacion.gob.es/noticias/gobierno-aprueba-nuevos-estatutos-ico-incorporan-fondo-espana-crece-prtr)
-
-Spain makes the promotional role of its national development bank permanent and incorporates the Recovery Plan fund that channels NextGenerationEU loans.
-
-- Approved: Council of Ministers, 24 November 2026
-- Institution: Instituto de Crédito Oficial (ICO)
-- Fund: España Crece: €13,691 million from the Recovery and Resilience Plan
-- Change: ICO's promotional financing role becomes permanent
-- Governance: Separate accounts for promotional and cross-cutting portfolios; new Promotional Financing Committee
-- Network: ICO may open regional offices
-
-Spain's Council of Ministers has approved new statutes for the Instituto de Crédito Oficial (ICO) that strengthen its role as the country's national promotional bank. The statutes formally incorporate the España Crece fund, endowed with €13,691 million from the Recovery and Resilience Plan, and make ICO's promotional financing role permanent.
-The new rules add transparency and control mechanisms linked to España Crece, including separate accounts and management for the promotional and cross-cutting portfolios and a new Promotional Financing Committee. They also allow ICO to open regional offices to bring its financing closer to companies, the self-employed and entrepreneurs across Spain.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: España Crece is the main channel for the loan part of Spain's NextGenerationEU funds. Permanent statutes give companies more certainty that these instruments will continue after the Recovery Plan ends.
 
 ---
