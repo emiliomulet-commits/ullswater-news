@@ -41,6 +41,7 @@ Key facts:
 
 ## Latest articles
 
+- [Ullswater study: €225m 6G call likely to fund one project per topic](https://news.ullswaterinvestments.com/2027/01/ullswater-study-sns-ju-2027-6g-call-225-million/) (2027-01-01): Ullswater Investments has analysed the SNS JU 2027 call and 36 funded projects to explain what Brussels is looking for and who is well placed. Free 40-page PDF.
 - [New EU state aid rules in force: innovation aid up to 75% for SMEs](https://news.ullswaterinvestments.com/2026/12/new-gber-state-aid-rules-innovation-aid-75-percent-smes/) (2026-12-31): The new General Block Exemption Regulation, published on 31 December and in force from 1 January 2027, raises R&D and innovation aid limits and opens them to small mid-caps.
 - [CDTI closes NEOTEC, Cervera and Misiones 2026 with €259m in grants](https://news.ullswaterinvestments.com/2026/12/cdti-2026-neotec-cervera-misiones-259-million-dual-use/) (2026-12-30): CDTI's final resolutions fund 191 R&D projects across three instruments, with 57% of the grants going to dual-use and security and defence projects.
 - [Basque Hazitek 2027 opens €137m for industrial R&D from 4 January](https://news.ullswaterinvestments.com/2026/12/basque-hazitek-2027-137-million-industrial-rd/) (2026-12-30): SPRI's Hazitek 2027 offers Basque SMEs, large firms and business associations €137m in grants of up to 50%, with applications from 4 January to 25 February 2027.
@@ -90,7 +91,6 @@ Key facts:
 - [MOVES Red de Recarga: €149.85m for light and heavy EV charging on Spain's roads](https://news.ullswaterinvestments.com/2026/12/spain-moves-charging-network-150-million-light-heavy-vehicles/) (2026-12-02): MITECO approves €149.85 million, which may be ERDF co-funded, for a new IDAE programme covering charging stations for light vehicles on the TEN-T and, for the first time, heavy vehicles.
 - [INNOVAE Municipios: €50m for innovative municipal energy-efficiency projects](https://news.ullswaterinvestments.com/2026/12/spain-innovae-municipios-50-million-municipal-energy-efficiency/) (2026-12-02): IDAE prepares a first call funded by the National Energy Efficiency Fund, with grants of up to €3 million for projects of at least €1 million in municipal buildings and infrastructure.
 - [ICO's new statutes build in the €13.7 billion España Crece fund](https://news.ullswaterinvestments.com/2026/12/spain-ico-statutes-espana-crece-fund-13-7-billion/) (2026-12-02): Spain makes the promotional role of its national development bank permanent and incorporates the Recovery Plan fund that channels NextGenerationEU loans.
-- [Spain consults on €200.4m ERDF STEP-ZERO aid for net-zero manufacturing](https://news.ullswaterinvestments.com/2026/12/spain-feder-step-zero-200-million-net-zero-manufacturing/) (2026-12-02): MITECO opens public consultation on FEDER STEP-ZERO, a €200.4 million ERDF programme to manufacture renewable, hydrogen, storage, grid and heat-pump components in Spain.
 
 ## Optional
 

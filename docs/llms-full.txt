@@ -1,5 +1,29 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## Ullswater study: €225m 6G call likely to fund one project per topic
+URL: https://news.ullswaterinvestments.com/2027/01/ullswater-study-sns-ju-2027-6g-call-225-million/
+Date: 2027-01-01 · Category: Digital & AI · Source: SNS JU – Research and Innovation Work Programme 2027 (https://smart-networks.europa.eu/wp-content/uploads/2026/12/20261215_sns_ri_wp2027_final.pdf)
+
+Ullswater Investments has analysed the SNS JU 2027 call and 36 funded projects to explain what Brussels is looking for and who is well placed. Free 40-page PDF.
+
+- Call: HORIZON-JU-SNS-2027 (Horizon Europe), 19 topics
+- EU funding: €225 million
+- Call opens: 14 January 2027 (planned)
+- Info day and brokerage: 20 January 2027, online
+- Deadline: 15 April 2027, 17:00 Brussels time
+- The study: 40 pages, in English, free PDF download
+
+Ullswater Investments has prepared a study of the 2027 call of the Smart Networks and Services Joint Undertaking (SNS JU), the last one under Horizon Europe. It reads the official work programme alongside the CORDIS records of 36 projects funded between 2022 and 2025, to explain what the call is really for and which consortia have won before.
+The first finding is about competition. In all 19 topics the expected contribution per project equals the topic's whole budget, so the likely outcome is one winner per topic. On that assumption the average project would double in size, from about €5.8 million in 2025 to about €11.8 million. In 2025, 20 of 175 proposals were funded.
+The second is about purpose. Large-scale trials and pilots take €98 million, 44% of the budget, compared with about 21% in 2025. The call rewards consortia that can show 6G working in factories, hospitals, ports or emergency services, with a customer and a business model behind it.
+The rules also decide who can compete. Ten of the 19 topics require the industry association 6G-IA, its members or affiliated entities to carry out at least 40% or 50% of the budget, and a proposal that misses the quota is not evaluated. Eight topics exclude any entity controlled from a non-eligible country, with no option of guarantees.
+Spanish entities appear in 32 of the 36 projects analysed and receive 16.8% of their funding. What is missing is end users: the sample contains no Spanish hospital and no Spanish security or emergency authority, although the 2027 topic on drones and health needs both.
+The study includes profiles of twelve winning consortia, a topic-by-topic reading, six model consortia with budgets, one worked proposal example and a preparation calendar up to 15 April. The model consortia and the example proposal are Ullswater's own design exercises and do not describe real consortia.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: most consortia already have enough research partners. What they lack is a real site and an organisation willing to use the technology. If yours is a factory, hospital, port, utility, bank or public authority that could host a pilot, you have more to offer than you may think. Talk to our team before the brokerage event on 20 January, while roles are still open.
+
+---
+
 ## New EU state aid rules in force: innovation aid up to 75% for SMEs
 URL: https://news.ullswaterinvestments.com/2026/12/new-gber-state-aid-rules-innovation-aid-75-percent-smes/
 Date: 2026-12-31 · Category: Research Policy · Source: EUR-Lex – Official Journal of the European Union (https://eur-lex.europa.eu/eli/reg/2026/2814/oj)
@@ -1005,25 +1029,5 @@ Spain's Council of Ministers has approved new statutes for the Instituto de Cré
 The new rules add transparency and control mechanisms linked to España Crece, including separate accounts and management for the promotional and cross-cutting portfolios and a new Promotional Financing Committee. They also allow ICO to open regional offices to bring its financing closer to companies, the self-employed and entrepreneurs across Spain.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: España Crece is the main channel for the loan part of Spain's NextGenerationEU funds. Permanent statutes give companies more certainty that these instruments will continue after the Recovery Plan ends.
-
----
-
-## Spain consults on €200.4m ERDF STEP-ZERO aid for net-zero manufacturing
-URL: https://news.ullswaterinvestments.com/2026/12/spain-feder-step-zero-200-million-net-zero-manufacturing/
-Date: 2026-12-02 · Category: Climate & Energy · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-destina-200-millones-de-euros-a-reforzar-la-fabricacio.html)
-
-MITECO opens public consultation on FEDER STEP-ZERO, a €200.4 million ERDF programme to manufacture renewable, hydrogen, storage, grid and heat-pump components in Spain.
-
-- Programme: FEDER STEP-ZERO (successor to RENOVAL)
-- Budget: €200.4 million, of which €136 million for less developed regions
-- Fund: ERDF 2021–2027, aligned with STEP and the Clean Industrial Deal
-- Managing body: IDAE (MITECO)
-- Procedure: Competitive, distributed by region under ERDF rules
-- Consultation: Open until 22 December 2026
-
-Spain's Ministry for the Ecological Transition (MITECO) has opened a public consultation on FEDER STEP-ZERO, a €200.4 million programme to strengthen the manufacturing of net-zero technologies in Spain. It is funded by the European Regional Development Fund, follows the EU Clean Industrial Deal and the Strategic Technologies for Europe Platform (STEP), and continues the RENOVAL programme, which awarded €459 million to 73 projects under the Recovery Plan. €136 million is earmarked for less developed regions.
-The programme has two lines. The first supports the manufacturing of products or components for STEP technologies, including new plants, capacity expansions and innovative conversion of existing lines; it excludes deployment of commercial technology, mobility batteries, storage installations and renewable power plants. The second supports innovative technology development for key enabling products or components on the EU-approved list. Covered technologies include renewables, hydrogen, storage, demand management, electricity grids and heat pumps. IDAE will manage the competitive calls. Comments on the draft can be sent until 22 December 2026.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: manufacturers of clean-tech equipment and components should use the consultation window to check whether their product lines fit the STEP list and to prepare investment plans, because the regional split means projects in less developed regions will compete for the largest share of the budget.
 
 ---
