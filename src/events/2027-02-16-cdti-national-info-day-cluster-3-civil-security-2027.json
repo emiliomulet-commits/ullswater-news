@@ -1,0 +1,46 @@
+{
+  "slug": "cdti-national-info-day-cluster-3-civil-security-2027",
+  "title": "Spain's national info day on Horizon Europe Cluster 3 Civil Security for Society: 2027 call",
+  "start": "2027-02-16",
+  "end": "2027-02-16",
+  "type": "info-day",
+  "programme": "cluster-3",
+  "mode": "hybrid",
+  "city": "Madrid",
+  "location": "CDTI, Calle Cid 4, Madrid",
+  "organiser": "Spanish delegation for Horizon Europe Cluster 3, at CDTI",
+  "summary": "A hybrid national info day at CDTI ahead of the 2027 Cluster 3 call opening in March 2027, with Commission staff from DG HOME and one-to-one meetings with the national contact points.",
+  "details": [
+    "The info day runs from 09:30 to 14:00 at CDTI in Madrid and can also be followed remotely. It is organised by the Spanish delegation for Cluster 3 with a series of complementary activities, and staff from the European Commission's DG HOME will take part.",
+    "It is aimed at industry, companies, academia, universities, technology centres, public research centres and security end users. In the afternoon, bilateral meetings with the Cluster 3 national contact points can be requested by email before 10 February 2027 to check idea fit and review proposals. Registration is required by 15 February."
+  ],
+  "why": "Security technology companies and end users preparing a 2027 Cluster 3 proposal can hear the Commission and the national contact points a few weeks before the call opens and have their idea reviewed in a bilateral meeting.",
+  "tags": [
+    "Horizon Europe",
+    "Cluster 3",
+    "Civil security",
+    "DG HOME",
+    "CDTI"
+  ],
+  "registration_url": "https://eventos.cdti.es/agenda/20270216_InfodayCL3_Conv2027",
+  "source_name": "Horizonte Europa (portal español)",
+  "source_url": "https://www.horizonteeuropa.es/jornada-informativa-nacional-cluster-3-seguridad-civil-para-la-sociedad-convocatoria-2027",
+  "status": "scheduled",
+  "es": {
+    "title": "Jornada informativa nacional del Clúster 3 Seguridad Civil para la Sociedad de Horizonte Europa: convocatoria 2027",
+    "summary": "Jornada informativa nacional híbrida en el CDTI antes de la apertura de la convocatoria 2027 del Clúster 3 en marzo de 2027, con personal de la DG HOME de la Comisión y reuniones individuales con los puntos nacionales de contacto.",
+    "details": [
+      "La jornada se celebra de 09:30 a 14:00 en el CDTI, en Madrid, y también puede seguirse a distancia. La organiza la delegación española del Clúster 3 junto con una serie de actividades complementarias, y participará personal de la DG HOME de la Comisión Europea.",
+      "Se dirige a industria, empresas, academia, universidades, centros tecnológicos, centros públicos de investigación y usuarios finales de seguridad. Por la tarde se pueden solicitar por correo electrónico, antes del 10 de febrero de 2027, reuniones bilaterales con los puntos nacionales de contacto del Clúster 3 para el encaje de ideas y la revisión de propuestas. La inscripción es obligatoria hasta el 15 de febrero."
+    ],
+    "why": "Las empresas de tecnologías de seguridad y los usuarios finales que preparan una propuesta del Clúster 3 para 2027 pueden escuchar a la Comisión y a los puntos nacionales de contacto unas semanas antes de que abra la convocatoria y someter su idea a revisión en una reunión bilateral.",
+    "tags": [
+      "Horizonte Europa",
+      "Clúster 3",
+      "Seguridad civil",
+      "DG HOME",
+      "CDTI"
+    ],
+    "location": "CDTI, calle Cid 4, Madrid"
+  }
+}

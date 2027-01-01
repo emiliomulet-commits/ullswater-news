@@ -1,0 +1,44 @@
+{
+  "slug": "edf-agile-info-day-luxembourg-2027",
+  "title": "European Defence Fund and AGILE Info Day",
+  "start": "2027-02-04",
+  "end": "2027-02-04",
+  "type": "info-day",
+  "programme": "other",
+  "mode": "onsite",
+  "city": "Esch-Belval",
+  "location": "Halle des Poches à Fonte, Esch-Belval (Luxembourg)",
+  "organiser": "Luxinnovation",
+  "status": "scheduled",
+  "summary": "An afternoon session in Belval on two EU defence funding instruments for 2027: the European Defence Fund work programme and the new AGILE pilot.",
+  "details": [
+    "Luxinnovation invites companies active in defence to the session, which runs from 13:00 to 18:30. It covers the eligibility criteria and timeline of the EDF 2027 work programme, which funds collaborative cross-border defence research and development carried out by consortia from several EU Member States or EDF-associated countries.",
+    "The second part presents AGILE, a €115 million pilot aimed at start-ups, SMEs and scale-ups to bring innovative defence technologies into operational use faster. It is expected to support some 20 to 30 projects, with funding of up to 100% of eligible costs and a time-to-grant of about four months, and is expected to launch in 2027."
+  ],
+  "why": "AGILE is new and built for smaller firms, so early information on its eligibility rules is valuable for dual-use start-ups for which a large EDF consortium is a high bar. Pairing it with the EDF briefing helps companies decide whether to join a large consortium, apply alone to AGILE, or prepare for both.",
+  "tags": [
+    "European Defence Fund",
+    "AGILE",
+    "Defence",
+    "SMEs"
+  ],
+  "registration_url": "https://events.luxinnovation.lu/e/european-defence-fund-and-agile-info-day",
+  "source_name": "Luxinnovation",
+  "source_url": "https://events.luxinnovation.lu/e/european-defence-fund-and-agile-info-day",
+  "es": {
+    "title": "Jornada informativa sobre el Fondo Europeo de Defensa y AGILE",
+    "summary": "Una sesión de tarde en Belval sobre dos instrumentos de financiación de la UE en defensa para 2027: el programa de trabajo del Fondo Europeo de Defensa y el nuevo piloto AGILE.",
+    "details": [
+      "Luxinnovation invita a las empresas del sector de la defensa a la sesión, que va de 13:00 a 18:30. Trata los criterios de elegibilidad y el calendario del programa de trabajo 2027 del EDF, que financia proyectos colaborativos y transfronterizos de investigación y desarrollo en defensa realizados por consorcios de varios Estados miembros de la UE o países asociados al EDF.",
+      "La segunda parte presenta AGILE, un piloto de 115 millones de euros dirigido a startups, pymes y scale-ups para que las tecnologías de defensa innovadoras lleguen antes a uso operativo. Se espera que financie unos 20 a 30 proyectos, con hasta el 100% de los costes subvencionables y un plazo hasta la firma de unos cuatro meses, y se prevé su lanzamiento en 2027."
+    ],
+    "why": "AGILE es nuevo y está pensado para empresas pequeñas, así que conocer pronto sus reglas de elegibilidad es valioso para las startups de doble uso para las que un gran consorcio del EDF es una meta exigente. Combinarlo con la sesión del EDF ayuda a decidir si unirse a un gran consorcio, presentarse en solitario a AGILE o prepararse para ambos.",
+    "tags": [
+      "Fondo Europeo de Defensa",
+      "AGILE",
+      "Defensa",
+      "Pymes"
+    ],
+    "location": "Halle des Poches à Fonte, Esch-Belval (Luxemburgo)"
+  }
+}

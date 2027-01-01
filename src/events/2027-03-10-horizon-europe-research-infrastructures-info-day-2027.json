@@ -1,0 +1,44 @@
+{
+  "slug": "horizon-europe-research-infrastructures-info-day-2027",
+  "title": "Horizon Europe Research Infrastructures info day",
+  "start": "2027-03-10",
+  "end": "2027-03-10",
+  "type": "info-day",
+  "programme": "horizon-europe",
+  "mode": "online",
+  "city": "",
+  "location": "Online",
+  "organiser": "European Commission, Directorate-General for Research and Innovation",
+  "status": "scheduled",
+  "summary": "An online morning session for potential applicants to the 2027 calls of the Horizon Europe Research Infrastructures work programme 2026-2027.",
+  "details": [
+    "The info day, streamed from 09:30 to 13:00, presents the funding opportunities under the four destinations of the 2027 calls: INFRADEV, INFRAEOSC, INFRASERV and INFRATECH. INFRANET is not covered, as its 2027 activities run through a specific grant agreement under an existing framework partnership rather than a competitive call.",
+    "This year the session also covers three research infrastructure topics of the Horizontal Activities bridging actions call (HORIZON-BRIDGING-2027-03), including the resilience of critical data repositories for the life sciences and access to research infrastructure services for research and innovation that addresses industry needs."
+  ],
+  "why": "Research infrastructure calls are mostly led by research organisations, but the services and technology destinations also matter to industrial suppliers and users. The bridging topic on industry needs is a direct entry point for firms that want to use or co-develop infrastructure services.",
+  "tags": [
+    "Research infrastructures",
+    "Horizon Europe",
+    "EOSC",
+    "Info day"
+  ],
+  "registration_url": "https://research-and-innovation.ec.europa.eu/events/upcoming-events/horizon-europe-research-infrastructures-info-day-2027-03-10_en",
+  "source_name": "European Commission, Research and Innovation",
+  "source_url": "https://research-and-innovation.ec.europa.eu/events/upcoming-events/horizon-europe-research-infrastructures-info-day-2027-03-10_en",
+  "es": {
+    "title": "Jornada informativa de Infraestructuras de Investigación de Horizonte Europa",
+    "summary": "Una sesión de mañana en línea para los posibles solicitantes a las convocatorias 2027 del programa de trabajo 2026-2027 de Infraestructuras de Investigación de Horizonte Europa.",
+    "details": [
+      "La jornada, retransmitida de 09:30 a 13:00, presenta las oportunidades de financiación de los cuatro destinos de las convocatorias 2027: INFRADEV, INFRAEOSC, INFRASERV e INFRATECH. INFRANET no se trata, porque sus actividades de 2027 se ejecutan mediante un acuerdo de subvención específico dentro de una asociación marco existente y no mediante una convocatoria competitiva.",
+      "Este año la sesión también incluye tres temas sobre infraestructuras de investigación de la convocatoria de acciones puente de las Actividades Horizontales (HORIZON-BRIDGING-2027-03), entre ellos la resiliencia de los repositorios de datos críticos para las ciencias de la vida y el acceso a servicios de infraestructuras de investigación para una I+i que responda a necesidades de la industria."
+    ],
+    "why": "Las convocatorias de infraestructuras de investigación suelen estar lideradas por organismos de investigación, pero los destinos de servicios y tecnología también interesan a proveedores y usuarios industriales. El tema puente sobre necesidades de la industria es una puerta de entrada directa para empresas que quieran usar o codesarrollar servicios de infraestructuras.",
+    "tags": [
+      "Infraestructuras de investigación",
+      "Horizonte Europa",
+      "EOSC",
+      "Jornada informativa"
+    ],
+    "location": "En línea"
+  }
+}

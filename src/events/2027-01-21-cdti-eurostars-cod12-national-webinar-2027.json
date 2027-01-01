@@ -1,0 +1,46 @@
+{
+  "slug": "cdti-eurostars-cod12-national-webinar-2027",
+  "title": "CDTI national webinar on the Eurostars-3 cut-off closing 4 March 2027 (CoD12)",
+  "start": "2027-01-21",
+  "end": "2027-01-21",
+  "type": "webinar",
+  "programme": "other",
+  "mode": "online",
+  "city": "Online",
+  "location": "Online",
+  "organiser": "CDTI",
+  "summary": "CDTI's national guidance webinar for innovative SMEs preparing Eurostars proposals for the twelfth cut-off, which closes on 4 March 2027.",
+  "details": [
+    "The webinar covers the national eligibility and funding requirements, the support services of the Enterprise Europe Network and points to consider when preparing a competitive proposal. Registration is at the end of the event page on the CDTI events portal.",
+    "The same page lists two other webinars for applicants: an international Eureka webinar on 14 January 2027 on international eligibility rules, proposal preparation and the application platform, and a session organised by the Latvian agency on 18 January 2027 on writing a Eurostars proposal."
+  ],
+  "why": "Eurostars funds international R&D projects led by innovative SMEs, and Spanish participants are funded under national rules, so hearing CDTI's conditions before the March cut-off avoids surprises in the budget and eligibility sections.",
+  "tags": [
+    "Eurostars",
+    "Eureka",
+    "SMEs",
+    "International cooperation",
+    "CDTI"
+  ],
+  "registration_url": "https://eventos.cdti.es/agenda/webinario_eurostars_COD12",
+  "source_name": "CDTI events portal",
+  "source_url": "https://eventos.cdti.es/agenda/webinario_eurostars_COD12",
+  "status": "scheduled",
+  "es": {
+    "title": "Webinar nacional del CDTI sobre el corte de Eurostars-3 con cierre el 4 de marzo de 2027 (CoD12)",
+    "summary": "Webinar nacional de orientación del CDTI para pymes innovadoras que preparan propuestas de Eurostars para el duodécimo corte, que cierra el 4 de marzo de 2027.",
+    "details": [
+      "El webinar trata los requisitos nacionales de elegibilidad y financiación, los servicios de apoyo de la Enterprise Europe Network y los aspectos que hay que tener en cuenta para preparar una propuesta competitiva. La inscripción está al final de la página del evento en el portal de eventos del CDTI.",
+      "La misma página recoge otros dos webinars para solicitantes: un webinar internacional de Eureka el 14 de enero de 2027 sobre los requisitos internacionales de elegibilidad, la preparación de propuestas y la plataforma de solicitudes, y una sesión organizada por la agencia de Letonia el 18 de enero de 2027 sobre cómo redactar una propuesta de Eurostars."
+    ],
+    "why": "Eurostars financia proyectos internacionales de I+D liderados por pymes innovadoras, y los participantes españoles se financian con normas nacionales, así que conocer las condiciones del CDTI antes del corte de marzo evita sorpresas en las secciones de presupuesto y elegibilidad.",
+    "tags": [
+      "Eurostars",
+      "Eureka",
+      "Pymes",
+      "Cooperación internacional",
+      "CDTI"
+    ],
+    "location": "En línea"
+  }
+}
