@@ -32,6 +32,37 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 
 ---
 
+## Ullswater analysis: 34 Spanish organisations that fit the last CBE JU call
+URL: https://news.ullswaterinvestments.com/2027/01/ullswater-analysis-cbe-ju-2027-34-spanish-organisations/
+Date: 2027-01-02 · Category: Horizon Europe · Source: CBE JU – Annual Work Programme 2027 (https://www.cbe.europa.eu/system/files/2026-12/CBE%20JU-AWP-2027-publication.pdf)
+
+We matched the nine topics of the €117.7 million CBE JU 2027 call with Spanish technology: 34 organisations and the product or project behind each match.
+
+- Call: HORIZON-JU-CBE-2027 (Horizon Europe)
+- Budget: €117.7 million, nine topics, about 14 projects
+- Organisations named: 34, across all nine topics
+- Call opens: 15 April 2027
+- Deadline: 21 September 2027, 17:00 Brussels time
+- Info day and networking: 19–20 April 2027, Brussels (info day also online)
+
+Ullswater Investments has read the nine topics of the 2027 work programme of the Circular Bio-based Europe Joint Undertaking (CBE JU), its last call, and matched them with Spanish technology. This analysis names 34 Spanish organisations that could fit, and says which product or project supports each match.
+These are suggestions by Ullswater based on public information. The organisations have not been contacted about this call, and a mention does not imply interest or endorsement. Eligibility is decided by CBE JU.
+Wastewater and sludge (IA-02, €13m): Aqualia, coordinator of DEEP PURPLE, whose ANPHORA technology treats wastewater with purple phototrophic bacteria at a plant opened in Badajoz in May 2026; Fertinagro Biotech, a partner in MANUREFINERY and LANDFEED, with a plant in Huelva that makes waste products soluble for use as fertiliser; Biomasa Peninsular, which runs five recycling centres with a capacity of 140,000 tonnes a year; Aeris, which designs and builds its own systems to treat and recover effluents; and Fertiberia, with the production and sales network to bring a recovered fertiliser to market.
+Microalgae and phototrophic bacteria flagship (IAFlag-01, €19m): Aqualia again, because the topic names phototrophic bacteria; Biorizon Biotech, which sells microalgae-based biostimulants and grows microalgae in Almería; Algemy Ingredients, a partner in ALGANOVA, which extracts ingredients from microalgae; and Bionet, a Murcia manufacturer of bioreactors from laboratory to industrial scale.
+Bio-based chemicals flagship (IAFlag-02, €19m): Catalyxx, coordinator of the RENEWCHEM flagship, which turns bioethanol into butanol, hexanol and octanol; PERSEO Biotechnology, which produces bioethanol from organic waste in L'Alcúdia and works on bio-based solvents in SOLRESS; and Natac, coordinator of the SUSTAINEXT flagship biorefinery in Hervás, Extremadura.
+Bio-based materials flagship (IAFlag-03, €19m): ACCIONA Construcción, a partner in BIOS MATER and ECOFUNC, which will install bio-based panels in real buildings; Indresmat, a partner in HIBISCUS, maker of bio-based polyurethane window profiles and insulation foams; Honext Material, whose cellulose fibre boards are being scaled up with the German group WEPA and European Investment Bank financing; Tecnopackaging, which develops bio-based compounds in BIOS MATER; Cellmat Technologies, a foam specialist in HIBISCUS; Ercros, with its own PHA and PLA bioplastics; and Ence, which has developed road bitumen with Kraft lignin.
+Industrial crops and agroforestry (IA-01, €13m): Moses Productos, coordinator of CHIHIRO, which makes rubber and elastomers from guayule; BioCircular Fiber, which is building a hemp fibre plant near Seville with supply agreements with four Andalusian farming associations; Idener, coordinator of pHYBi, on industrial crops grown on degraded soils; and Camelina Company España, which breeds camelina and grows it with contract farmers.
+Circular bio-based textiles (IA-03, €13m): Textil Santanderina, which already weaves lyocell and hemp and uses bio-based stabilisers in bleaching; BioCircular Fiber, whose short hemp fibre is designed to run on cotton machinery; Pyratex, which makes knitted fabrics from seaweed and other plant fibres; and EvoEnzyme, whose engineered enzymes have textile and polyester-degradation uses.
+Replacing substances of concern (IA-04, €13m): Foresa Technologies, a partner in LIGNICOAT, which formulates wood adhesives from lignin, tannins and soy and tests them in its own board pilot plant; Garnica, a partner in SUSPENSE, where new bio-adhesives are tested in its poplar plywood; and Barpimo Coatings, also in LIGNICOAT, a maker of wood and metal coatings with its own resin plant.
+Electrical, electronic and energy materials (RIA-01, €7.5m): Tecnalia, a partner in BIOPYRANIA, which develops forest-based polymers for electric vehicles and green hydrogen; Bihar Batteries, a sodium-ion battery company that aims to use hard carbon made from wood; and CIC energiGUNE, which develops battery cells with Bihar.
+Future value chains (CSA-01, €1.2m): the Food+i cluster, a partner in COPILOT, the European database of open-access pilot plants; Corporación Tecnológica de Andalucía (CTA), which coordinates the Andalusian hub of BioINSouth; and BIOPLAT, the Spanish biomass technology platform and a partner in SUSTAINEXT.
+Three points shape the consortium. It needs at least three independent entities from three countries. Companies receive up to 60% of eligible costs in the seven innovation actions, and non-profit entities up to 100%. And evaluators look at the in-kind contribution of private members, set at 20% of project costs in flagships, 15% in other innovation actions and 5% in the research action, so members of the Bio-based Industries Consortium (BIC) matter in every proposal except the coordination action.
+Competition will be strong. In the 2025 call, CBE JU received 248 proposals and selected 24. The 2027 work programme expects to fund about 14 projects. The call opens on 15 April 2027 and closes on 21 September 2027.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Spain has already coordinated flagships and large demonstrations in this programme, so the question is not whether there is technology, but who leads, who invests and who buys the product. We see two gaps worth filling: a Spanish fibre producer for the textile topic, and an agroforestry value chain, for which we have not yet found a clear Spanish candidate. If your organisation is on this list, or should be, talk to our team before the networking day in April.
+
+---
+
 ## Who could join the €225m 6G call? 626 names in 36 countries
 URL: https://news.ullswaterinvestments.com/2027/01/6g-call-2027-company-fit-directory/
 Date: 2027-01-02 · Category: Digital & AI · Source: SNS JU – Research and Innovation Work Programme 2027 (https://smart-networks.europa.eu/wp-content/uploads/2026/12/20261215_sns_ri_wp2027_final.pdf)
@@ -492,7 +523,7 @@ The Circular Bio-based Europe Joint Undertaking's 2027 work programme offers €
 - Info day and networking: 19–20 April 2027, Brussels (info day also online)
 
 The Circular Bio-based Europe Joint Undertaking (CBE JU) announced on 16 December 2026 that its 2027 work programme, its last call for proposals, will provide €117.7 million for projects that advance sustainable and competitive bio-based solutions. The call targets clean and resource-efficient biorefineries able to scale up the production of bio-based chemicals and materials, and several topics aim to unlock alternative feedstock and bio-based residues for products critical to EU autonomy and resilience.
-The nine topics span four project types. Three Flagship Innovation Actions at TRL 8 receive €19 million each: microalgae, cyanobacteria and phototrophic bacteria biorefineries; safe and sustainable by design (SSbD) bio-based chemicals; and SSbD bio-based materials for EU bioeconomy lead markets. Four Innovation Actions at TRL 6-7 receive €13 million each, covering industrial crops and agroforestry value chains, wastewater and sludge valorisation, circular bio-based textiles, and bio-based substitutes for substances of concern. A Research and Innovation Action at TRL 5 on bio-based solutions for electric, electronic and energy systems has €7.5 million, and a Coordination and Support Action on future value chains has €1.2 million.
+The nine topics span four project types. Three Flagship Innovation Actions at TRL 8 receive €19 million each: microalgae, cyanobacteria and phototrophic bacteria biorefineries; safe and sustainable by design (SSbD) bio-based chemicals; and SSbD bio-based materials for EU bioeconomy lead markets. Four Innovation Actions at TRL 6-7 receive €13 million each, covering industrial crops and agroforestry value chains, wastewater and sludge valorisation, circular bio-based textiles, and bio-based substitutes for substances of concern. A Research and Innovation Action ending at TRL 4-5 on bio-based solutions for electric, electronic and energy systems has €7.5 million, and a Coordination and Support Action on future value chains has €1.2 million.
 The call opens on 15 April 2027 and closes on 21 September 2027. The CBE JU Info Day 2027 takes place on 19 April in Brussels and online, followed on 20 April by a networking day of pre-arranged meetings in Brussels; registration for in-person attendance opens in January 2027 through the CBE JU networking platform.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: as the final CBE JU call, this is the last round of this partnership for bio-based industry consortia, and the flagship topics in particular call for an industrial lead ready to build or scale a first-of-a-kind plant. The September deadline leaves time, but flagships need feedstock suppliers, technology providers and off-takers committed early, so April's networking day is best used to close gaps rather than to start looking for partners. Companies in chemicals, materials, textiles, water treatment or electronics that could switch to bio-based inputs should check which of the nine topics matches their maturity level.
@@ -1034,25 +1065,5 @@ Spain's Ministry of Industry and Tourism has published Order ITU/1291/2026, the 
 SMEs will be able to receive up to €45,000 per call, covering up to 80% of eligible costs. Three types of service are eligible: testing and experimentation, such as proofs of concept, prototypes and pilot demonstrations; training linked to the technology being adopted; and support to access innovation ecosystems in other regions. Grants are awarded competitively. Companies must choose a provider on the PADIH platform and obtain an offer before applying, and payment comes after the services are delivered and justified.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: PADIH is one of the simplest ways for an SME to test AI, data or other advanced digital technologies with expert support. Companies should contact their regional EDIH now to scope a service and obtain an offer, so they are ready when the first call opens.
-
----
-
-## MOVES Red de Recarga: €149.85m for light and heavy EV charging on Spain's roads
-URL: https://news.ullswaterinvestments.com/2026/12/spain-moves-charging-network-150-million-light-heavy-vehicles/
-Date: 2026-12-02 · Category: Climate & Energy · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-asigna-casi-150-millones-en-ayudas-a-la-movilidad-elec.html)
-
-MITECO approves €149.85 million, which may be ERDF co-funded, for a new IDAE programme covering charging stations for light vehicles on the TEN-T and, for the first time, heavy vehicles.
-
-- Programme: MOVES Red de Recarga (successor to MOVES Corredores de Recarga)
-- Budget: €149.85 million
-- Fund: ERDF 2021–2027 Multi-Regional Programme (co-financing possible)
-- Managing body: IDAE, as ERDF intermediate body
-- Scope: Light vehicles on the TEN-T road network; heavy vehicles on the core or comprehensive network, urban nodes and safe parking areas
-- Consultation: Draft bases and call open until 22 December 2026
-
-Spain's Ministry for the Ecological Transition has approved €149.85 million for MOVES Red de Recarga, the successor to the MOVES Corredores de Recarga programme resolved in June. The draft regulatory bases and first call are in public consultation until 22 December 2026. The funds may be co-financed by the European Regional Development Fund, with IDAE acting as intermediate body of the 2021–2027 Multi-Regional Programme.
-The main novelty is support for heavy-vehicle charging, which the previous programme did not cover. Stations for light vehicles must be on the trans-European transport network (TEN-T). Heavy-vehicle stations may be on the core or comprehensive network, in urban nodes or in safe and secure parking areas. Sections where the targets of the EU Alternative Fuels Infrastructure Regulation (AFIR) are not yet met will be prioritised, but this is not an eligibility condition.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: charge-point operators, logistics companies and owners of truck parking areas now have a dedicated line for heavy-vehicle charging. Mapping AFIR gaps on the corridors they serve will help them score well once the call opens.
 
 ---
