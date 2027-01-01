@@ -1,5 +1,37 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## Ullswater analysis: 25 Spanish organisations that fit the EDF 2027 calls
+URL: https://news.ullswaterinvestments.com/2027/01/ullswater-analysis-european-defence-fund-2027-25-spanish-organisations/
+Date: 2027-01-02 · Category: EIC, Defence & Equity · Source: European Commission – EDF Work Programme 2027 (https://defence-industry-space.ec.europa.eu/edf-work-programme-2027_en)
+
+We matched the 29 topics of the European Defence Fund 2027 with Spanish technology: 25 organisations, 21 topics and the product or project behind each match.
+
+- Programme: European Defence Fund (EDF), Work Programme 2027
+- Calls and topics: 8 calls, 29 topics
+- Budget for the topics: €995 million
+- Organisations named: 25, across 21 topics
+- Opening and deadlines: Not yet published
+- EU info day and matchmaking: 9–11 February 2027, Brussels and online
+
+Ullswater Investments has read the 29 topics of the European Defence Fund 2027 work programme and matched them with Spanish technology. This analysis names 25 Spanish organisations that could fit 21 of the topics, and says which product or project supports each match.
+These are suggestions by Ullswater based on public information. The organisations have not been contacted about this call, and a mention does not imply interest or endorsement. Eligibility, including ownership and control, is decided by the European Commission.
+Mine countermeasures toolbox (UWW-EMCMTB, €55m): SAES, which is developing and sea-testing a multi-influence minesweeping system in E=MCM, the EDF project that precedes this topic; and IQUA Robotics, whose SPARUS II underwater vehicle ran 16 mine-hunting exercises with the Spanish Navy's mine countermeasures group at REPMUS 26.
+Naval surveillance and engagement (NAVAL-NCSE, €110m): Navantia, a partner in E-NACSOS, the 2022 project on naval collaborative surveillance, and coordinator of E-DOMINION, which covers the digital ship and the naval combat cloud.
+Unmanned ground systems and patient evacuation (GROUND-MUGS, €40m; MCBRN-APE, €30m): EM&E Group, a partner in iMUGS2, whose new Aunav Mule vehicle is presented for logistics and medical evacuation; and Edair Technologies, coordinator of U-HARRIER, a heavy-lift drone designed to carry up to 300 kg.
+Drone swarms and long-range drones (DIGIT-SUCAP, €21m; DIGIT-SUCAO, €7m; GROUND-LORDAMM, €44m): UAV Navigation (Grupo Oesía), which demonstrated coordinated swarm flight with Primoco in 2025 and makes autopilots for GNSS-denied navigation; CATEC, which runs the ATLAS flight test centres in Jaén, with segregated airspace; Embention, maker of the Veronte KAI flight controller and a partner in SKYRAPTOR; and Instalaza, a partner in D-STORM. Both projects won funding for drone-based munitions in 2025.
+Cyber (CYBER-CSA and CYBER-CIWT, €25m each): Indra, coordinator of ECYSAP EYE, the project that won the previous topic on cyber situational awareness, and of ECC2, the European cyber command and control system; GMV, a partner in ECC2; S2 Grupo, whose GLORIA platform is the basis of the security operations centres contracted for the Spanish Army, Navy and Air and Space Force; and Multiverse Computing, coordinator of AI-Shield, a private large language model for defence.
+Communications, sensors and missiles (C4ISR-FMC, €25m; C4ISR-AIMA, €60m; SENS-CDS, €45m; AIR-AAM, €44m): Integrasys, coordinator of 5G4Def, on satellite 5G for defence; TTI Norte, which built a phased array antenna for Galileo; Indra, coordinator of the SHIMBAD multiband radar project and a partner in the EISNET sensor network; and Sener, a partner in BEAST, the concept study for a European short-range missile.
+Space and quantum sensing (SPACE-RSS, €50m; SENS-AQS, €25m): PLD Space, developer of the MIURA 5 small-satellite launcher, offered with a rapid call-up service; and GeoNumerics, coordinator of Q-SiNG, a quantum-based navigator whose demonstrator was tested at sea in October 2026.
+Manufacturing, simulation and SME research (MATCOMP-AM, €15m; SIMTRAIN-MSSI, €35m; SMERO-NT, €50m): DLyte Chemicals, coordinator of R3DSurfin, on finishing 3D-printed metal parts for military use; Meltio, maker of metal 3D printers used to produce and repair parts; Virtualware, whose VIROO platform trains military medical staff; and Simidea, coordinator of PRIORITY, on materials that reduce submarine signatures.
+CBRN, camouflage and tactical transport (MCBRN-FCS, €15m; MATCOMP-AC, €15m; PROTMOB-FMTC, €30m): IBATECH, which integrates chemical, biological, radiological and nuclear sensors with decision-support software; the Public University of Navarre, the Spanish member of ACROSS, the current project on adaptive camouflage; and CT Ingenieros, a partner in FASETT2, the concept study for a European tactical cargo aircraft.
+Spain starts from a strong position. Spanish entities take part in 42 of the 59 projects selected in the 2025 calls and coordinate 10 of them, according to the consultancy Opina 360.
+Three rules shape the consortium. Most calls need at least three entities from three countries; the disruptive technology calls accept two from two. Recipients must not be controlled from a non-associated third country, unless their own government approves guarantees. And research is funded at 100%, while development depends on the activity: prototyping starts at 20% of eligible costs and cannot exceed 55%, even with bonuses.
+The work programme gives no opening dates or deadlines. Applicants should check the EU Funding & Tenders Portal. The Commission's European Defence Days, with an information day and matchmaking, take place in Brussels and online from 9 to 11 February 2027.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: many 2027 topics continue work that an existing consortium has already started, so the first step is to talk to that consortium, not to write a proposal. The best openings are for specialised companies with a proven product that the current partners lack. If your organisation is on this list, or should be, talk to our team while roles are still open.
+
+---
+
 ## Who could join the €225m 6G call? 626 names in 36 countries
 URL: https://news.ullswaterinvestments.com/2027/01/6g-call-2027-company-fit-directory/
 Date: 2027-01-02 · Category: Digital & AI · Source: SNS JU – Research and Innovation Work Programme 2027 (https://smart-networks.europa.eu/wp-content/uploads/2026/12/20261215_sns_ri_wp2027_final.pdf)
@@ -407,7 +439,7 @@ Why it matters (Ullswater Investments analysis): Ullswater Investments analysis:
 URL: https://news.ullswaterinvestments.com/2026/12/european-defence-fund-2027-work-programme-1-billion-29-topics/
 Date: 2026-12-16 · Category: EIC, Defence & Equity · Source: European Commission – Defence Industry and Space (https://defence-industry-space.ec.europa.eu/commission-adopted-edf-work-programme-2027-2026-12-16_en)
 
-The Commission has adopted the final annual EDF work programme, with 29 topics, a higher SME bonus and up to 100% funding for testing and certification.
+The Commission has adopted the final annual EDF work programme, with 29 topics, a higher SME bonus and up to 100% funding, bonuses included, for testing and certification.
 
 - Programme: European Defence Fund (EDF), Work Programme 2027
 - Budget: €1 billion
@@ -418,7 +450,7 @@ The Commission has adopted the final annual EDF work programme, with 29 topics, 
 
 The European Commission has adopted the 2027 work programme of the European Defence Fund, the last annual programme of the current fund. It sets aside €1 billion for collaborative defence research and development across 29 topics, 12 of them focused on research and 17 on development. Since 2021 the fund has backed 288 projects worth about €5 billion.
 Almost half of the money goes to major defence capabilities. The areas named include naval surveillance and engagement, mine countermeasures, responsive space systems, air and missile defence, air-to-air missiles, AI-based multipurpose apertures and transceivers, and affordable drone-based munitions. Around 19% is reserved for the EU Defence Innovation Scheme (EUDIS). That share includes about 8% of the total budget for disruptive technologies and about 5% for an open call aimed at SMEs and research organisations. Two Defence Hackathons are also planned for 2027.
-The funding rules change too, following the Defence Readiness Omnibus adopted on 21 October 2026. The SME bonus goes up from 5% to 10%, and testing, qualification and certification can be funded at up to 100% of eligible costs. Projects may adapt results from other EU programmes to defence use, an approach known as spin-in: it is optional for all topics and mandatory for two. Funding for third parties stays optional.
+The funding rules change too, following the Defence Readiness Omnibus adopted on 21 October 2026. The SME bonus goes up from 5% to 10%, and testing, qualification and certification can be funded at up to 100% of eligible costs. That is the ceiling once bonuses are added: the baseline is up to 65% for testing and up to 90% for qualification and certification. Projects may adapt results from other EU programmes to defence use, an approach known as spin-in: it is optional for all topics and mandatory for two. Funding for third parties stays optional.
 All topics except the one on organising a technological challenge contribute to the Strategic Technologies for Europe Platform (STEP), so high-quality proposals can receive a STEP Seal. The announcement does not give opening dates or deadlines for the calls; applicants should check the work programme and the EU Funding & Tenders Portal.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the changes improve the case for smaller companies. A larger SME bonus gives consortium leaders a reason to bring in specialised SMEs with a real share of the work, and fuller funding for testing and certification eases one of the costliest steps for a technology supplier. Companies with results from civil programmes such as Horizon Europe should look at the spin-in option, which gives dual-use technology a clearer way into defence projects. Because this is the last annual programme of the current fund, it is worth choosing a topic and contacting potential coordinators now rather than waiting for the portal to open. The STEP Seal is an extra reason to aim for a strong score, even if the EDF budget runs out.
@@ -1022,25 +1054,5 @@ Spain's Ministry for the Ecological Transition has approved €149.85 million fo
 The main novelty is support for heavy-vehicle charging, which the previous programme did not cover. Stations for light vehicles must be on the trans-European transport network (TEN-T). Heavy-vehicle stations may be on the core or comprehensive network, in urban nodes or in safe and secure parking areas. Sections where the targets of the EU Alternative Fuels Infrastructure Regulation (AFIR) are not yet met will be prioritised, but this is not an eligibility condition.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: charge-point operators, logistics companies and owners of truck parking areas now have a dedicated line for heavy-vehicle charging. Mapping AFIR gaps on the corridors they serve will help them score well once the call opens.
-
----
-
-## INNOVAE Municipios: €50m for innovative municipal energy-efficiency projects
-URL: https://news.ullswaterinvestments.com/2026/12/spain-innovae-municipios-50-million-municipal-energy-efficiency/
-Date: 2026-12-02 · Category: Climate & Energy · Source: Ministry for the Ecological Transition (MITECO) (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-ultima-una-linea-de-ayudas-a-proyectos-singulares-de-e.html)
-
-IDAE prepares a first call funded by the National Energy Efficiency Fund, with grants of up to €3 million for projects of at least €1 million in municipal buildings and infrastructure.
-
-- Programme: INNOVAE Municipios (first call)
-- Budget: €50 million
-- Fund: National Energy Efficiency Fund (FNEE), 2026 action plan
-- Beneficiaries: Town councils, local public-sector bodies and energy service companies working on municipal facilities
-- Projects: Minimum €1 million eligible cost; grant up to €3 million; works within 24 months
-- Consultation: Open until 22 December 2026
-
-Spain's Ministry for the Ecological Transition has put out for consultation INNOVAE Municipios, a first €50 million call for innovative energy-efficiency projects led by municipalities. It is funded by the National Energy Efficiency Fund (FNEE) and managed by IDAE. Comments on the draft can be sent until 22 December 2026.
-The call will fund the energy-efficient refurbishment and modernisation of municipal buildings, installations and infrastructure, smart technologies for monitoring, automation and optimisation, and innovative solutions for flexible demand management. Projects must have eligible costs of at least €1 million and can receive non-repayable grants of up to €3 million, awarded competitively. They must show final energy savings and are rated on innovation and replicability. Projects in areas facing depopulation or in just transition areas get extra points. Works must be completed within 24 months.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: the €1 million threshold points to medium and large municipalities, or to groups of facilities bundled into one project. Councils and energy service companies should use the consultation period to prepare technical studies, because projects with measured baselines will be faster to submit.
 
 ---
