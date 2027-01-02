@@ -31,7 +31,7 @@
     ],
     [
       "The study",
-      "48 pages, in English, free PDF download"
+      "48 pages, in English and Spanish, free PDF download"
     ]
   ],
   "body": [
@@ -102,7 +102,7 @@
       ],
       [
         "El estudio",
-        "48 páginas, en inglés, PDF de descarga gratuita"
+        "49 páginas, en español y en inglés, PDF de descarga gratuita"
       ]
     ],
     "body": [
@@ -131,6 +131,7 @@
       "Inteligencia artificial",
       "Búsqueda de socios"
     ],
-    "action_label": "Descargar el estudio (PDF en inglés, 48 páginas)"
+    "action_label": "Descargar el estudio (PDF, 49 páginas)",
+    "action_url": "https://news.ullswaterinvestments.com/assets/Ullswater_SNS-JU-2027_Estudio.pdf"
   }
 }

@@ -96,7 +96,7 @@
    ]
   ],
   "body": [
-   "Ullswater Investments ha publicado un directorio abierto de empresas y organizaciones que podrían participar en la convocatoria de 2027 de la Empresa Común de Redes y Servicios Inteligentes (SNS JU). Reúne 625 nombres de 36 países y permite buscar por tema, país o producto. Está en inglés.",
+   "Ullswater Investments ha publicado un directorio abierto de empresas y organizaciones que podrían participar en la convocatoria de 2027 de la Empresa Común de Redes y Servicios Inteligentes (SNS JU). Reúne 625 nombres de 36 países y permite buscar por tema, país o producto. Está disponible en español y en inglés.",
    "De 304 de ellas, el directorio relaciona un producto o una trayectoria con lo que pide el tema y propone qué podrían aportar. Otras 321 encajan por capacidad: figuran en una lista del sector, como los miembros de ETSI, O-RAN ALLIANCE, 6G-IA o la asociación de fotónica EPIC, y su especialidad coincide con un tema.",
    "Los temas van desde la fábrica inteligente, las redes por satélite y la detección de drones hasta la seguridad poscuántica, los enlaces ópticos para centros de datos de IA y los chips de radio. Quedan fuera los dos temas de coordinación, porque no financian tecnología.",
    "Cada tema muestra solo nombres de países que sus reglas admiten. Las empresas con sede en Japón, Corea del Sur, Canadá o el Reino Unido pueden optar a cualquiera de ellos, porque esos países están asociados a Horizonte Europa. Las de Estados Unidos aparecen solo en los siete temas de investigación abiertos a países de la OCDE, y las taiwanesas solo en el de cooperación con Taiwán. El control desde otro país puede excluir a un candidato.",
@@ -111,6 +111,7 @@
    "Formación de consorcios",
    "Telecomunicaciones"
   ],
-  "action_label": "Abrir el directorio de empresas"
+  "action_label": "Abrir el directorio de empresas",
+  "action_url": "https://news.ullswaterinvestments.com/assets/convocatoria-6g-2027-directorio-empresas.html"
  }
 }
