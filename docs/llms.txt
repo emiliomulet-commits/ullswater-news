@@ -41,6 +41,7 @@ Key facts:
 
 ## Latest articles
 
+- [Ullswater analysis: 34 organisations that fit Horizon Europe’s €184m transport and battery calls](https://news.ullswaterinvestments.com/2027/01/ullswater-analysis-horizon-europe-cluster-5-2027-34-organisations/) (2027-01-02): We matched the 13 topics of the 2027 calls with real companies and technology: 32 Spanish and 2 Belgian organisations, and the product or project behind each match.
 - [Ullswater analysis: 25 Spanish organisations that fit the EDF 2027 calls](https://news.ullswaterinvestments.com/2027/01/ullswater-analysis-european-defence-fund-2027-25-spanish-organisations/) (2027-01-02): We matched the 29 topics of the European Defence Fund 2027 with Spanish technology: 25 organisations, 21 topics and the product or project behind each match.
 - [Ullswater analysis: 34 Spanish organisations that fit the last CBE JU call](https://news.ullswaterinvestments.com/2027/01/ullswater-analysis-cbe-ju-2027-34-spanish-organisations/) (2027-01-02): We matched the nine topics of the €117.7 million CBE JU 2027 call with Spanish technology: 34 organisations and the product or project behind each match.
 - [Who could join the €225m 6G call? 625 names in 36 countries](https://news.ullswaterinvestments.com/2027/01/6g-call-2027-company-fit-directory/) (2027-01-02): Our free directory lists 625 manufacturers, users and research centres that could fit the SNS JU 2027 topics. For 304 of them it explains why.
@@ -90,7 +91,6 @@ Key facts:
 - [Spain's technology sovereignty decree raises the innovation tax credit to 15%](https://news.ullswaterinvestments.com/2026/12/spain-technology-sovereignty-decree-innovation-tax-credit-15/) (2026-12-02): A royal decree-law creates national interest centres for technology sovereignty and improves tax and social security incentives for company R&D and innovation.
 - [Spain's R&D spending tops €25 billion for the first time](https://news.ullswaterinvestments.com/2026/12/spain-rd-spending-2025-record-25-billion/) (2026-12-02): INE figures show R&D spending rose 5.8% to a record €25,321 million in 2025, with R&D intensity steady at 1.5% of GDP.
 - [Spain awards €56m in ERDF funding to three energy-storage projects in Granada](https://news.ullswaterinvestments.com/2026/12/spain-pinalm-56-million-erdf-storage-granada/) (2026-12-02): Budget freed by two withdrawals goes to waiting-list projects under PINALM, which has now allocated €826 million to 130 storage projects.
-- [Spain sets rules for new PADIH grants: up to €45,000 per SME for EDIH services](https://news.ullswaterinvestments.com/2026/12/spain-padih-edih-sme-innovation-services-45000/) (2026-12-02): Order ITU/1291/2026 lets SMEs buy testing, training and ecosystem-access services from European Digital Innovation Hubs, with grants of up to 80% of costs.
 
 ## Optional
 

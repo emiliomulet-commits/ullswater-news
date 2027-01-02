@@ -1,5 +1,41 @@
 # EU Funding News · Ullswater Investments — full text of recent articles
 
+## Ullswater analysis: 34 organisations that fit Horizon Europe’s €184m transport and battery calls
+URL: https://news.ullswaterinvestments.com/2027/01/ullswater-analysis-horizon-europe-cluster-5-2027-34-organisations/
+Date: 2027-01-02 · Category: Horizon Europe · Source: Horizon Europe – Work Programme 2026-2027, Cluster 5 (https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-8-climate-energy-and-mobility_horizon-2026-2027_en.pdf)
+
+We matched the 13 topics of the 2027 calls with real companies and technology: 32 Spanish and 2 Belgian organisations, and the product or project behind each match.
+
+- Calls: HORIZON-CL5-2027-03 and HORIZON-CL5-2027-04-Two-Stage
+- Budget: €184 million, 13 topics, about 32 projects
+- Organisations named: 34, across all 13 topics
+- Deadline: 14 April 2027, 17:00 Brussels time
+- Second stage: 7 October 2027, 17:00 (topics D5-09 and D2-07)
+- Funding rate: 100% of costs for research; 70% for innovation (up to 100% for non-profits)
+
+Ullswater Investments has read the 13 topics in the two Cluster 5 calls and compared them with products on the market and with earlier European projects. This analysis names 34 organisations that could fit and explains why.
+These are Ullswater’s suggestions, based on public information. The organisations have not been contacted about these calls, and being listed does not imply interest, endorsement or eligibility. Product figures are those stated by each company.
+Cutting ship fuel use by 55% (D5-14, €6.5m, one project). What it asks for: Combine several measures on a real ship, with priority for vessels already in service. bound4blue: makes suction sails and launched a model for smaller vessels in December 2026. It was a partner in RETROFIT55, the most direct earlier project. Baleària: ferry operator with its own fleet between mainland Spain and the islands. It has already provided ships and data to the DT4GS and POSEIDON projects.
+Electric ships with longer range (D5-18, €20m, about two projects). What it asks for: Sail 150 nautical miles on batteries alone, with more than 5 MW of peak power and fast charging. Astilleros Gondán: is building three fully electric passenger catamarans for Sweden. Ingeteam: supplies marine converters, motors and generators. It says it has equipped more than 1,000 ships. Freire Shipyard: Vigo shipyard and partner in eWAVE, on high-voltage batteries for ships. Power Electronics: makes megawatt chargers and takes part in HARPOONERS, on electric ships.
+Autonomous vessels for short sea and rivers (D5-16, €15m, about two projects). What it asks for: Complete voyages with no crew on board, controlled from shore. Seafar (Belgium): controls ships from shore centres in Belgium, the Netherlands and Germany. It is in FOREMAST and WARRANT, which the topic asks applicants to build on. Astilleros Gondán: builder of the USV Challenger, a 27-metre uncrewed vessel. Zulu Associates (Belgium): is designing the ZULU MASS, an uncrewed cargo ship. It took part in AUTOSHIP and SEAMLESS.
+Impact of shipping on ecosystems (D5-17, €14m, about two projects). What it asks for: Effects of the new fuels and how to respond to leaks. H2SITE: makes equipment that turns ammonia into hydrogen on board and takes part in APOLO. Markleen: makes booms and skimmers for marine spills in Spain.
+Nuclear power for shipping (D5-15, €2m, one project). What it asks for: Roadmap, rules, safety and costs. It is a study, not a reactor. IDOM: compared reactors for a merchant ship in the Norwegian NuProShip project. Empresarios Agrupados Internacional: partner in SANE, on the safety of nuclear energy in non-electric uses. Ensa: makes reactor vessels and steam generators. It can bring the manufacturing view.
+Zero-emission coaches over long distances (D5-04, €13.5m, one project). What it asks for: At least five vehicles on routes averaging 500 km, in several countries. Irizar: makes a hydrogen coach with a stated range of up to 1,000 km and an electric intercity bus. Hispacold: makes climate control for electric buses. It was in LONGRUN, on long-distance transport.
+High-voltage trucks for megawatt charging (D5-05, €16m, about two projects). What it asks for: A powertrain above 800 V, tested in a vehicle. Jema Energy: develops converters for megawatt charging and is a partner in FLEXMCS. Power Electronics: equipped the Mercavalència truck charging hub with 2.5 MW in 2026. Irizar e-mobility: makes its own electric truck, the ie truck. It took part in NextETRUCK.
+Electric vehicle fires in car parks (D5-06, €8m, one project). What it asks for: A European database, detection, extinguishing and firefighting protocols. CESVIMAP (MAPFRE): test centre for electric vehicles and batteries. It is a partner in SOCRATES, the most direct earlier project.
+Data-driven circular economy for electric vehicles (D5-03, €24m, about four projects). What it asks for: A digital vehicle passport and tracking of motors and electronics. Ficosa: makes battery management systems and on-board chargers. It is in iBattMan. BeePlanet Factory: gives batteries a second life and takes part in BASE, on the digital battery passport.
+Circular aircraft and additive manufacturing (D5-08, €5m, about two projects). What it asks for: Print, repair and recycle aircraft parts, with real cases. Meltio: wire-laser metal 3D printing, with an aerospace case alongside CATEC. Aernnova: makes aerostructures for Airbus and Embraer. It took part in GENEX, on composites. Egile: makes turbine parts with additive processes. It is in exFan. Aciturri Aeroengines: produces engine components, with in-house additive manufacturing.
+Quieter ultra-efficient aircraft (D5-09, €5m, about two projects, two stages). What it asks for: Predict and reduce noise from new engines, including in the cabin. Anotec Engineering: aircraft noise certification. It took part in NEEDED. ITP Aero: designs aircraft turbines and is in UNIFIED, part of Clean Aviation.
+Air quality and noise near airports (D5-20, €7m, about two projects). What it asks for: Measure at two airports and assess the effect on residents’ health. Kunak: makes air quality stations and has a published airport case. Anotec Engineering: its IBANET system combines noise, emissions and flight tracks. Aena: runs Spain’s main airports and took part in AVIATOR. Ingeniería Analítica: chemical analysis and a mobile laboratory. It was also in AVIATOR.
+Next-generation batteries (D2-07, €48m, about ten projects, two stages). What it asks for: Three areas: low cost, more than 500 Wh/kg or high power, and stationary storage. Basquevolt: states 402 Wh/kg for its lithium-metal cell and has partnered with Battera for aerospace uses. Polykey: synthesises and sells polymers for batteries. It was in SEATBELT and SALAMANDER. Cegasa Energía: makes zinc-air batteries and is working in HIPERZAB to make them rechargeable. Axter Aerospace: makes batteries for aviation and is a partner in MODABAT. Ferroglobe Innovation: part of the silicon producer Ferroglobe, it is a partner in DRY-SENSE, on batteries.
+Three countries. You need at least three independent entities from three countries, one of them in a Member State. For the topic on nuclear power for shipping, one is enough.
+Company control. Five innovation topics do not accept entities controlled from China: D5-03, D5-04, D5-05, D5-14 and D5-18. Check each partner’s ownership before signing.
+Blind first stage for batteries. In D2-07, the first proposal must not reveal who the partners are.
+
+Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: Spain has manufacturers for almost every technical role. What is missing most is end users: shipowners willing to provide a vessel, coach operators from several countries and car park managers. We also see gaps in extinguishing electric vehicle fires and in responding to ammonia and methanol leaks. If your organisation is on this list, or should be, talk to our team: the deadline is little more than three months away.
+
+---
+
 ## Ullswater analysis: 25 Spanish organisations that fit the EDF 2027 calls
 URL: https://news.ullswaterinvestments.com/2027/01/ullswater-analysis-european-defence-fund-2027-25-spanish-organisations/
 Date: 2027-01-02 · Category: EIC, Defence & Equity · Source: European Commission – EDF Work Programme 2027 (https://defence-industry-space.ec.europa.eu/edf-work-programme-2027_en)
@@ -1045,25 +1081,5 @@ Spain's Ministry for the Ecological Transition has awarded €56 million to thre
 With this round, PINALM has allocated €826 million to 130 storage projects, mostly hybrid plants, followed by stand-alone batteries, thermal storage and pumped hydro. Once built they will add 2.2 GW of power and 9.4 GWh of storage. The call drew more than 1,700 applications, which led the ministry to raise its initial €700 million budget by 17%. All projects must be completed by the end of 2029.
 
 Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: storage makes the grid more flexible and lets Spain integrate more renewable power. The waiting list shows that withdrawals can still free up funding, which projects ranked just below the cut-off in any call should keep in mind.
-
----
-
-## Spain sets rules for new PADIH grants: up to €45,000 per SME for EDIH services
-URL: https://news.ullswaterinvestments.com/2026/12/spain-padih-edih-sme-innovation-services-45000/
-Date: 2026-12-02 · Category: Digital & AI · Source: BOE – Order ITU/1291/2026 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25274)
-
-Order ITU/1291/2026 lets SMEs buy testing, training and ecosystem-access services from European Digital Innovation Hubs, with grants of up to 80% of costs.
-
-- Rules: Order ITU/1291/2026 (BOE, 1 December 2026), in force 2 December
-- Programme: PADIH – Programme to Support Digital Innovation Hubs
-- Beneficiaries: SMEs with an establishment in Spain
-- Grant: Up to €45,000 per SME per call, up to 80% of eligible costs
-- Services: Testing and experimentation, training, access to innovation ecosystems, provided by EDIH members
-- Manager: Fundación EOI (Ministry of Industry and Tourism); budget set by each call
-
-Spain's Ministry of Industry and Tourism has published Order ITU/1291/2026, the regulatory bases for a new round of the Programme to Support Digital Innovation Hubs (PADIH). The grants will partly fund the services that SMEs contract from entities belonging to a European Digital Innovation Hub (EDIH), the network co-funded by the Digital Europe programme. Spain has 25 EDIHs recognised by the EU. The order entered into force on 2 December; applications will open with future calls, which will set the budget.
-SMEs will be able to receive up to €45,000 per call, covering up to 80% of eligible costs. Three types of service are eligible: testing and experimentation, such as proofs of concept, prototypes and pilot demonstrations; training linked to the technology being adopted; and support to access innovation ecosystems in other regions. Grants are awarded competitively. Companies must choose a provider on the PADIH platform and obtain an offer before applying, and payment comes after the services are delivered and justified.
-
-Why it matters (Ullswater Investments analysis): Ullswater Investments analysis: PADIH is one of the simplest ways for an SME to test AI, data or other advanced digital technologies with expert support. Companies should contact their regional EDIH now to scope a service and obtain an offer, so they are ready when the first call opens.
 
 ---
