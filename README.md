@@ -47,6 +47,7 @@ and none of them is in the sitemap. The "Closing soon" table on the home page li
 
 Categories: `horizon-europe`, `digital-ai`, `eic-defence`, `research-policy`, `budget-policy`, `spain`, `climate-energy`, `health`.
 Optional: `"action": {"label": "Register for the info day", "url": "https://<official registration or application page>"}` adds a button with a direct link to the official registration/application form (only official pages; verify the link). Optional: `"updated": "YYYY-MM-DD"` when an article is corrected.
+Optional: `"body_html"` (also inside `"es"`): ready-made HTML with `h2`, `h3`, `ul` and links, shown on the page instead of `body`. Keep `body` as the plain-text version: it is still required and feeds `llms-full.txt`.
 
 2. Run `python3 src/build.py`.
 3. Commit and push. GitHub Pages republishes in about a minute.

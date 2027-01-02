@@ -391,6 +391,9 @@ def write(path, text):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(text, encoding="utf-8")
 
+RICH_CSS = ("<style>.body h2{font-size:24px;color:var(--navy);margin:36px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--gold)}"
+            ".body h3{font-size:19px;line-height:1.35;color:var(--navy);margin:26px 0 2px}.body .tm{font-size:14px;color:var(--muted);margin:0 0 8px}"
+            ".body ul{margin:0 0 18px;padding-left:20px}.body li{font-size:17px;margin:0 0 8px}.facts dd{overflow-wrap:anywhere}</style>")
 ACTIVE = set()
 HAS_VIDEOS = False
 DOSSIERS = []
@@ -408,6 +411,8 @@ def lang_pages(arts, vids, live):
         cat, catdesc = CAT(a["category"])
         facts = "".join(f"<dt>{E(k)}</dt><dd>{E(v)}</dd>" for k, v in F(a, "key_facts", []))
         body = "".join(f"<p>{E(p)}</p>" for p in F(a, "body"))
+        rich = F(a, "body_html")  # optional: trusted HTML (h2, h3, ul, links) shown instead of the plain paragraphs
+        if rich: body = rich
         related = [b for b in arts if b is not a and b["category"] == a["category"]][:3] or [b for b in arts if b is not a][:3]
         ld = [{
             "@context": "https://schema.org", "@type": "NewsArticle",
@@ -429,6 +434,7 @@ def lang_pages(arts, vids, live):
         head = (f'<meta property="article:published_time" content="{a["date"]}">'
                 f'<meta property="article:modified_time" content="{a["updated"]}">'
                 f'<meta property="article:section" content="{E(cat)}">')
+        if rich: head += RICH_CSS
         tags = "".join(f"<span>{E(t)}</span>" for t in F(a, "tags", []))
         why = f'<section class="why"><h2>{T("Why it matters")}</h2><p>{E(F(a, "why"))}</p></section>' if a.get("why") else ""
         act = a.get("action")  # optional {"label", "url"}: direct link to the official registration/application page
