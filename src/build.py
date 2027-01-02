@@ -138,7 +138,9 @@ a{color:var(--navy)}a:hover{color:var(--navy2)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 header.site{background:var(--navy);color:#fff}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
-.brand{color:#fff;text-decoration:none;font-weight:800;font-size:18px;letter-spacing:.01em}.brand span{color:var(--gold);font-weight:600}
+.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.01em}.brand img{display:block;width:212px;height:auto}.brand span{color:var(--gold);font-weight:600;font-size:16px;border-left:1px solid rgba(255,255,255,.35);padding-left:12px}
+header.site>.wrap{padding-top:12px;padding-bottom:10px}
+.mailbar{border-top:1px solid rgba(255,255,255,.14);font-size:13px}header.site .mailbar .wrap{min-height:0;padding-top:5px;padding-bottom:5px;justify-content:flex-end}.mailbar a{color:#fff;text-decoration:none}.mailbar a:hover{text-decoration:underline}.flogo{display:block;width:212px;height:auto;margin-bottom:12px}
 nav.cats{background:var(--navy2)}nav.cats .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:6px;padding-bottom:6px}
 nav.cats a{color:#dbe2f5;text-decoration:none;font-size:14px;padding:6px 10px;border-radius:6px;white-space:nowrap}
 nav.cats a:hover,nav.cats a[aria-current]{background:rgba(255,255,255,.12);color:#fff}
@@ -179,7 +181,7 @@ article.post{max-width:760px;margin:0 auto;padding:36px 20px 56px}article.post h
 .notice{background:#fff4d6;border-radius:8px;padding:12px 16px;margin:16px 0}
 .about{max-width:760px;margin:0 auto;padding:36px 20px 56px}.about p,.about li{font-size:17px}
 footer.site{background:var(--navy);color:#dbe2f5;font-size:14px}footer.site .wrap{padding:28px 20px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}footer.site a{color:#fff}
-@media(max-width:640px){.hdr-r{width:100%;justify-content:space-between}h1,article.post h1{font-size:28px}.facts dl{grid-template-columns:1fr}.top-links{display:flex;overflow-x:auto;width:100%;padding-bottom:6px}.top-links a{margin:0 14px 0 0;white-space:nowrap}.ev{grid-template-columns:72px 1fr;gap:12px;padding:14px}.date b{font-size:18px}}
+@media(max-width:640px){header.site .mailbar .wrap{justify-content:flex-start}.brand{gap:4px 12px}.brand span{border:0;padding:0;width:100%}.hdr-r{width:100%;justify-content:space-between}h1,article.post h1{font-size:28px}.facts dl{grid-template-columns:1fr}.top-links{display:flex;overflow-x:auto;width:100%;padding-bottom:6px}.top-links a{margin:0 14px 0 0;white-space:nowrap}.ev{grid-template-columns:72px 1fr;gap:12px;padding:14px}.date b{font-size:18px}}
 """
 
 def org_ld():
@@ -223,11 +225,12 @@ def page(title, desc, path, body, ld=None, cur=None, noindex=False, og="website"
 <link rel="alternate" type="application/rss+xml" title="{E(S('name'))}" href="{SITE['url']}{P('/feed.xml')}"><link rel="icon" href="/assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>{CSS}</style>{lds}</head><body>
-<header class="site"><div class="wrap"><a class="brand" href="{P('/')}">Ullswater Investments <span>· {E(S('short'))}</span></a>
-<div class="hdr-r"><nav class="top-links" aria-label="Ullswater Investments">{network("Events")}</nav>{switch}</div></div></header>
+<header class="site"><div class="wrap"><a class="brand" href="{P('/')}" aria-label="Ullswater Investments · {E(S('short'))}"><img src="/assets/logo.svg" alt="Ullswater Investments" width="212" height="28"><span>{E(S('short'))}</span></a>
+<div class="hdr-r"><nav class="top-links" aria-label="Ullswater Investments">{network("Events")}</nav>{switch}</div></div>
+<div class="mailbar"><div class="wrap"><!--email_off--><a href="mailto:{SITE['email']}">✉ {SITE['email']}</a><!--/email_off--></div></div></header>
 <nav class="cats" aria-label="{T('Event types')}"><div class="wrap">{navs}</div></nav>
 <main>{body}</main>
-<footer class="site"><div class="wrap"><div><strong style="color:#fff">{E(SITE['org_legal'])}</strong><br>{T("EU Funding Advisors")} · Madrid: {E(SITE['address'])} · Brussels: {E(SITE['address_brussels'])}<br><a href="mailto:{SITE['email']}">{SITE['email']}</a></div>
+<footer class="site"><div class="wrap"><div><img class="flogo" src="/assets/logo.svg" alt="Ullswater Investments" width="212" height="28" loading="lazy"><strong style="color:#fff">{E(SITE['org_legal'])}</strong><br>{T("EU Funding Advisors")} · Madrid: {E(SITE['address'])} · Brussels: {E(SITE['address_brussels'])}<br><!--email_off--><a href="mailto:{SITE['email']}">{SITE['email']}</a><!--/email_off--></div>
 <div><a href="{SITE['org_url']}{'/es/' if ES() else ''}">ullswaterinvestments.com</a> · <a href="{S('news_url')}/">{T("EU Funding News")}</a> · <a href="{P('/about/')}">{T("Editorial policy")}</a> · <a href="/sitemap.xml">Sitemap</a><br>© {TODAY.year} {E(SITE['org_legal'])}</div></div></footer>
 <script src="https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js" defer data-site="events"></script>
 </body></html>"""
